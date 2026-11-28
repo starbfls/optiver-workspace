@@ -16,8 +16,8 @@ STOCKS = ('AMD', 'AVGO', 'CRWV', 'MU', 'NBIS', 'NVDA', 'SNDK', 'VRT')
 PAIRS = {'SNDK': ('NVDA', .314), 'NBIS': ('AVGO', .324), 'CRWV': ('MU', .736)}
 SIDES = ('bid', 'ask')
 MAX_ACTIVE = 3
-MAX_POSITION = 5
-MAX_GROSS = 20
+MAX_POSITION = 15
+MAX_GROSS = 45
 MAX_HOLD = 20.0
 MAX_DRAWDOWN = 25.0
 MSG_LIMIT = 12
@@ -30,9 +30,11 @@ TAKE_COOLDOWN = 1.5
 MIN_SAMPLES = 8
 MARKOUT_HORIZON = 1.0
 MARKOUT_MAX_AGE = 120.0
-QUOTE_SIZE = 2
+QUOTE_SIZE = 5
 EPS = 1e-8
-
+BASE_QUOTE_SIZE = 3
+TAKE_SIZE = 3
+EXIT_SIZE = 5
 
 def sign(side):
     return 1 if side == 'bid' else -1
@@ -129,6 +131,7 @@ class Quote:
     kind: str  # limit or ioc
     role: str  # maker, taker or exit
     score: float = 0.
+    reason: str = ''
 
 
 class HybridMM:
@@ -213,17 +216,23 @@ class HybridMM:
                 continue
             if edge < .25:
                 continue
-            size = QUOTE_SIZE if n >= MIN_SAMPLES and rng <= 1+EPS and edge >= .75 else 1
+            size = QUOTE_SIZE if n >= MIN_SAMPLES and rng <= 1+EPS and edge >= .75 else BASE_QUOTE_SIZE
             # Ranking heuristic in price units; distance penalty is NOT a fill probability estimate.
             score = tick*size*edge/(1+distance)
-            out.append(Quote(symbol, side, px, size, 'limit', 'maker', score))
+            reason = (f'fv={fv:.4f} spread_ticks={width:.2f} range_ticks={rng:.2f} '
+                      f'half_ticks={half:.2f} imbalance={st.imbalance:.2f} '
+                      f'model_edge={model_edge:.2f} markout_n={n} markout_mean={avg:.2f} '
+                      f'adjusted_edge={edge:.2f} score={score:.3f}')
+            out.append(Quote(symbol, side, px, size, 'limit', 'maker', score, reason))
         if self.enable_taker and now-self.last_take[symbol] >= TAKE_COOLDOWN and width <= 3+EPS:
             for side, px, depth in [('bid', a, book.asks[0].volume), ('ask', b, book.bids[0].volume)]:
                 d = sign(side)
                 edge = d*(fv-px)/tick - .25*st.sigma
                 n, avg, se = st.stats('taker', side, now)
                 if depth > 0 and edge >= TAKE_EDGE and not (n >= MIN_SAMPLES and avg-.5*se <= 0):
-                    out.append(Quote(symbol, side, px, 1, 'ioc', 'taker', tick*edge))
+                    reason = (f'fv={fv:.4f} bid={b} ask={a} edge_ticks={edge:.2f} threshold={TAKE_EDGE} '
+                              f'sigma={st.sigma:.2f} markout_n={n} markout_mean={avg:.2f}')
+                    out.append(Quote(symbol, side, px, 1, 'ioc', 'taker', tick*edge, reason))
         return out
 
     def step(self, reduce_only=False, flatten=False):
@@ -245,7 +254,7 @@ class HybridMM:
                     if fill.side in SIDES:
                         role = self.order_roles.get((symbol, getattr(fill,'order_id',None)), 'unknown')
                         st.pending.append((now,fill.side,fill.price,role))
-                        LOG.info('FILL %s %s %s %s role=%s',symbol,fill.side,fill.volume,fill.price,role)
+                        LOG.info('FILL %s %s %s %s role=%s id=%s',symbol,fill.side,fill.volume,fill.price,role,fill.order_id)
             book = self.ex.get_last_price_book(symbol)
             if valid(book):
                 st.observe(book,tick,now)
@@ -254,7 +263,7 @@ class HybridMM:
                 st.invalidate(now)
                 while st.pending and now-st.pending[0][0] > MARKOUT_HORIZON+.75:
                     st.pending.popleft()
-        exits, groups = [], []
+        exits, groups, decisions = [], [], {}
         for s,tick in self.ticks.items():
             q = pos.get(s,0)
             old_sign, since = self.inventory.get(s,(0,now))
@@ -263,24 +272,31 @@ class HybridMM:
             else:
                 self.inventory.pop(s,None)
             if s not in books:
+                decisions[s] = 'invalid_book'
                 continue
             book, st = books[s], self.states[s]
             b,a = book.bids[0].price,book.asks[0].price
             if q:
                 side = 'ask' if q>0 else 'bid'
-                urgent = self.stopped or self.recover or flatten or now-self.inventory[s][1]>=MAX_HOLD
-                # During jump: only reduce, cross immediately only if trend moves against inventory.
-                urgent |= st.cooldown>now and q*st.trend < -.75*abs(q)
+                held = now-self.inventory[s][1]
+                triggers = [name for active, name in (
+                    (self.stopped, 'drawdown'), (self.recover, 'inventory_recovery'),
+                    (flatten, 'session_flatten'), (held>=MAX_HOLD, 'max_hold'),
+                    (st.cooldown>now and q*st.trend < -.75*abs(q), 'adverse_jump'),
+                ) if active]
+                urgent = bool(triggers)
                 if urgent:
                     px = b if q>0 else a
                     depth = book.bids[0].volume if q>0 else book.asks[0].volume
-                    size = min(abs(q), 2, depth)
+                    size = min(abs(q), EXIT_SIZE, depth)
                 else:
                     fv = self.fair(s,book,books,now,q)
                     px = round_price(max(b+tick,min(a,fv)) if q>0 else min(a-tick,max(b,fv)),tick,side)
-                    size = min(abs(q),2)
+                    size = min(abs(q), EXIT_SIZE)
                 if size>0:
-                    exits.append(Quote(s,side,px,size,'ioc' if urgent else 'limit','exit'))
+                    reason = f"{'+'.join(triggers) if urgent else 'passive_inventory_exit'} pos={q} held={held:.1f}s bid={b} ask={a}"
+                    exits.append(Quote(s,side,px,size,'ioc' if urgent else 'limit','exit',reason=reason))
+                decisions[s] = 'manage_inventory'
             elif can_open:
                 cs = self.candidates(s,book,books,now)
                 passive = [c for c in cs if c.role=='maker']
@@ -291,6 +307,13 @@ class HybridMM:
                 chosen = [best_t] if best_t and best_t.score>best_m else passive
                 if chosen:
                     groups.append((max(c.score for c in chosen),s,chosen))
+                else:
+                    decisions[s] = ('warming_up' if not st.ready(now) else
+                                    'jump_cooldown' if st.cooldown>now else
+                                    'range_above_limit' if st.range_ticks(now,tick)>MAX_RANGE+EPS else
+                                    'no_side_passed_quote_filters')
+            else:
+                decisions[s] = 'entry_disabled_by_risk_or_session'
         entries = [c for _,_,cs in sorted(groups,key=lambda g:(-g[0],g[1]))[:MAX_ACTIVE] for c in cs]
         entries.sort(key=lambda c:-c.score)
         exits.sort(key=lambda c:c.kind!='ioc')
@@ -298,6 +321,11 @@ class HybridMM:
             self.reconcile(exits,entries)
         if now-self.last_log >= 5:
             LOG.info('pnl=%s peak=%s stopped=%s positions=%s entries=%s exits=%s',pnl,self.peak,self.stopped,pos,entries,exits)
+            selected = {c.symbol for c in entries}
+            decisions.update({s: 'selected' if s in selected else 'outside_active_rank' for _,s,_ in groups})
+            LOG.info('DECISION mode=%s can_open=%s reduce_only=%s flatten=%s recover=%s valid_pnl=%s taker=%s %s',
+                     'trade' if self.trade else 'observe',can_open,reduce_only,flatten,self.recover,good_pnl,
+                     self.enable_taker,decisions)
             self.last_log=now
         return exits,entries
 
@@ -319,17 +347,22 @@ class HybridMM:
                 # Markout classification is based on order creation, not current role.
                 if not keep:
                     priority = 0 if not reducing else 1
-                    cancels.append((priority,s,o))
+                    reason = ('no_desired_quote' if c is None else 'ioc_replacement' if c.kind=='ioc'
+                              else 'duplicate_side' if o.side in seen else 'price_changed' if abs(o.price-c.price)>=EPS
+                              else 'size_or_position_changed')
+                    cancels.append((priority,s,o,reason))
                 else:
                     seen.add(o.side)
         blocked = set()
         unsafe_pending = False
-        for priority,s,o in sorted(cancels,key=lambda x:x[0]):
+        for priority,s,o,reason in sorted(cancels,key=lambda x:x[0]):
             blocked.add(s)  # wait at least one cycle after any cancellation
             if not self.message():
                 unsafe_pending |= priority==0
                 continue
             result=self.ex.delete_order(s,order_id=o.order_id)
+            LOG.info('CANCEL %s %s %s @ %s id=%s accepted=%s reason=%s',
+                     s,o.side,o.volume,o.price,o.order_id,result.success,reason)
             if not result.success:
                 unsafe_pending |= priority==0
                 LOG.warning('Cancel rejected %s %s',s,result.error_reason)
@@ -371,16 +404,18 @@ class HybridMM:
                 if oid is not None:
                     self.order_roles[s,oid]=c.role
                 gross+=size
-                LOG.info('ORDER %s %s %s %s @ %s',c.role,s,side,size,c.price)
+                LOG.info('ORDER %s %s %s %s @ %s id=%s reason=%s requested_size=%s',
+                         c.role,s,side,size,c.price,oid,c.reason,c.size)
             else:
-                LOG.warning('Insert rejected %s %s',s,result.error_reason)
+                LOG.warning('Insert rejected %s %s reason=%s',s,result.error_reason,c.reason)
 
 
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
     mode=parser.add_mutually_exclusive_group()
-    mode.add_argument('--trade',action='store_true')
-    mode.add_argument('--observe',action='store_true')
+    mode.add_argument('--trade',action='store_true',help='Submit orders (default)')
+    mode.add_argument('--observe',dest='trade',action='store_false',help='Evaluate signals without submitting orders')
+    parser.set_defaults(trade=True)
     parser.add_argument('--enable-taker',action='store_true',help='Opt in to experimental IOC entries')
     parser.add_argument('--resume-inventory',action='store_true')
     parser.add_argument('--seconds',type=int,default=300)

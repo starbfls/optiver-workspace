@@ -330,6 +330,8 @@ class Strategy:
         if vol <= 0 or not self.limiter.take():
             return None
         r = self.ex.insert_order(iid, price=price, volume=vol, side=side, order_type=otype)
+        log.info("ORDER %s %s %s %d @ %.4f id=%s accepted=%s reason=%s",
+                 iid, otype, side, vol, price, getattr(r, "order_id", None), r.success, reason)
         if self.rec:
             self.rec.record_order("insert", iid, side, price, vol, otype, response=r, reason=reason)
         if not r.success:
@@ -340,6 +342,8 @@ class Strategy:
         if not self.limiter.take():
             return False
         r = self.ex.delete_order(iid, order_id=o.order_id)
+        log.info("CANCEL %s %s %d @ %.4f id=%s accepted=%s reason=%s",
+                 iid, o.side, o.volume, o.price, o.order_id, getattr(r, "success", None), reason)
         if self.rec:
             self.rec.record_order("delete", iid, o.side, o.price, o.volume, "limit",
                                   order_id=o.order_id, response=r, reason=reason)
@@ -539,6 +543,7 @@ class Strategy:
         desired = {}
         for iid in self.order:
             if iid not in books:
+                self.state[iid] = {"take": "invalid_book"}
                 continue
             book, tick = books[iid], self.instr[iid].tick_size
             pos = positions.get(iid, 0)
@@ -547,6 +552,18 @@ class Strategy:
             fv = self._fair_value(iid, book, now, info)
 
             # ---- 1. lead-lag take
+            if iid in self.pair:
+                info.update(take="edge_below_threshold", threshold=self.edge[iid],
+                            buy_edge=round((fv - best_ask) / tick, 2),
+                            sell_edge=round((best_bid - fv) / tick, 2))
+                if self.pair[iid].corr < CORR_MIN:
+                    info["take"] = "correlation_below_threshold"
+                elif now < self.pair_pause_until.get(iid, -1e9):
+                    info["take"] = "markout_pause"
+                elif not self.lead_ok.get(iid):
+                    info["take"] = "lead_signal_unavailable_or_filtered"
+                elif now - self.last_take.get(iid, -1e9) <= TAKE_COOLDOWN:
+                    info["take"] = "cooldown"
             if (iid in self.pair and self._pair_ok(iid, now) and self.lead_ok.get(iid)
                     and now - self.last_take.get(iid, -1e9) > TAKE_COOLDOWN):
                 edge = self.edge[iid]
@@ -563,13 +580,16 @@ class Strategy:
                 if (side and side != self.last_take_side.get(iid)
                         and now - self.last_take.get(iid, -1e9) < REVERSE_COOLDOWN):
                     vol = min(vol, abs(pos)) if adds_risk is False else 0   # reduce only, never flip
+                if side:
+                    info["take"] = ("size_or_reverse_limit" if vol <= 0 else
+                                    "portfolio_risk" if adds_risk and not self.can_add else "submit")
                 if side and vol > 0 and (self.can_add or not adds_risk):
                     self.last_take[iid] = now
                     self.last_take_side[iid] = side
                     ed = (fv - px) / tick if side == "bid" else (px - fv) / tick
                     log.info("TAKE %s %s %d @ %.2f | fv %.3f edge %.1f | %s", iid,
                              "BUY" if side == "bid" else "SELL", vol, px, fv, ed, info)
-                    r = self._insert(iid, side, px, vol, "ioc", f"take edge={ed:.1f}")
+                    r = self._insert(iid, side, px, vol, "ioc", f"lead-lag fv={fv:.4f} {info}")
                     if r is not None and r.success:
                         self.take_ids.add(r.order_id)
                         pos = self.ex.get_positions().get(iid, 0)
@@ -588,7 +608,8 @@ class Strategy:
                 vol = min(abs(pos), TAKE_SIZE)
                 log.warning("STOP-OUT %s held %.0fs > %.0fs: %s %d @ %.2f", iid, now - since, MAX_HOLD_S,
                             "SELL" if pos > 0 else "BUY", vol, px)
-                self._insert(iid, side, px, vol, "ioc", "stop-out max hold")
+                self._insert(iid, side, px, vol, "ioc",
+                             f"max_hold held={now - since:.1f}s limit={MAX_HOLD_S}s pos={pos}")
 
             # ---- 3. passive quotes
             mm = ((iid in MM_STOCKS or iid in self.mm_auto_on) and self.can_add
@@ -612,7 +633,8 @@ class Strategy:
                     bid_vol = min(QUOTE_SIZE, -pos) if pos < 0 else 0
                     ask_vol = min(QUOTE_SIZE, pos) if pos > 0 else 0
                 desired[iid] = {"bid": (bid_px, bid_vol), "ask": (ask_px, ask_vol)}
-                info.update(fv=round(fv, 3), bid=bid_px, ask=ask_px, mm=mm)
+                info.update(fv=round(fv, 4), quote_fv=round(qfv, 4), half_ticks=round(half / tick, 2),
+                            bid=bid_px, ask=ask_px, mm=mm)
             else:
                 desired[iid] = {"bid": (0.0, 0), "ask": (0.0, 0)}
             self.state[iid] = info
@@ -628,7 +650,8 @@ class Strategy:
                 px, vol = desired[iid][o.side]
                 same = [x for x in orders.values() if x.side == o.side]
                 if not (vol > 0 and len(same) == 1 and abs(o.price - px) < 1e-9):
-                    self._delete(iid, o, f"requote {o.side} {o.price}->{px}")
+                    reason = "side_disabled" if vol <= 0 else "duplicate_side" if len(same) != 1 else "price_changed"
+                    self._delete(iid, o, f"{reason} target_price={px} target_size={vol}")
 
         # ---- 5. insert missing quotes
         positions = self.ex.get_positions()
@@ -639,13 +662,16 @@ class Strategy:
             for side in ("bid", "ask"):
                 px, vol = desired[iid][side]
                 if vol > 0 and not any(o.side == side for o in orders.values()):
-                    self._insert(iid, side, px, min(vol, self._room(side, pos, orders)), "limit", "quote")
+                    info = self.state[iid]
+                    role = "market_make" if info["mm"] else "inventory_exit"
+                    self._insert(iid, side, px, min(vol, self._room(side, pos, orders)), "limit",
+                                 f"{role} pos={pos} fv={info['fv']} quote_fv={info['quote_fv']} half_ticks={info['half_ticks']}")
 
         # ---- 6. fills -> markouts
         for iid in self.order:
             trades = self.rec.record_fills(iid) if self.rec else self.ex.poll_new_trades(iid)
             for t in trades:
-                log.info("FILL %s %s %d @ %.2f", iid, t.side, t.volume, t.price)
+                log.info("FILL %s %s %d @ %.2f id=%s", iid, t.side, t.volume, t.price, t.order_id)
                 s = 1 if t.side == "bid" else -1
                 if t.order_id in self.take_ids:
                     self.pending.append((now + MARKOUT_S, iid, s, t.price, t.volume, "take"))
@@ -662,6 +688,7 @@ class Strategy:
         if now - self.last_status > STATUS_EVERY:
             self.last_status = now
             self._status(positions, now)
+            log.info("DECISION %s", {f: self.state.get(f, {}) for f in self.followers})
 
     def _status(self, positions, now):
         pos = " ".join(f"{k}:{v}" for k, v in sorted(positions.items()) if v) or "flat"
