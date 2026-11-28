@@ -100,6 +100,7 @@ class MarketRecorder:
         """Call once per loop: books that changed, new public trades, new feeds.
         Returns the list of new SocialMediaFeed objects (so a bot can react to them)."""
         ex = self.exchange
+        self.new_ticks = []      # public trades polled in this call (bots can use them)
         for iid in self.instruments:
             book = ex.get_last_price_book(iid)
             if book is not None and book.timestamp != self._last_book_ts.get(iid):
@@ -111,6 +112,7 @@ class MarketRecorder:
                 self._row("books", row)
 
             for t in ex.poll_new_trade_ticks(iid):
+                self.new_ticks.append(t)
                 self._row("ticks", [now_iso(), iso(t.timestamp), t.instrument_id, t.price, t.volume,
                                     t.aggressor_side, t.buyer, t.seller, t.trade_id])
 

@@ -65,20 +65,45 @@ STATUS_EVERY = 10.0
 # --- linked pairs: follower -> leader, beta (re-estimated at start from history and
 #     live), lag window (s) over which moves are compared, take edge (ticks)
 PAIRS = {
-    "SNDK": dict(leader="NVDA", beta=0.314, lag=3.0, edge=2.0),   # slowest follower: biggest edge
+    # optimised on 108 min of replay (14:55 grid, total PnL / max drawdown):
+    #   edge 2.0 lag 3 hold 20s: +357 / 13.5  <- chosen
+    #   edge 1.5: +297   edge 2.5: +321   edge 3.0: +283   lag 2: +234   lag 4: +214
+    #   hold 30s: +347   hold 60s: +251   + auto market making: -147 / 175
+    "SNDK": dict(leader="NVDA", beta=0.314, lag=3.0, edge=2.0),
     "NBIS": dict(leader="AVGO", beta=0.324, lag=3.0, edge=2.0),
     "CRWV": dict(leader="MU", beta=0.736, lag=3.0, edge=2.0),
 }
 LEADLAG_WEIGHT = 0.8          # share of the predicted catch-up put into fair value
-HISTORY_HOURS = 3.0           # recorded data used for the startup calibration
+HISTORY_HOURS = 3.0           # fallback window for the startup calibration
+RECENT_MINUTES = 30.0         # preferred window: the market changes (14:02 reset), recent data first
+RECENT_MIN_SAMPLES = 100      # 5s samples needed to trust the recent window (~8 min)
+STATE_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "mm_bot_15_40_state.json")
+STATE_MAX_AGE_S = 1200.0      # reuse learned state after a restart if younger than this
+STATE_SAVE_EVERY = 30.0
 
 # --- taking
 TAKE_SIZE = 10
 TAKE_LIMIT = 30               # max position built by taking, per follower
 TAKE_COOLDOWN = 1.5           # s between takes on one stock
+# live 14:57-15:02: CRWV moved on its own (gap -13 ticks without MU moving) and we bought
+# into the fall, then flipped buy->sell within 2.6 s. Two filters against that:
+# replay (2 morning + 2 live sessions, total PnL): no filter 350.6 | reverse cooldown 351.0
+# (live part -12.5 -> 0.0) | + leader filter 291.1 (fading the follower's own moves still paid
+# in the morning) -> leader filter off for now (set 0.5 to enable), reverse cooldown on
+LEADER_SHARE = 0.0            # >0: take only if the LEADER's move explains >= this share of the gap
+REVERSE_COOLDOWN = 5.0        # s after a take: a take the other way may only reduce, not flip
 
 # --- passive quotes
-MM_STOCKS = set()             # e.g. {"AMD", "AVGO"} for two-sided market making
+MM_STOCKS = set()             # always market make these (e.g. {"AMD"}); see MM_AUTO
+# MM_AUTO: market make a stock only while the LIVE passive markout of all public trades in
+# it is positive (mean over the last MM_PUB_WINDOW trades, 5 s after each trade):
+# on at >= MM_PUB_ENTER ticks, off below MM_PUB_EXIT. Live 14:10-14:46: MU/NVDA/SNDK/NBIS
+# +0.15..+0.4 ticks (pays), AVGO -0.44 (does not); in the morning almost all were negative.
+MM_AUTO = False               # replay: switching MM on from public markouts lost -147
+MM_PUB_WINDOW = 100
+MM_PUB_MIN_TRADES = 40
+MM_PUB_ENTER = 0.15
+MM_PUB_EXIT = 0.0
 QUOTE_SIZE = 5
 MIN_HALF_TICKS = 1.0          # quote at least this far from fair value
 VOL_MULT = 0.5                # half-spread >= VOL_MULT * 1s volatility
@@ -86,7 +111,7 @@ SKEW_TICKS_PER_LOT = 0.02     # inventory skew (50 lots -> 1 tick)
 MM_SOFT_LIMIT = 30
 
 # --- risk limits
-MAX_HOLD_S = 30.0             # a position older than this is exited with IOC
+MAX_HOLD_S = 20.0             # a position older than this is exited with IOC
 STOPOUT_RETRY_S = 5.0
 STOPOUT_MAX_SPREAD_TICKS = 3  # do not cross a book wider than this when stopping out
 MAX_GROSS_NOTIONAL = 12000.0  # sum |position| * price across stocks: no new risk above
@@ -214,8 +239,16 @@ class PairStats:
 
 # ============================================================ startup calibration
 def calibrate_from_history(hours=HISTORY_HOURS):
-    """Re-estimate beta / correlation of each pair from the books recorded in the last
-    `hours` (research/data/books_*.csv). Keeps the presets if data is missing."""
+    """Re-estimate beta / correlation of each pair from recorded books (research/data).
+    Uses the last RECENT_MINUTES if that holds enough data (the market regime changes),
+    otherwise the last `hours`. Keeps the presets if there is no data."""
+    if _calibrate(RECENT_MINUTES / 60.0, RECENT_MIN_SAMPLES):
+        return
+    log.info("calibration: not enough data in the last %.0f min, using last %.1f h", RECENT_MINUTES, hours)
+    _calibrate(hours, 200)
+
+
+def _calibrate(hours, min_samples):
     try:
         import pandas as pd
     except ImportError:
@@ -238,13 +271,15 @@ def calibrate_from_history(hours=HISTORY_HOURS):
         m = b.set_index("ts").groupby("instrument").mid.resample("5s").last().unstack(0).ffill()
         diffs.append(m.diff().dropna())
     if not diffs:
-        log.warning("calibration: no recorded data in the last %.1f h, using preset betas", hours)
-        return
+        log.warning("calibration: no recorded data in the last %.1f h", hours)
+        return False
     d = pd.concat(diffs)
+    if len(d) < min_samples:
+        return False
     log.info("calibration on %d recorded files, %d x 5s samples (last %.1f h):", len(diffs), len(d), hours)
     for f, p in PAIRS.items():
         lead = p["leader"]
-        if f not in d or lead not in d or len(d) < 200:
+        if f not in d or lead not in d:
             continue
         x, y = d[lead], d[f]
         beta = float((x * y).sum() / (x * x).sum())
@@ -255,6 +290,7 @@ def calibrate_from_history(hours=HISTORY_HOURS):
         else:
             p["corr0"] = corr
             log.warning("   %s: historical correlation %.2f < %.2f -> pair starts disabled", f, corr, CORR_MIN)
+    return True
 
 
 # ============================================================ strategy
@@ -270,11 +306,15 @@ class Strategy:
         self.limiter = RateLimiter(MSG_PER_SEC, clock)
         # learning state
         self.last_take, self.take_ids, self.pending = {}, set(), deque()
+        self.last_take_side, self.lead_ok = {}, {}
         self.mk = {f: deque(maxlen=ADAPT_WINDOW) for f in self.followers}
         self.new_mk = {f: 0 for f in self.followers}
         self.pair_pause_until = {}
         self.mm_mk = {i: deque(maxlen=MM_WINDOW) for i in self.instr}
         self.mm_off_until, self.jump_until = {}, {}
+        self.pub_pending = deque()                                   # (due, iid, side, price)
+        self.pub_mk = {i: deque(maxlen=MM_PUB_WINDOW) for i in self.instr}
+        self.mm_auto_on = set()
         # risk state
         self.pos_since, self.prev_pos, self.last_stopout = {}, {}, {}
         self.start_pnl, self.peak, self.mode, self.pause_until = None, 0.0, "normal", -1e9
@@ -391,11 +431,79 @@ class Strategy:
             dl = self.hist[lead].move(now, PAIRS[iid]["lag"])
             df = self.hist[iid].move(now, PAIRS[iid]["lag"])
             info.update(beta=round(p.beta, 3), corr=round(p.corr, 2))
+            self.lead_ok[iid] = False
             if dl is not None and df is not None:
                 gap = df - p.beta * dl     # + : follower too high vs leader -> should fall
                 info["gap_ticks"] = round(gap / self.instr[iid].tick_size, 2)
                 fv -= LEADLAG_WEIGHT * gap
+                catch_up, lead_part = -gap, p.beta * dl
+                # leader-driven: the leader moved in the direction of the expected catch-up
+                # and explains at least LEADER_SHARE of it
+                self.lead_ok[iid] = LEADER_SHARE <= 0 or (catch_up * lead_part > 0
+                                                          and abs(lead_part) >= LEADER_SHARE * abs(catch_up))
+                info["lead_ok"] = self.lead_ok[iid]
         return fv
+
+    def _public_markouts(self, now):
+        """Live passive markout of ALL public trades -> switch market making on/off per stock."""
+        while self.pub_pending and self.pub_pending[0][0] <= now:
+            _, iid, s, price = self.pub_pending.popleft()
+            mid = self.hist[iid].last if iid in self.hist else None
+            if mid is not None:
+                self.pub_mk[iid].append(s * (mid - price) / self.instr[iid].tick_size)
+        if not MM_AUTO:
+            return
+        for iid, q in self.pub_mk.items():
+            if len(q) < MM_PUB_MIN_TRADES:
+                continue
+            mean = sum(q) / len(q)
+            if iid not in self.mm_auto_on and mean >= MM_PUB_ENTER:
+                self.mm_auto_on.add(iid)
+                log.info("MM AUTO ON  %s: live passive markout %+.2f ticks over %d trades", iid, mean, len(q))
+            elif iid in self.mm_auto_on and mean < MM_PUB_EXIT:
+                self.mm_auto_on.discard(iid)
+                log.info("MM AUTO OFF %s: live passive markout %+.2f ticks over %d trades", iid, mean, len(q))
+
+    def save_state(self, now):
+        """Persist what was learned live, so a restart continues from it."""
+        import json
+        wall = time.time()
+        st = {"saved_at": wall, "pairs": {}}
+        for f in self.followers:
+            p = self.pair[f]
+            st["pairs"][f] = {"edge": float(self.edge[f]), "beta": float(p.beta), "corr": float(p.corr),
+                              "live": bool(p.live),
+                              "paused_for": float(max(0.0, self.pair_pause_until.get(f, -1e9) - now))}
+        try:
+            with open(STATE_FILE + ".tmp", "w") as fh:
+                json.dump(st, fh, indent=1)
+            os.replace(STATE_FILE + ".tmp", STATE_FILE)
+        except OSError as e:
+            log.warning("state save failed: %s", e)
+
+    def load_state(self):
+        import json
+        try:
+            with open(STATE_FILE) as fh:
+                st = json.load(fh)
+        except (OSError, ValueError):
+            return
+        age = time.time() - st.get("saved_at", 0)
+        if age > STATE_MAX_AGE_S:
+            log.info("state file is %.0f min old, ignored", age / 60)
+            return
+        now = self.clock()
+        for f, v in st.get("pairs", {}).items():
+            if f not in self.pair:
+                continue
+            self.edge[f] = min(EDGE_MAX, max(EDGE_MIN, v["edge"]))
+            if v.get("live"):   # live estimates beat the historical calibration
+                self.pair[f].beta0, self.pair[f].corr0 = v["beta"], v["corr"]
+            if v.get("paused_for", 0) > 0:
+                self.pair_pause_until[f] = now + v["paused_for"]
+            log.info("state restored (%.0fs old) %s: edge %.2f beta %.3f corr %.2f%s", age, f, self.edge[f],
+                     self.pair[f].beta0, self.pair[f].corr0,
+                     f" paused {v['paused_for']:.0f}s" if v.get("paused_for", 0) > 0 else "")
 
     def _pair_ok(self, iid, now):
         p = self.pair.get(iid)
@@ -407,6 +515,12 @@ class Strategy:
         if self.rec:
             for fd in self.rec.record_market():
                 log.info("FEED %s", fd.post)
+            ticks = self.rec.new_ticks
+        else:
+            ticks = [t for iid in self.instr for t in self.ex.poll_new_trade_ticks(iid)]
+        for t in ticks:   # passive side bought when the aggressor sold
+            s = 1 if t.aggressor_side == "ask" else -1
+            self.pub_pending.append((now + MARKOUT_S, t.instrument_id, s, t.price))
 
         positions = self.ex.get_positions()
         books = {}
@@ -420,6 +534,7 @@ class Strategy:
             if f in books and lead in books:
                 p.update(now, self.hist[lead].last, self.hist[f].last)
         self._update_risk(now, positions)
+        self._public_markouts(now)
 
         desired = {}
         for iid in self.order:
@@ -432,7 +547,8 @@ class Strategy:
             fv = self._fair_value(iid, book, now, info)
 
             # ---- 1. lead-lag take
-            if iid in self.pair and self._pair_ok(iid, now) and now - self.last_take.get(iid, -1e9) > TAKE_COOLDOWN:
+            if (iid in self.pair and self._pair_ok(iid, now) and self.lead_ok.get(iid)
+                    and now - self.last_take.get(iid, -1e9) > TAKE_COOLDOWN):
                 edge = self.edge[iid]
                 orders = self.ex.get_outstanding_orders(iid)
                 side = None
@@ -444,8 +560,12 @@ class Strategy:
                     side, px, avail = "ask", best_bid, book.bids[0].volume
                     vol = min(TAKE_SIZE, avail, TAKE_LIMIT + pos, self._room("ask", pos, orders))
                     adds_risk = pos <= 0
+                if (side and side != self.last_take_side.get(iid)
+                        and now - self.last_take.get(iid, -1e9) < REVERSE_COOLDOWN):
+                    vol = min(vol, abs(pos)) if adds_risk is False else 0   # reduce only, never flip
                 if side and vol > 0 and (self.can_add or not adds_risk):
                     self.last_take[iid] = now
+                    self.last_take_side[iid] = side
                     ed = (fv - px) / tick if side == "bid" else (px - fv) / tick
                     log.info("TAKE %s %s %d @ %.2f | fv %.3f edge %.1f | %s", iid,
                              "BUY" if side == "bid" else "SELL", vol, px, fv, ed, info)
@@ -471,7 +591,8 @@ class Strategy:
                 self._insert(iid, side, px, vol, "ioc", "stop-out max hold")
 
             # ---- 3. passive quotes
-            mm = (iid in MM_STOCKS and self.can_add and now >= self.mm_off_until.get(iid, -1e9))
+            mm = ((iid in MM_STOCKS or iid in self.mm_auto_on) and self.can_add
+                  and now >= self.mm_off_until.get(iid, -1e9))
             if mm:
                 mv = self.hist[iid].move(now, 1.0)
                 if mv is not None and abs(mv) > JUMP_GUARD_TICKS * tick:
@@ -528,13 +649,16 @@ class Strategy:
                 s = 1 if t.side == "bid" else -1
                 if t.order_id in self.take_ids:
                     self.pending.append((now + MARKOUT_S, iid, s, t.price, t.volume, "take"))
-                elif iid in MM_STOCKS:
+                elif iid in MM_STOCKS or iid in self.mm_auto_on:
                     self.pending.append((now + MARKOUT_S, iid, s, t.price, t.volume, "mm"))
         self._markouts(now)
 
         if self.rec:
             self.rec.record_status()
             self.rec.flush()
+            if now - getattr(self, "last_save", -1e9) > STATE_SAVE_EVERY:
+                self.last_save = now
+                self.save_state(now)
         if now - self.last_status > STATUS_EVERY:
             self.last_status = now
             self._status(positions, now)
@@ -549,12 +673,16 @@ class Strategy:
                          f"edge={self.edge[f]:.2f},mk={sum(m) / len(m):+.1f}{flags})" if m else
                          f"{f}(b={self.pair[f].beta:.2f},c={self.pair[f].corr:.2f},gap={self.state.get(f, {}).get('gap_ticks', '-')},"
                          f"edge={self.edge[f]:.2f}{flags})")
-        log.info("PnL session %+.1f (peak %+.1f) | mode %s | gross %.0f | %s | %s",
-                 self.session_pnl, self.peak, self.mode, self.gross, pos, " ".join(pairs))
+        mm_on = sorted((MM_STOCKS | self.mm_auto_on) - {i for i, t in self.mm_off_until.items() if t > now})
+        log.info("PnL session %+.1f (peak %+.1f) | mode %s | gross %.0f | %s | %s | MM %s",
+                 self.session_pnl, self.peak, self.mode, self.gross, pos, " ".join(pairs), mm_on or "-")
 
     def close(self):
         if self.rec:
-            self.rec.record_status(force=True)
+            try:
+                self.rec.record_status(force=True)   # fails if we were kicked off: then skip it
+            except Exception as e:
+                log.info("final status not recorded (%s)", e)
             self.rec.close()
 
 
@@ -572,6 +700,7 @@ def main():
     exchange.connect()
     time.sleep(1.0)
     bot = Strategy(exchange)
+    bot.load_state()
     log.info("recording to research/data/*_%s.csv", bot.rec.stamp)
     errors = 0
     try:
@@ -592,6 +721,7 @@ def main():
     except KeyboardInterrupt:
         log.info("Stopped by user (orders are cancelled on disconnect, positions remain).")
     finally:
+        bot.save_state(bot.clock())
         bot.close()
 
 

@@ -22,3 +22,7 @@ research/data/
 *.key
 *.pem
 /your_optiver_workspace/research/data/
+
+# Runtime temporary files
+.nfs*
+*_state.json
