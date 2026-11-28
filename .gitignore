@@ -1,0 +1,24 @@
+/.cache
+# Ignore everything outside the project
+/*
+!/.gitignore
+!/your_optiver_workspace/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Logs and generated data
+*.log
+*.out
+research/data/
+
+# Credentials
+.env
+.env.*
+.optibook
+*.key
+*.pem
+/your_optiver_workspace/research/data/
