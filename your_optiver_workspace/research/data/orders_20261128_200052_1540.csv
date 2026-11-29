@@ -1,0 +1,322 @@
+recv_ts,action,instrument,side,price,volume,order_type,order_id,success,error,reason
+2026-11-28T20:03:30.541+00:00,insert,SNDK,ask,55.400000000000006,10,ioc,61991,True,,"lead-lag fv=54.3645 {'pos': 0, 'beta': 0.276, 'corr': 0.6, 'gap_ticks': 15.41, 'lead_ok': True, 'take': 'submit', 'threshold': 2.0, 'buy_edge': -12.35, 'sell_edge': 10.35}"
+2026-11-28T20:03:30.546+00:00,insert,SNDK,bid,54.1,5,limit,61994,True,,inventory_exit pos=-10 fv=54.3645 quote_fv=54.3845 half_ticks=2.84
+2026-11-28T20:03:30.952+00:00,delete,SNDK,bid,54.1,5,limit,61994,True,,price_changed target_price=54.0 target_size=5
+2026-11-28T20:03:30.957+00:00,insert,SNDK,bid,54.0,5,limit,62018,True,,inventory_exit pos=-10 fv=54.346 quote_fv=54.366 half_ticks=2.73
+2026-11-28T20:03:31.160+00:00,delete,SNDK,bid,54.0,5,limit,62018,True,,price_changed target_price=54.1 target_size=5
+2026-11-28T20:03:31.164+00:00,insert,SNDK,bid,54.1,5,limit,62081,True,,inventory_exit pos=-10 fv=54.4039 quote_fv=54.4239 half_ticks=2.67
+2026-11-28T20:03:31.567+00:00,delete,SNDK,bid,54.1,5,limit,62081,True,,price_changed target_price=54.0 target_size=5
+2026-11-28T20:03:31.571+00:00,insert,SNDK,bid,54.0,5,limit,62102,True,,inventory_exit pos=-10 fv=54.3277 quote_fv=54.3477 half_ticks=2.57
+2026-11-28T20:03:31.974+00:00,delete,SNDK,bid,54.0,5,limit,62102,True,,price_changed target_price=54.1 target_size=5
+2026-11-28T20:03:31.978+00:00,insert,SNDK,bid,54.1,5,limit,62110,True,,inventory_exit pos=-10 fv=54.3277 quote_fv=54.3477 half_ticks=2.47
+2026-11-28T20:03:32.183+00:00,insert,SNDK,ask,55.400000000000006,10,ioc,62174,True,,"lead-lag fv=54.3277 {'pos': -10, 'beta': 0.276, 'corr': 0.6, 'gap_ticks': 14.64, 'lead_ok': True, 'take': 'submit', 'threshold': 2.0, 'buy_edge': -11.72, 'sell_edge': 10.72}"
+2026-11-28T20:03:32.790+00:00,delete,SNDK,bid,54.1,5,limit,62110,True,,price_changed target_price=55.0 target_size=5
+2026-11-28T20:03:32.793+00:00,insert,SNDK,bid,55.0,5,limit,62192,True,,inventory_exit pos=-20 fv=55.2046 quote_fv=55.2446 half_ticks=2.28
+2026-11-28T20:03:33.196+00:00,delete,SNDK,bid,55.0,5,limit,62192,True,,price_changed target_price=54.6 target_size=5
+2026-11-28T20:03:33.200+00:00,insert,SNDK,bid,54.6,5,limit,62324,True,,inventory_exit pos=-20 fv=54.8071 quote_fv=54.8471 half_ticks=2.19
+2026-11-28T20:03:33.603+00:00,insert,SNDK,bid,53.5,5,limit,62369,True,,inventory_exit pos=-15 fv=55.0786 quote_fv=55.1086 half_ticks=4.6
+2026-11-28T20:03:36.619+00:00,delete,SNDK,bid,53.5,5,limit,62369,True,,price_changed target_price=53.2 target_size=5
+2026-11-28T20:03:36.624+00:00,insert,SNDK,bid,53.2,5,limit,62733,True,,inventory_exit pos=-15 fv=53.5376 quote_fv=53.5676 half_ticks=3.4
+2026-11-28T20:03:39.039+00:00,delete,SNDK,bid,53.2,5,limit,62733,True,,price_changed target_price=53.3 target_size=5
+2026-11-28T20:03:39.043+00:00,insert,SNDK,bid,53.3,5,limit,63084,True,,inventory_exit pos=-15 fv=53.5424 quote_fv=53.5724 half_ticks=2.68
+2026-11-28T20:03:39.647+00:00,delete,SNDK,bid,53.300000000000004,5,limit,63084,True,,price_changed target_price=53.2 target_size=5
+2026-11-28T20:03:39.651+00:00,insert,SNDK,bid,53.2,5,limit,63202,True,,inventory_exit pos=-15 fv=53.511 quote_fv=53.541 half_ticks=2.52
+2026-11-28T20:03:40.055+00:00,delete,SNDK,bid,53.2,5,limit,63202,True,,price_changed target_price=53.3 target_size=5
+2026-11-28T20:03:40.059+00:00,insert,SNDK,bid,53.3,5,limit,63250,True,,inventory_exit pos=-15 fv=53.513 quote_fv=53.543 half_ticks=2.42
+2026-11-28T20:03:41.667+00:00,delete,SNDK,bid,53.300000000000004,5,limit,63250,True,,price_changed target_price=53.2 target_size=5
+2026-11-28T20:03:41.671+00:00,insert,SNDK,bid,53.2,5,limit,63550,True,,inventory_exit pos=-15 fv=53.4293 quote_fv=53.4593 half_ticks=2.06
+2026-11-28T20:03:42.479+00:00,insert,CRWV,bid,140.0,10,ioc,63679,True,,"lead-lag fv=140.2300 {'pos': 0, 'beta': 0.634, 'corr': 0.92, 'gap_ticks': -3.1, 'lead_ok': True, 'take': 'submit', 'threshold': 2.0, 'buy_edge': 2.3, 'sell_edge': -3.3}"
+2026-11-28T20:03:42.485+00:00,insert,CRWV,ask,140.4,5,limit,63681,True,,inventory_exit pos=10 fv=140.23 quote_fv=140.21 half_ticks=1.0
+2026-11-28T20:03:42.889+00:00,delete,CRWV,ask,140.4,5,limit,63681,True,,price_changed target_price=140.3 target_size=5
+2026-11-28T20:03:42.893+00:00,insert,CRWV,ask,140.3,5,limit,63718,True,,inventory_exit pos=10 fv=140.2175 quote_fv=140.1975 half_ticks=1.0
+2026-11-28T20:03:43.300+00:00,delete,CRWV,ask,140.3,5,limit,63718,True,,price_changed target_price=140.2 target_size=5
+2026-11-28T20:03:43.304+00:00,insert,CRWV,ask,140.2,5,limit,63845,True,,inventory_exit pos=10 fv=140.1116 quote_fv=140.0916 half_ticks=1.0
+2026-11-28T20:03:44.109+00:00,delete,SNDK,bid,53.2,5,limit,63550,True,,price_changed target_price=53.3 target_size=5
+2026-11-28T20:03:44.111+00:00,delete,CRWV,ask,140.20000000000002,5,limit,63845,True,,price_changed target_price=140.3 target_size=5
+2026-11-28T20:03:44.113+00:00,insert,SNDK,bid,53.3,5,limit,63987,True,,inventory_exit pos=-15 fv=53.4334 quote_fv=53.4634 half_ticks=1.61
+2026-11-28T20:03:44.115+00:00,insert,CRWV,ask,140.3,5,limit,63988,True,,inventory_exit pos=10 fv=140.2102 quote_fv=140.1902 half_ticks=1.0
+2026-11-28T20:03:44.317+00:00,delete,CRWV,ask,140.3,5,limit,63988,True,,price_changed target_price=140.2 target_size=5
+2026-11-28T20:03:44.321+00:00,insert,CRWV,ask,140.2,5,limit,64020,True,,inventory_exit pos=10 fv=140.1057 quote_fv=140.0857 half_ticks=1.0
+2026-11-28T20:03:47.133+00:00,delete,CRWV,ask,140.20000000000002,5,limit,64020,True,,price_changed target_price=140.1 target_size=5
+2026-11-28T20:03:47.137+00:00,insert,CRWV,ask,140.1,5,limit,64467,True,,inventory_exit pos=10 fv=139.985 quote_fv=139.965 half_ticks=1.0
+2026-11-28T20:03:47.339+00:00,delete,CRWV,ask,140.1,5,limit,64467,True,,price_changed target_price=140.2 target_size=5
+2026-11-28T20:03:47.343+00:00,insert,CRWV,ask,140.2,5,limit,64478,True,,inventory_exit pos=10 fv=140.06 quote_fv=140.04 half_ticks=1.0
+2026-11-28T20:03:48.553+00:00,insert,CRWV,ask,140.3,5,limit,64666,True,,inventory_exit pos=5 fv=140.1114 quote_fv=140.1014 half_ticks=1.0
+2026-11-28T20:03:49.161+00:00,delete,SNDK,bid,53.300000000000004,5,limit,63987,True,,price_changed target_price=53.4 target_size=5
+2026-11-28T20:03:49.165+00:00,insert,SNDK,bid,53.4,5,limit,64769,True,,inventory_exit pos=-15 fv=53.5284 quote_fv=53.5584 half_ticks=1.0
+2026-11-28T20:03:50.974+00:00,delete,CRWV,ask,140.3,5,limit,64666,True,,price_changed target_price=140.2 target_size=5
+2026-11-28T20:03:50.978+00:00,insert,CRWV,ask,140.2,5,limit,64949,True,,inventory_exit pos=5 fv=140.1045 quote_fv=140.0945 half_ticks=1.0
+2026-11-28T20:03:52.586+00:00,delete,SNDK,bid,53.400000000000006,5,limit,64769,True,,stop-out
+2026-11-28T20:03:52.594+00:00,insert,SNDK,bid,53.6,10,ioc,65203,True,,max_hold held=20.2s limit=20.0s pos=-15
+2026-11-28T20:03:52.599+00:00,insert,SNDK,bid,53.5,5,limit,65204,True,,inventory_exit pos=-5 fv=53.6016 quote_fv=53.6316 half_ticks=1.0
+2026-11-28T20:03:53.222+00:00,delete,SNDK,bid,53.5,5,limit,65204,True,,price_changed target_price=53.4 target_size=5
+2026-11-28T20:03:53.226+00:00,insert,SNDK,bid,53.4,5,limit,65288,True,,inventory_exit pos=-5 fv=53.587 quote_fv=53.597 half_ticks=1.0
+2026-11-28T20:03:54.031+00:00,delete,SNDK,bid,53.400000000000006,5,limit,65288,True,,price_changed target_price=53.5 target_size=5
+2026-11-28T20:03:54.035+00:00,insert,SNDK,bid,53.5,5,limit,65367,True,,inventory_exit pos=-5 fv=53.5921 quote_fv=53.6021 half_ticks=1.0
+2026-11-28T20:03:54.639+00:00,delete,SNDK,bid,53.5,5,limit,65367,True,,price_changed target_price=53.4 target_size=5
+2026-11-28T20:03:54.643+00:00,insert,SNDK,bid,53.4,5,limit,65448,True,,inventory_exit pos=-5 fv=53.536 quote_fv=53.546 half_ticks=1.0
+2026-11-28T20:03:56.059+00:00,delete,SNDK,bid,53.400000000000006,5,limit,65448,True,,price_changed target_price=53.5 target_size=5
+2026-11-28T20:03:56.063+00:00,insert,SNDK,bid,53.5,5,limit,65613,True,,inventory_exit pos=-5 fv=53.6038 quote_fv=53.6138 half_ticks=1.0
+2026-11-28T20:03:57.269+00:00,delete,SNDK,bid,53.5,5,limit,65613,True,,price_changed target_price=53.4 target_size=5
+2026-11-28T20:03:57.274+00:00,insert,SNDK,bid,53.4,5,limit,65780,True,,inventory_exit pos=-5 fv=53.5837 quote_fv=53.5937 half_ticks=1.0
+2026-11-28T20:03:57.677+00:00,delete,SNDK,bid,53.400000000000006,5,limit,65780,True,,stop-out
+2026-11-28T20:03:57.685+00:00,insert,SNDK,bid,53.6,5,ioc,65795,True,,max_hold held=25.3s limit=20.0s pos=-5
+2026-11-28T20:03:57.690+00:00,insert,SNDK,bid,53.4,5,limit,65796,True,,inventory_exit pos=0 fv=53.5833 quote_fv=53.5933 half_ticks=1.0
+2026-11-28T20:03:57.896+00:00,delete,SNDK,bid,53.400000000000006,5,limit,65796,True,,side_disabled target_price=0.0 target_size=0
+2026-11-28T20:06:49.574+00:00,insert,CRWV,bid,138.6,5,ioc,86018,True,,"lead-lag fv=139.0009 {'pos': 0, 'beta': 0.521, 'corr': 0.93, 'gap_ticks': -5.33, 'lead_ok': True, 'take': 'submit', 'threshold': 2.0, 'buy_edge': 4.01, 'sell_edge': -14.01}"
+2026-11-28T20:06:49.578+00:00,insert,CRWV,ask,139.3,5,limit,86019,True,,inventory_exit pos=5 fv=139.0009 quote_fv=138.9909 half_ticks=2.4
+2026-11-28T20:06:49.785+00:00,delete,CRWV,ask,139.3,5,limit,86019,True,,price_changed target_price=139.2 target_size=5
+2026-11-28T20:06:49.789+00:00,insert,CRWV,ask,139.2,5,limit,86027,True,,inventory_exit pos=5 fv=138.9739 quote_fv=138.9639 half_ticks=2.35
+2026-11-28T20:06:49.992+00:00,delete,CRWV,ask,139.20000000000002,5,limit,86027,True,,price_changed target_price=138.3 target_size=5
+2026-11-28T20:06:49.996+00:00,insert,CRWV,ask,138.3,5,limit,86035,True,,inventory_exit pos=5 fv=138.0786 quote_fv=138.0686 half_ticks=2.3
+2026-11-28T20:06:51.605+00:00,insert,CRWV,bid,137.9,10,ioc,86259,True,,"lead-lag fv=138.3381 {'pos': 0, 'beta': 0.521, 'corr': 0.93, 'gap_ticks': -9.09, 'lead_ok': True, 'take': 'submit', 'threshold': 2.0, 'buy_edge': 4.38, 'sell_edge': -7.38}"
+2026-11-28T20:06:51.609+00:00,insert,CRWV,ask,138.6,5,limit,86260,True,,inventory_exit pos=10 fv=138.3381 quote_fv=138.3181 half_ticks=2.03
+2026-11-28T20:06:52.419+00:00,delete,CRWV,ask,138.6,5,limit,86260,True,,price_changed target_price=138.5 target_size=5
+2026-11-28T20:06:52.423+00:00,insert,CRWV,ask,138.5,5,limit,86359,True,,inventory_exit pos=10 fv=138.2944 quote_fv=138.2744 half_ticks=1.88
+2026-11-28T20:06:52.626+00:00,delete,CRWV,ask,138.5,5,limit,86359,True,,price_changed target_price=138.2 target_size=5
+2026-11-28T20:06:52.630+00:00,insert,CRWV,ask,138.2,5,limit,86386,True,,inventory_exit pos=10 fv=137.9531 quote_fv=137.9331 half_ticks=1.84
+2026-11-28T20:06:53.033+00:00,delete,CRWV,ask,138.20000000000002,5,limit,86386,True,,price_changed target_price=138.1 target_size=5
+2026-11-28T20:06:53.037+00:00,insert,CRWV,ask,138.1,5,limit,86430,True,,inventory_exit pos=10 fv=137.9401 quote_fv=137.9201 half_ticks=1.76
+2026-11-28T20:06:53.240+00:00,delete,CRWV,ask,138.1,5,limit,86430,True,,price_changed target_price=138.2 target_size=5
+2026-11-28T20:06:53.245+00:00,insert,CRWV,ask,138.2,5,limit,86468,True,,inventory_exit pos=10 fv=137.9798 quote_fv=137.9598 half_ticks=1.73
+2026-11-28T20:06:53.448+00:00,delete,CRWV,ask,138.20000000000002,5,limit,86468,True,,price_changed target_price=138.1 target_size=5
+2026-11-28T20:06:53.451+00:00,insert,CRWV,ask,138.1,5,limit,86474,True,,inventory_exit pos=10 fv=137.894 quote_fv=137.874 half_ticks=1.7
+2026-11-28T20:06:53.654+00:00,delete,CRWV,ask,138.1,5,limit,86474,True,,price_changed target_price=138.0 target_size=5
+2026-11-28T20:06:53.659+00:00,insert,CRWV,ask,138.0,5,limit,86499,True,,inventory_exit pos=10 fv=137.7665 quote_fv=137.7465 half_ticks=1.67
+2026-11-28T20:06:54.676+00:00,delete,CRWV,ask,138.0,5,limit,86499,True,,price_changed target_price=137.9 target_size=5
+2026-11-28T20:06:54.680+00:00,insert,CRWV,ask,137.9,5,limit,86609,True,,inventory_exit pos=10 fv=137.7046 quote_fv=137.6846 half_ticks=1.51
+2026-11-28T20:06:57.103+00:00,delete,CRWV,ask,137.9,5,limit,86609,True,,price_changed target_price=137.8 target_size=5
+2026-11-28T20:06:57.107+00:00,insert,CRWV,ask,137.8,5,limit,86928,True,,inventory_exit pos=10 fv=137.679 quote_fv=137.659 half_ticks=1.2
+2026-11-28T20:06:58.514+00:00,delete,CRWV,ask,137.8,5,limit,86928,True,,price_changed target_price=137.7 target_size=5
+2026-11-28T20:06:58.519+00:00,insert,CRWV,ask,137.7,5,limit,87134,True,,inventory_exit pos=10 fv=137.5773 quote_fv=137.5573 half_ticks=1.07
+2026-11-28T20:07:00.126+00:00,delete,CRWV,ask,137.70000000000002,5,limit,87134,True,,price_changed target_price=137.8 target_size=5
+2026-11-28T20:07:00.130+00:00,insert,CRWV,ask,137.8,5,limit,87325,True,,inventory_exit pos=10 fv=137.6586 quote_fv=137.6386 half_ticks=1.0
+2026-11-28T20:07:01.537+00:00,delete,CRWV,ask,137.8,5,limit,87325,True,,price_changed target_price=137.7 target_size=5
+2026-11-28T20:07:01.542+00:00,insert,CRWV,ask,137.7,5,limit,87449,True,,inventory_exit pos=10 fv=137.619 quote_fv=137.599 half_ticks=1.0
+2026-11-28T20:07:02.748+00:00,delete,CRWV,ask,137.70000000000002,5,limit,87449,True,,price_changed target_price=137.8 target_size=5
+2026-11-28T20:07:02.752+00:00,insert,CRWV,ask,137.8,5,limit,87563,True,,inventory_exit pos=10 fv=137.624 quote_fv=137.604 half_ticks=1.0
+2026-11-28T20:07:04.159+00:00,delete,CRWV,ask,137.8,5,limit,87563,True,,price_changed target_price=137.7 target_size=5
+2026-11-28T20:07:04.161+00:00,insert,CRWV,ask,137.7,5,limit,87780,True,,inventory_exit pos=10 fv=137.6184 quote_fv=137.5984 half_ticks=1.0
+2026-11-28T20:07:04.565+00:00,delete,CRWV,ask,137.70000000000002,5,limit,87780,True,,price_changed target_price=137.8 target_size=5
+2026-11-28T20:07:04.569+00:00,insert,CRWV,ask,137.8,5,limit,87811,True,,inventory_exit pos=10 fv=137.622 quote_fv=137.602 half_ticks=1.0
+2026-11-28T20:07:11.997+00:00,delete,CRWV,ask,137.8,5,limit,87811,True,,stop-out
+2026-11-28T20:07:12.005+00:00,insert,CRWV,ask,137.6,10,ioc,88503,True,,max_hold held=20.2s limit=20.0s pos=10
+2026-11-28T20:07:12.010+00:00,insert,CRWV,ask,137.8,5,limit,88517,True,,inventory_exit pos=0 fv=137.6231 quote_fv=137.6031 half_ticks=1.0
+2026-11-28T20:07:12.219+00:00,delete,CRWV,ask,137.8,5,limit,88517,True,,side_disabled target_price=0.0 target_size=0
+2026-11-28T20:07:33.508+00:00,insert,NBIS,bid,91.80000000000001,10,ioc,91000,True,,"lead-lag fv=92.1149 {'pos': 0, 'beta': 0.16, 'corr': 0.94, 'gap_ticks': -4.0, 'lead_ok': True, 'take': 'submit', 'threshold': 2.0, 'buy_edge': 3.15, 'sell_edge': -4.15}"
+2026-11-28T20:07:33.512+00:00,insert,NBIS,ask,92.3,5,limit,91003,True,,inventory_exit pos=10 fv=92.1149 quote_fv=92.0949 half_ticks=1.05
+2026-11-28T20:07:33.719+00:00,delete,NBIS,ask,92.30000000000001,5,limit,91003,True,,price_changed target_price=92.2 target_size=5
+2026-11-28T20:07:33.723+00:00,insert,NBIS,ask,92.2,5,limit,91020,True,,inventory_exit pos=10 fv=92.0326 quote_fv=92.0126 half_ticks=1.03
+2026-11-28T20:07:35.332+00:00,delete,NBIS,ask,92.2,5,limit,91020,True,,price_changed target_price=92.0 target_size=5
+2026-11-28T20:07:35.337+00:00,insert,NBIS,ask,92.0,5,limit,91189,True,,inventory_exit pos=10 fv=91.9067 quote_fv=91.8867 half_ticks=1.0
+2026-11-28T20:07:35.740+00:00,delete,NBIS,ask,92.0,5,limit,91189,True,,price_changed target_price=92.1 target_size=5
+2026-11-28T20:07:35.744+00:00,insert,NBIS,ask,92.1,5,limit,91204,True,,inventory_exit pos=10 fv=91.9524 quote_fv=91.9324 half_ticks=1.0
+2026-11-28T20:07:36.148+00:00,delete,NBIS,ask,92.10000000000001,5,limit,91204,True,,price_changed target_price=92.0 target_size=5
+2026-11-28T20:07:36.152+00:00,insert,NBIS,ask,92.0,5,limit,91343,True,,inventory_exit pos=10 fv=91.916 quote_fv=91.896 half_ticks=1.0
+2026-11-28T20:07:36.556+00:00,delete,NBIS,ask,92.0,5,limit,91343,True,,price_changed target_price=91.9 target_size=5
+2026-11-28T20:07:36.560+00:00,insert,NBIS,ask,91.9,5,limit,91394,True,,inventory_exit pos=10 fv=91.6909 quote_fv=91.6709 half_ticks=1.0
+2026-11-28T20:07:37.566+00:00,delete,NBIS,ask,91.9,5,limit,91394,True,,price_changed target_price=92.0 target_size=5
+2026-11-28T20:07:37.570+00:00,insert,NBIS,ask,92.0,5,limit,91517,True,,inventory_exit pos=10 fv=91.8228 quote_fv=91.8028 half_ticks=1.0
+2026-11-28T20:07:40.182+00:00,delete,NBIS,ask,92.0,5,limit,91517,True,,price_changed target_price=91.9 target_size=5
+2026-11-28T20:07:40.186+00:00,insert,NBIS,ask,91.9,5,limit,91903,True,,inventory_exit pos=10 fv=91.7821 quote_fv=91.7621 half_ticks=1.0
+2026-11-28T20:07:53.836+00:00,delete,NBIS,ask,91.9,5,limit,91903,True,,stop-out
+2026-11-28T20:07:53.844+00:00,insert,NBIS,ask,91.7,10,ioc,93280,True,,max_hold held=20.1s limit=20.0s pos=10
+2026-11-28T20:07:53.848+00:00,insert,NBIS,ask,91.9,5,limit,93281,True,,inventory_exit pos=0 fv=91.8003 quote_fv=91.7803 half_ticks=1.0
+2026-11-28T20:07:54.077+00:00,delete,NBIS,ask,91.9,5,limit,93281,True,,side_disabled target_price=0.0 target_size=0
+2026-11-28T20:10:35.710+00:00,insert,CRWV,ask,134.9,3,ioc,112238,True,,"lead-lag fv=133.9991 {'pos': 0, 'beta': 0.899, 'corr': 0.97, 'gap_ticks': 11.29, 'lead_ok': True, 'take': 'submit', 'threshold': 3.0, 'buy_edge': -17.01, 'sell_edge': 9.01}"
+2026-11-28T20:10:35.718+00:00,insert,CRWV,bid,133.3,3,limit,112240,True,,inventory_exit pos=-3 fv=133.9991 quote_fv=134.0051 half_ticks=6.85
+2026-11-28T20:10:35.928+00:00,delete,CRWV,bid,133.3,3,limit,112240,True,,price_changed target_price=133.4 target_size=3
+2026-11-28T20:10:35.937+00:00,insert,CRWV,bid,133.4,3,limit,112248,True,,inventory_exit pos=-3 fv=134.1122 quote_fv=134.1182 half_ticks=6.72
+2026-11-28T20:10:36.542+00:00,delete,CRWV,bid,133.4,3,limit,112248,True,,price_changed target_price=133.0 target_size=3
+2026-11-28T20:10:36.551+00:00,insert,CRWV,bid,133.0,3,limit,112383,True,,inventory_exit pos=-3 fv=133.7791 quote_fv=133.7851 half_ticks=6.85
+2026-11-28T20:10:37.156+00:00,delete,CRWV,bid,133.0,3,limit,112383,True,,price_changed target_price=133.1 target_size=3
+2026-11-28T20:10:37.165+00:00,insert,CRWV,bid,133.1,3,limit,112471,True,,inventory_exit pos=-3 fv=133.8053 quote_fv=133.8113 half_ticks=6.45
+2026-11-28T20:10:37.569+00:00,delete,CRWV,bid,133.1,3,limit,112471,True,,price_changed target_price=133.3 target_size=3
+2026-11-28T20:10:37.577+00:00,insert,CRWV,bid,133.3,3,limit,112525,True,,inventory_exit pos=-3 fv=133.9343 quote_fv=133.9403 half_ticks=6.23
+2026-11-28T20:10:37.988+00:00,insert,CRWV,bid,133.6,3,ioc,112550,True,,"lead-lag fv=134.1600 {'pos': -3, 'beta': 0.899, 'corr': 0.97, 'gap_ticks': -7.06, 'lead_ok': True, 'take': 'submit', 'threshold': 3.0, 'buy_edge': 5.6, 'sell_edge': -7.6}"
+2026-11-28T20:10:37.996+00:00,delete,CRWV,bid,133.3,3,limit,112525,True,,side_disabled target_price=0.0 target_size=0
+2026-11-28T20:10:39.620+00:00,insert,CRWV,bid,133.20000000000002,10,ioc,112795,True,,"lead-lag fv=133.8529 {'pos': 0, 'beta': 0.899, 'corr': 0.97, 'gap_ticks': -8.45, 'lead_ok': True, 'take': 'submit', 'threshold': 3.0, 'buy_edge': 6.53, 'sell_edge': -8.53}"
+2026-11-28T20:10:39.627+00:00,insert,CRWV,ask,134.4,5,limit,112796,True,,inventory_exit pos=10 fv=133.8529 quote_fv=133.8329 half_ticks=5.14
+2026-11-28T20:10:39.839+00:00,delete,CRWV,ask,134.4,5,limit,112796,True,,price_changed target_price=134.5 target_size=5
+2026-11-28T20:10:39.847+00:00,insert,CRWV,ask,134.5,5,limit,112800,True,,inventory_exit pos=10 fv=133.9771 quote_fv=133.9571 half_ticks=5.02
+2026-11-28T20:10:40.050+00:00,delete,CRWV,ask,134.5,5,limit,112800,True,,price_changed target_price=134.4 target_size=5
+2026-11-28T20:10:40.058+00:00,insert,CRWV,ask,134.4,5,limit,112865,True,,inventory_exit pos=10 fv=133.8837 quote_fv=133.8637 half_ticks=4.93
+2026-11-28T20:10:40.261+00:00,delete,CRWV,ask,134.4,5,limit,112865,True,,price_changed target_price=134.3 target_size=5
+2026-11-28T20:10:40.269+00:00,insert,CRWV,ask,134.3,5,limit,112902,True,,inventory_exit pos=10 fv=133.7492 quote_fv=133.7292 half_ticks=4.83
+2026-11-28T20:10:40.673+00:00,delete,CRWV,ask,134.3,5,limit,112902,True,,price_changed target_price=134.0 target_size=5
+2026-11-28T20:10:40.681+00:00,insert,CRWV,ask,134.0,5,limit,112929,True,,inventory_exit pos=10 fv=133.4984 quote_fv=133.4784 half_ticks=4.63
+2026-11-28T20:10:41.088+00:00,delete,CRWV,ask,134.0,5,limit,112929,True,,price_changed target_price=133.9 target_size=5
+2026-11-28T20:10:41.096+00:00,insert,CRWV,ask,133.9,5,limit,113019,True,,inventory_exit pos=10 fv=133.4161 quote_fv=133.3961 half_ticks=4.45
+2026-11-28T20:10:41.700+00:00,delete,CRWV,ask,133.9,5,limit,113019,True,,price_changed target_price=133.8 target_size=5
+2026-11-28T20:10:41.709+00:00,insert,CRWV,ask,133.8,5,limit,113108,True,,inventory_exit pos=10 fv=133.3077 quote_fv=133.2877 half_ticks=4.19
+2026-11-28T20:10:42.715+00:00,delete,CRWV,ask,133.8,5,limit,113108,True,,price_changed target_price=133.5 target_size=5
+2026-11-28T20:10:42.723+00:00,insert,CRWV,ask,133.5,5,limit,113228,True,,inventory_exit pos=10 fv=133.0625 quote_fv=133.0425 half_ticks=3.79
+2026-11-28T20:10:43.127+00:00,delete,CRWV,ask,133.5,5,limit,113228,True,,price_changed target_price=133.6 target_size=5
+2026-11-28T20:10:43.135+00:00,insert,CRWV,ask,133.6,5,limit,113302,True,,inventory_exit pos=10 fv=133.2096 quote_fv=133.1896 half_ticks=3.64
+2026-11-28T20:10:44.350+00:00,delete,CRWV,ask,133.6,5,limit,113302,True,,price_changed target_price=133.5 target_size=5
+2026-11-28T20:10:44.357+00:00,insert,CRWV,ask,133.5,5,limit,113491,True,,inventory_exit pos=10 fv=133.1922 quote_fv=133.1722 half_ticks=3.22
+2026-11-28T20:10:44.761+00:00,delete,CRWV,ask,133.5,5,limit,113491,True,,price_changed target_price=133.4 target_size=5
+2026-11-28T20:10:44.769+00:00,insert,CRWV,ask,133.4,5,limit,113512,True,,inventory_exit pos=10 fv=133.0816 quote_fv=133.0616 half_ticks=3.09
+2026-11-28T20:10:45.180+00:00,delete,CRWV,ask,133.4,5,limit,113512,True,,price_changed target_price=133.5 target_size=5
+2026-11-28T20:10:45.189+00:00,insert,CRWV,ask,133.5,5,limit,113602,True,,inventory_exit pos=10 fv=133.1349 quote_fv=133.1149 half_ticks=2.96
+2026-11-28T20:10:45.593+00:00,delete,CRWV,ask,133.5,5,limit,113602,True,,price_changed target_price=133.4 target_size=5
+2026-11-28T20:10:45.601+00:00,insert,CRWV,ask,133.4,5,limit,113637,True,,inventory_exit pos=10 fv=133.1284 quote_fv=133.1084 half_ticks=2.84
+2026-11-28T20:10:49.418+00:00,delete,CRWV,ask,133.4,5,limit,113637,True,,price_changed target_price=133.3 target_size=5
+2026-11-28T20:10:49.426+00:00,insert,CRWV,ask,133.3,5,limit,114090,True,,inventory_exit pos=10 fv=133.1235 quote_fv=133.1035 half_ticks=1.94
+2026-11-28T20:10:50.439+00:00,delete,CRWV,ask,133.3,5,limit,114090,True,,price_changed target_price=133.4 target_size=5
+2026-11-28T20:10:50.447+00:00,insert,CRWV,ask,133.4,5,limit,114181,True,,inventory_exit pos=10 fv=133.1907 quote_fv=133.1707 half_ticks=1.75
+2026-11-28T20:10:53.461+00:00,delete,CRWV,ask,133.4,5,limit,114181,True,,price_changed target_price=133.3 target_size=5
+2026-11-28T20:10:53.470+00:00,insert,CRWV,ask,133.3,5,limit,114606,True,,inventory_exit pos=10 fv=133.1816 quote_fv=133.1616 half_ticks=1.29
+2026-11-28T20:10:54.074+00:00,delete,CRWV,ask,133.3,5,limit,114606,True,,price_changed target_price=133.4 target_size=5
+2026-11-28T20:10:54.082+00:00,insert,CRWV,ask,133.4,5,limit,114709,True,,inventory_exit pos=10 fv=133.2573 quote_fv=133.2373 half_ticks=1.22
+2026-11-28T20:10:55.101+00:00,insert,CRWV,ask,133.4,5,limit,114908,True,,inventory_exit pos=5 fv=133.2819 quote_fv=133.2719 half_ticks=1.12
+2026-11-28T20:13:56.443+00:00,insert,SNDK,bid,52.400000000000006,10,ioc,136062,True,,"lead-lag fv=52.9921 {'pos': 0, 'beta': 0.211, 'corr': 0.6, 'gap_ticks': -8.29, 'lead_ok': True, 'take': 'submit', 'threshold': 2.0, 'buy_edge': 5.92, 'sell_edge': -6.92}"
+2026-11-28T20:13:56.451+00:00,insert,SNDK,ask,53.2,5,limit,136063,True,,inventory_exit pos=10 fv=52.9921 quote_fv=52.9721 half_ticks=2.27
+2026-11-28T20:13:56.663+00:00,delete,SNDK,ask,53.2,5,limit,136063,True,,price_changed target_price=53.3 target_size=5
+2026-11-28T20:13:56.672+00:00,insert,SNDK,ask,53.3,5,limit,136082,True,,inventory_exit pos=10 fv=53.0334 quote_fv=53.0134 half_ticks=2.22
+2026-11-28T20:13:56.875+00:00,delete,SNDK,ask,53.300000000000004,5,limit,136082,True,,price_changed target_price=53.4 target_size=5
+2026-11-28T20:13:56.883+00:00,insert,SNDK,ask,53.4,5,limit,136091,True,,inventory_exit pos=10 fv=53.1531 quote_fv=53.1331 half_ticks=2.17
+2026-11-28T20:13:57.087+00:00,delete,SNDK,ask,53.400000000000006,5,limit,136091,True,,price_changed target_price=53.3 target_size=5
+2026-11-28T20:13:57.095+00:00,insert,SNDK,ask,53.3,5,limit,136169,True,,inventory_exit pos=10 fv=53.0737 quote_fv=53.0537 half_ticks=2.13
+2026-11-28T20:13:57.701+00:00,delete,SNDK,ask,53.300000000000004,5,limit,136169,True,,price_changed target_price=52.5 target_size=5
+2026-11-28T20:13:57.710+00:00,insert,SNDK,ask,52.5,5,limit,136225,True,,inventory_exit pos=10 fv=52.3135 quote_fv=52.2935 half_ticks=2.0
+2026-11-28T20:13:58.314+00:00,delete,SNDK,ask,52.5,5,limit,136225,True,,price_changed target_price=52.6 target_size=5
+2026-11-28T20:13:58.322+00:00,insert,SNDK,ask,52.6,5,limit,136314,True,,inventory_exit pos=10 fv=52.3345 quote_fv=52.3145 half_ticks=1.88
+2026-11-28T20:13:58.525+00:00,delete,SNDK,ask,52.6,5,limit,136314,True,,price_changed target_price=52.5 target_size=5
+2026-11-28T20:13:58.533+00:00,insert,SNDK,ask,52.5,5,limit,136354,True,,inventory_exit pos=10 fv=52.2991 quote_fv=52.2791 half_ticks=1.86
+2026-11-28T20:14:01.547+00:00,delete,SNDK,ask,52.5,5,limit,136354,True,,price_changed target_price=52.4 target_size=5
+2026-11-28T20:14:01.555+00:00,insert,SNDK,ask,52.4,5,limit,136755,True,,inventory_exit pos=10 fv=52.257 quote_fv=52.237 half_ticks=1.37
+2026-11-28T20:14:02.570+00:00,delete,SNDK,ask,52.400000000000006,5,limit,136755,True,,price_changed target_price=52.5 target_size=5
+2026-11-28T20:14:02.579+00:00,insert,SNDK,ask,52.5,5,limit,136902,True,,inventory_exit pos=10 fv=52.3082 quote_fv=52.2882 half_ticks=1.24
+2026-11-28T20:14:03.183+00:00,delete,SNDK,ask,52.5,5,limit,136902,True,,price_changed target_price=52.4 target_size=5
+2026-11-28T20:14:03.192+00:00,insert,SNDK,ask,52.4,5,limit,137015,True,,inventory_exit pos=10 fv=52.2373 quote_fv=52.2173 half_ticks=1.19
+2026-11-28T20:14:04.198+00:00,insert,SNDK,ask,52.4,5,limit,137135,True,,inventory_exit pos=5 fv=52.2668 quote_fv=52.2568 half_ticks=1.07
+2026-11-28T20:14:06.219+00:00,delete,SNDK,ask,52.400000000000006,5,limit,137135,True,,price_changed target_price=52.5 target_size=5
+2026-11-28T20:14:06.227+00:00,insert,SNDK,ask,52.5,5,limit,137395,True,,inventory_exit pos=5 fv=52.3277 quote_fv=52.3177 half_ticks=1.0
+2026-11-28T20:16:26.404+00:00,insert,CRWV,bid,138.1,10,ioc,152819,True,,"lead-lag fv=140.0164 {'pos': 0, 'beta': 0.896, 'corr': 0.95, 'gap_ticks': -25.24, 'lead_ok': True, 'take': 'submit', 'threshold': 3.0, 'buy_edge': 19.16, 'sell_edge': -65.16}"
+2026-11-28T20:16:26.412+00:00,insert,CRWV,ask,141.0,5,limit,152821,True,,inventory_exit pos=10 fv=140.0164 quote_fv=139.9964 half_ticks=9.09
+2026-11-28T20:16:26.623+00:00,delete,CRWV,ask,141.0,5,limit,152821,True,,price_changed target_price=139.2 target_size=5
+2026-11-28T20:16:26.632+00:00,insert,CRWV,ask,139.2,5,limit,152859,True,,inventory_exit pos=10 fv=138.3086 quote_fv=138.2886 half_ticks=9.02
+2026-11-28T20:16:27.237+00:00,delete,CRWV,ask,139.20000000000002,5,limit,152859,True,,price_changed target_price=138.5 target_size=5
+2026-11-28T20:16:27.244+00:00,insert,CRWV,ask,138.5,5,limit,152961,True,,inventory_exit pos=10 fv=137.6113 quote_fv=137.5913 half_ticks=8.48
+2026-11-28T20:16:27.447+00:00,delete,CRWV,ask,138.5,5,limit,152961,True,,price_changed target_price=138.0 target_size=5
+2026-11-28T20:16:27.455+00:00,insert,CRWV,ask,138.0,5,limit,152970,True,,inventory_exit pos=10 fv=137.1768 quote_fv=137.1568 half_ticks=8.31
+2026-11-28T20:16:27.658+00:00,insert,CRWV,ask,138.2,5,limit,152990,True,,inventory_exit pos=5 fv=137.3084 quote_fv=137.2984 half_ticks=8.52
+2026-11-28T20:16:27.869+00:00,delete,CRWV,ask,138.20000000000002,5,limit,152990,True,,price_changed target_price=138.7 target_size=5
+2026-11-28T20:16:27.877+00:00,insert,CRWV,ask,138.7,5,limit,153002,True,,inventory_exit pos=5 fv=137.843 quote_fv=137.833 half_ticks=8.34
+2026-11-28T20:16:28.080+00:00,delete,CRWV,ask,138.70000000000002,5,limit,153002,True,,price_changed target_price=138.2 target_size=5
+2026-11-28T20:16:28.089+00:00,insert,CRWV,ask,138.2,5,limit,153056,True,,inventory_exit pos=5 fv=137.3084 quote_fv=137.2984 half_ticks=8.17
+2026-11-28T20:18:32.415+00:00,insert,NBIS,ask,93.0,10,ioc,167735,True,,"lead-lag fv=92.6943 {'pos': 0, 'beta': 0.162, 'corr': 0.7, 'gap_ticks': 5.26, 'lead_ok': True, 'take': 'submit', 'threshold': 2.0, 'buy_edge': -6.06, 'sell_edge': 3.06}"
+2026-11-28T20:18:32.425+00:00,insert,NBIS,bid,92.4,5,limit,167736,True,,inventory_exit pos=-10 fv=92.6943 quote_fv=92.7143 half_ticks=2.4
+2026-11-28T20:18:32.636+00:00,delete,NBIS,bid,92.4,5,limit,167736,True,,price_changed target_price=92.1 target_size=5
+2026-11-28T20:18:32.645+00:00,insert,NBIS,bid,92.1,5,limit,167771,True,,inventory_exit pos=-10 fv=92.3427 quote_fv=92.3627 half_ticks=2.55
+2026-11-28T20:18:32.848+00:00,delete,NBIS,bid,92.10000000000001,5,limit,167771,True,,price_changed target_price=92.3 target_size=5
+2026-11-28T20:18:32.857+00:00,insert,NBIS,bid,92.3,5,limit,167784,True,,inventory_exit pos=-10 fv=92.6227 quote_fv=92.6427 half_ticks=2.51
+2026-11-28T20:18:33.662+00:00,delete,NBIS,bid,92.30000000000001,5,limit,167784,True,,price_changed target_price=92.5 target_size=5
+2026-11-28T20:18:33.670+00:00,insert,NBIS,bid,92.5,5,limit,167925,True,,inventory_exit pos=-10 fv=92.7389 quote_fv=92.7589 half_ticks=2.42
+2026-11-28T20:18:34.080+00:00,insert,NBIS,ask,92.9,10,ioc,167982,True,,"lead-lag fv=92.6939 {'pos': -10, 'beta': 0.149, 'corr': 0.86, 'gap_ticks': 4.08, 'lead_ok': True, 'take': 'submit', 'threshold': 2.0, 'buy_edge': -4.06, 'sell_edge': 2.06}"
+2026-11-28T20:18:34.893+00:00,delete,NBIS,bid,92.5,5,limit,167925,True,,price_changed target_price=92.4 target_size=5
+2026-11-28T20:18:34.902+00:00,insert,NBIS,bid,92.4,5,limit,168070,True,,inventory_exit pos=-20 fv=92.64 quote_fv=92.68 half_ticks=2.15
+2026-11-28T20:18:35.305+00:00,delete,NBIS,bid,92.4,5,limit,168070,True,,price_changed target_price=92.8 target_size=5
+2026-11-28T20:18:35.314+00:00,insert,NBIS,bid,92.8,5,limit,168168,True,,inventory_exit pos=-20 fv=93.034 quote_fv=93.074 half_ticks=2.09
+2026-11-28T20:18:35.518+00:00,delete,NBIS,bid,92.80000000000001,5,limit,168168,True,,price_changed target_price=92.9 target_size=5
+2026-11-28T20:18:35.527+00:00,insert,NBIS,bid,92.9,5,limit,168197,True,,inventory_exit pos=-20 fv=93.0979 quote_fv=93.1379 half_ticks=2.04
+2026-11-28T20:18:35.748+00:00,insert,NBIS,bid,92.4,5,limit,168216,True,,inventory_exit pos=-15 fv=92.6633 quote_fv=92.6933 half_ticks=2.01
+2026-11-28T20:18:36.353+00:00,delete,NBIS,bid,92.4,5,limit,168216,True,,price_changed target_price=92.5 target_size=5
+2026-11-28T20:18:36.362+00:00,insert,NBIS,bid,92.5,5,limit,168348,True,,inventory_exit pos=-15 fv=92.6687 quote_fv=92.6987 half_ticks=1.9
+2026-11-28T20:18:36.766+00:00,delete,NBIS,bid,92.5,5,limit,168348,True,,price_changed target_price=92.7 target_size=5
+2026-11-28T20:18:36.776+00:00,insert,NBIS,bid,92.7,5,limit,168398,True,,inventory_exit pos=-15 fv=92.8661 quote_fv=92.8961 half_ticks=1.84
+2026-11-28T20:18:37.983+00:00,delete,NBIS,bid,92.7,5,limit,168398,True,,price_changed target_price=92.8 target_size=5
+2026-11-28T20:18:37.992+00:00,insert,NBIS,bid,92.8,5,limit,168530,True,,inventory_exit pos=-15 fv=92.9583 quote_fv=92.9883 half_ticks=1.63
+2026-11-28T20:18:38.195+00:00,insert,NBIS,bid,92.7,5,limit,168606,True,,inventory_exit pos=-10 fv=92.8767 quote_fv=92.8967 half_ticks=1.61
+2026-11-28T20:18:38.607+00:00,insert,NBIS,bid,92.7,5,limit,168661,True,,inventory_exit pos=-5 fv=92.8892 quote_fv=92.8992 half_ticks=1.55
+2026-11-28T20:18:38.818+00:00,delete,NBIS,bid,92.7,5,limit,168661,True,,price_changed target_price=92.6 target_size=5
+2026-11-28T20:18:38.827+00:00,insert,NBIS,bid,92.6,5,limit,168667,True,,inventory_exit pos=-5 fv=92.8093 quote_fv=92.8193 half_ticks=1.52
+2026-11-28T20:18:39.833+00:00,delete,NBIS,bid,92.60000000000001,5,limit,168667,True,,price_changed target_price=92.7 target_size=5
+2026-11-28T20:18:39.842+00:00,insert,NBIS,bid,92.7,5,limit,168808,True,,inventory_exit pos=-5 fv=92.8453 quote_fv=92.8553 half_ticks=1.37
+2026-11-28T20:23:22.432+00:00,insert,CRWV,ask,139.20000000000002,5,ioc,204890,True,,"lead-lag fv=138.8828 {'pos': 0, 'beta': 0.641, 'corr': 0.82, 'gap_ticks': 4.0, 'lead_ok': True, 'take': 'submit', 'threshold': 3.0, 'buy_edge': -4.17, 'sell_edge': 3.17}"
+2026-11-28T20:23:22.440+00:00,insert,CRWV,bid,138.7,5,limit,204891,True,,inventory_exit pos=-5 fv=138.8828 quote_fv=138.8928 half_ticks=1.0
+2026-11-28T20:23:22.651+00:00,delete,CRWV,bid,138.70000000000002,5,limit,204891,True,,price_changed target_price=138.9 target_size=5
+2026-11-28T20:23:22.659+00:00,insert,CRWV,bid,138.9,5,limit,204900,True,,inventory_exit pos=-5 fv=138.9932 quote_fv=139.0032 half_ticks=1.0
+2026-11-28T20:23:22.861+00:00,delete,CRWV,bid,138.9,5,limit,204900,True,,price_changed target_price=138.8 target_size=5
+2026-11-28T20:23:22.869+00:00,insert,CRWV,bid,138.8,5,limit,204923,True,,inventory_exit pos=-5 fv=138.9628 quote_fv=138.9728 half_ticks=1.0
+2026-11-28T20:23:23.473+00:00,delete,CRWV,bid,138.8,5,limit,204923,True,,price_changed target_price=138.9 target_size=5
+2026-11-28T20:23:23.480+00:00,insert,CRWV,bid,138.9,5,limit,204999,True,,inventory_exit pos=-5 fv=139.0336 quote_fv=139.0436 half_ticks=1.0
+2026-11-28T20:23:24.687+00:00,delete,CRWV,bid,138.9,5,limit,204999,True,,price_changed target_price=139.0 target_size=5
+2026-11-28T20:23:24.695+00:00,insert,CRWV,bid,139.0,5,limit,205057,True,,inventory_exit pos=-5 fv=139.1151 quote_fv=139.1251 half_ticks=1.0
+2026-11-28T20:23:24.898+00:00,delete,CRWV,bid,139.0,5,limit,205057,True,,price_changed target_price=138.9 target_size=5
+2026-11-28T20:23:24.906+00:00,insert,CRWV,bid,138.9,5,limit,205063,True,,inventory_exit pos=-5 fv=139.0715 quote_fv=139.0815 half_ticks=1.0
+2026-11-28T20:23:25.109+00:00,delete,CRWV,bid,138.9,5,limit,205063,True,,price_changed target_price=139.0 target_size=5
+2026-11-28T20:23:25.116+00:00,insert,CRWV,bid,139.0,5,limit,205145,True,,inventory_exit pos=-5 fv=139.111 quote_fv=139.121 half_ticks=1.0
+2026-11-28T20:23:26.322+00:00,delete,CRWV,bid,139.0,5,limit,205145,True,,price_changed target_price=138.9 target_size=5
+2026-11-28T20:23:26.330+00:00,insert,CRWV,bid,138.9,5,limit,205262,True,,inventory_exit pos=-5 fv=139.0687 quote_fv=139.0787 half_ticks=1.0
+2026-11-28T20:23:26.733+00:00,delete,CRWV,bid,138.9,5,limit,205262,True,,price_changed target_price=139.0 target_size=5
+2026-11-28T20:23:26.741+00:00,insert,CRWV,bid,139.0,5,limit,205293,True,,inventory_exit pos=-5 fv=139.1154 quote_fv=139.1254 half_ticks=1.0
+2026-11-28T20:23:47.961+00:00,insert,CRWV,bid,137.5,10,ioc,207876,True,,"lead-lag fv=137.8348 {'pos': 0, 'beta': 0.565, 'corr': 0.83, 'gap_ticks': -6.5, 'lead_ok': True, 'take': 'submit', 'threshold': 3.0, 'buy_edge': 3.35, 'sell_edge': -5.35}"
+2026-11-28T20:23:47.969+00:00,insert,CRWV,ask,138.1,5,limit,207877,True,,inventory_exit pos=10 fv=137.8348 quote_fv=137.8148 half_ticks=2.01
+2026-11-28T20:23:48.580+00:00,delete,CRWV,ask,138.1,5,limit,207877,True,,price_changed target_price=137.7 target_size=5
+2026-11-28T20:23:48.588+00:00,insert,CRWV,ask,137.7,5,limit,207975,True,,inventory_exit pos=10 fv=137.4464 quote_fv=137.4264 half_ticks=1.97
+2026-11-28T20:23:48.790+00:00,delete,CRWV,ask,137.70000000000002,5,limit,207975,True,,price_changed target_price=137.8 target_size=5
+2026-11-28T20:23:48.798+00:00,insert,CRWV,ask,137.8,5,limit,207987,True,,inventory_exit pos=10 fv=137.5816 quote_fv=137.5616 half_ticks=1.96
+2026-11-28T20:23:49.603+00:00,delete,CRWV,ask,137.8,5,limit,207987,True,,price_changed target_price=137.7 target_size=5
+2026-11-28T20:23:49.610+00:00,insert,CRWV,ask,137.7,5,limit,208062,True,,inventory_exit pos=10 fv=137.4742 quote_fv=137.4542 half_ticks=1.81
+2026-11-28T20:23:49.813+00:00,delete,CRWV,ask,137.70000000000002,5,limit,208062,True,,price_changed target_price=137.5 target_size=5
+2026-11-28T20:23:49.820+00:00,insert,CRWV,ask,137.5,5,limit,208068,True,,inventory_exit pos=10 fv=137.2742 quote_fv=137.2542 half_ticks=1.77
+2026-11-28T20:23:51.228+00:00,delete,CRWV,ask,137.5,5,limit,208068,True,,price_changed target_price=137.6 target_size=5
+2026-11-28T20:23:51.236+00:00,insert,CRWV,ask,137.6,5,limit,208256,True,,inventory_exit pos=10 fv=137.3974 quote_fv=137.3774 half_ticks=1.53
+2026-11-28T20:23:51.639+00:00,delete,CRWV,ask,137.6,5,limit,208256,True,,price_changed target_price=137.4 target_size=5
+2026-11-28T20:23:51.646+00:00,insert,CRWV,ask,137.4,5,limit,208279,True,,inventory_exit pos=10 fv=137.1955 quote_fv=137.1755 half_ticks=1.47
+2026-11-28T20:23:51.849+00:00,delete,CRWV,ask,137.4,5,limit,208279,True,,price_changed target_price=137.5 target_size=5
+2026-11-28T20:23:51.857+00:00,insert,CRWV,ask,137.5,5,limit,208282,True,,inventory_exit pos=10 fv=137.3142 quote_fv=137.2942 half_ticks=1.44
+2026-11-28T20:23:52.863+00:00,delete,CRWV,ask,137.5,5,limit,208282,True,,price_changed target_price=137.4 target_size=5
+2026-11-28T20:23:52.870+00:00,insert,CRWV,ask,137.4,5,limit,208429,True,,inventory_exit pos=10 fv=137.2873 quote_fv=137.2673 half_ticks=1.32
+2026-11-28T20:23:54.077+00:00,delete,CRWV,ask,137.4,5,limit,208429,True,,price_changed target_price=137.5 target_size=5
+2026-11-28T20:23:54.084+00:00,insert,CRWV,ask,137.5,5,limit,208619,True,,inventory_exit pos=10 fv=137.3275 quote_fv=137.3075 half_ticks=1.17
+2026-11-28T20:23:54.688+00:00,delete,CRWV,ask,137.5,5,limit,208619,True,,price_changed target_price=137.6 target_size=5
+2026-11-28T20:23:54.696+00:00,insert,CRWV,ask,137.6,5,limit,208688,True,,inventory_exit pos=10 fv=137.4139 quote_fv=137.3939 half_ticks=1.1
+2026-11-28T20:23:55.100+00:00,delete,CRWV,ask,137.6,5,limit,208688,True,,price_changed target_price=137.5 target_size=5
+2026-11-28T20:23:55.107+00:00,insert,CRWV,ask,137.5,5,limit,208787,True,,inventory_exit pos=10 fv=137.3924 quote_fv=137.3724 half_ticks=1.08
+2026-11-28T20:23:59.339+00:00,insert,CRWV,ask,137.5,5,limit,209315,True,,inventory_exit pos=5 fv=137.388 quote_fv=137.378 half_ticks=1.0
+2026-11-28T20:43:15.180+00:00,insert,CRWV,bid,138.6,8,ioc,338270,True,,"lead-lag fv=138.9976 {'pos': 0, 'beta': 0.613, 'corr': 0.76, 'gap_ticks': -5.0, 'lead_ok': True, 'take': 'submit', 'threshold': 3.0, 'buy_edge': 3.98, 'sell_edge': -6.98}"
+2026-11-28T20:43:15.187+00:00,insert,CRWV,ask,139.1,5,limit,338272,True,,inventory_exit pos=8 fv=138.9976 quote_fv=138.9816 half_ticks=1.0
+2026-11-28T20:43:15.397+00:00,delete,CRWV,ask,139.1,5,limit,338272,True,,price_changed target_price=139.0 target_size=5
+2026-11-28T20:43:15.406+00:00,insert,CRWV,ask,139.0,5,limit,338305,True,,inventory_exit pos=8 fv=138.8424 quote_fv=138.8264 half_ticks=1.0
+2026-11-28T20:43:16.012+00:00,delete,CRWV,ask,139.0,5,limit,338305,True,,price_changed target_price=138.9 target_size=5
+2026-11-28T20:43:16.021+00:00,insert,CRWV,ask,138.9,5,limit,338379,True,,inventory_exit pos=8 fv=138.7888 quote_fv=138.7728 half_ticks=1.0
+2026-11-28T20:43:16.224+00:00,delete,CRWV,ask,138.9,5,limit,338379,True,,price_changed target_price=138.7 target_size=5
+2026-11-28T20:43:16.231+00:00,insert,CRWV,ask,138.7,5,limit,338431,True,,inventory_exit pos=8 fv=138.5488 quote_fv=138.5328 half_ticks=1.0
+2026-11-28T20:43:16.434+00:00,delete,CRWV,ask,138.70000000000002,5,limit,338431,True,,price_changed target_price=138.8 target_size=5
+2026-11-28T20:43:16.442+00:00,insert,CRWV,ask,138.8,5,limit,338450,True,,inventory_exit pos=8 fv=138.6339 quote_fv=138.6179 half_ticks=1.0
+2026-11-28T20:43:17.649+00:00,delete,CRWV,ask,138.8,5,limit,338450,True,,price_changed target_price=138.7 target_size=5
+2026-11-28T20:43:17.657+00:00,insert,CRWV,ask,138.7,5,limit,338547,True,,inventory_exit pos=8 fv=138.6007 quote_fv=138.5847 half_ticks=1.0
+2026-11-28T20:43:17.860+00:00,delete,CRWV,ask,138.70000000000002,5,limit,338547,True,,price_changed target_price=138.8 target_size=5
+2026-11-28T20:43:17.867+00:00,insert,CRWV,ask,138.8,5,limit,338550,True,,inventory_exit pos=8 fv=138.6407 quote_fv=138.6247 half_ticks=1.0
+2026-11-28T20:43:18.271+00:00,delete,CRWV,ask,138.8,5,limit,338550,True,,price_changed target_price=138.6 target_size=5
+2026-11-28T20:43:18.278+00:00,insert,CRWV,ask,138.6,5,limit,338640,True,,inventory_exit pos=8 fv=138.495 quote_fv=138.479 half_ticks=1.0
+2026-11-28T20:43:18.481+00:00,delete,CRWV,ask,138.6,5,limit,338640,True,,price_changed target_price=138.7 target_size=5
+2026-11-28T20:43:18.489+00:00,insert,CRWV,ask,138.7,5,limit,338652,True,,inventory_exit pos=8 fv=138.5745 quote_fv=138.5585 half_ticks=1.0
+2026-11-28T20:43:20.097+00:00,delete,CRWV,ask,138.70000000000002,5,limit,338652,True,,price_changed target_price=138.8 target_size=5
+2026-11-28T20:43:20.104+00:00,insert,CRWV,ask,138.8,5,limit,338851,True,,inventory_exit pos=8 fv=138.6268 quote_fv=138.6108 half_ticks=1.0
+2026-11-28T20:43:20.508+00:00,delete,CRWV,ask,138.8,5,limit,338851,True,,price_changed target_price=138.6 target_size=5
+2026-11-28T20:43:20.515+00:00,insert,CRWV,ask,138.6,5,limit,338887,True,,inventory_exit pos=8 fv=138.5088 quote_fv=138.4928 half_ticks=1.0
+2026-11-28T20:43:21.321+00:00,delete,CRWV,ask,138.6,5,limit,338887,True,,price_changed target_price=138.7 target_size=5
+2026-11-28T20:43:21.329+00:00,insert,CRWV,ask,138.7,5,limit,338996,True,,inventory_exit pos=8 fv=138.5212 quote_fv=138.5052 half_ticks=1.0
+2026-11-28T20:43:23.539+00:00,delete,CRWV,ask,138.70000000000002,5,limit,338996,True,,price_changed target_price=138.8 target_size=5
+2026-11-28T20:43:23.547+00:00,insert,CRWV,ask,138.8,5,limit,339184,True,,inventory_exit pos=8 fv=138.6437 quote_fv=138.6277 half_ticks=1.0
+2026-11-28T20:43:24.151+00:00,delete,CRWV,ask,138.8,5,limit,339184,True,,price_changed target_price=138.7 target_size=5
+2026-11-28T20:43:24.153+00:00,insert,CRWV,ask,138.7,5,limit,339266,True,,inventory_exit pos=8 fv=138.595 quote_fv=138.579 half_ticks=1.0
+2026-11-28T20:43:29.776+00:00,delete,CRWV,ask,138.70000000000002,5,limit,339266,True,,price_changed target_price=138.6 target_size=5
+2026-11-28T20:43:29.784+00:00,insert,CRWV,ask,138.6,5,limit,339770,True,,inventory_exit pos=8 fv=138.4861 quote_fv=138.4701 half_ticks=1.0
+2026-11-28T20:43:30.188+00:00,insert,CRWV,ask,138.8,3,limit,339895,True,,inventory_exit pos=3 fv=138.6844 quote_fv=138.6784 half_ticks=1.0
+2026-11-28T20:44:22.629+00:00,insert,NBIS,ask,91.4,10,ioc,345904,True,,"lead-lag fv=90.9199 {'pos': 0, 'beta': 0.228, 'corr': 0.7, 'gap_ticks': 9.05, 'lead_ok': True, 'take': 'submit', 'threshold': 2.0, 'buy_edge': -13.8, 'sell_edge': 4.8}"
+2026-11-28T20:44:22.638+00:00,insert,NBIS,bid,90.6,5,limit,345906,True,,inventory_exit pos=-10 fv=90.9199 quote_fv=90.9399 half_ticks=2.65
+2026-11-28T20:44:22.849+00:00,delete,NBIS,bid,90.60000000000001,5,limit,345906,True,,price_changed target_price=90.7 target_size=5
+2026-11-28T20:44:22.851+00:00,insert,NBIS,bid,90.7,5,limit,345911,True,,inventory_exit pos=-10 fv=90.9463 quote_fv=90.9663 half_ticks=2.59
+2026-11-28T20:44:23.054+00:00,delete,NBIS,bid,90.7,5,limit,345911,True,,price_changed target_price=91.2 target_size=5
+2026-11-28T20:44:23.064+00:00,insert,NBIS,bid,91.2,5,limit,345970,True,,inventory_exit pos=-10 fv=91.4965 quote_fv=91.5165 half_ticks=2.54
+2026-11-28T20:44:23.668+00:00,delete,NBIS,bid,91.2,5,limit,345970,True,,price_changed target_price=90.5 target_size=5
+2026-11-28T20:44:23.676+00:00,insert,NBIS,bid,90.5,5,limit,346032,True,,inventory_exit pos=-10 fv=90.728 quote_fv=90.748 half_ticks=2.48
+2026-11-28T20:44:23.879+00:00,delete,NBIS,bid,90.5,5,limit,346032,True,,price_changed target_price=90.7 target_size=5
+2026-11-28T20:44:23.888+00:00,insert,NBIS,bid,90.7,5,limit,346037,True,,inventory_exit pos=-10 fv=91.0142 quote_fv=91.0342 half_ticks=2.44
+2026-11-28T20:44:24.492+00:00,delete,NBIS,bid,90.7,5,limit,346037,True,,price_changed target_price=91.1 target_size=5
+2026-11-28T20:44:24.494+00:00,insert,NBIS,bid,91.1,5,limit,346104,True,,inventory_exit pos=-10 fv=91.3421 quote_fv=91.3621 half_ticks=2.29

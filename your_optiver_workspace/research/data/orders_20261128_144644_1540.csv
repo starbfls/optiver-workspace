@@ -1,0 +1,113 @@
+recv_ts,action,instrument,side,price,volume,order_type,order_id,success,error,reason
+2026-11-28T14:50:54.081+00:00,insert,CRWV,bid,141.0,10,ioc,118728,True,,take edge=12.6
+2026-11-28T14:50:54.083+00:00,insert,CRWV,ask,142.4,5,limit,118731,True,,quote
+2026-11-28T14:50:54.286+00:00,delete,CRWV,ask,142.4,5,limit,118731,True,,requote ask 142.4->141.9
+2026-11-28T14:50:54.288+00:00,insert,CRWV,ask,141.9,5,limit,118759,True,,quote
+2026-11-28T14:50:54.491+00:00,delete,CRWV,ask,141.9,5,limit,118759,True,,requote ask 141.9->142.0
+2026-11-28T14:50:54.493+00:00,insert,CRWV,ask,142.0,5,limit,118776,True,,quote
+2026-11-28T14:50:54.695+00:00,delete,CRWV,ask,142.0,5,limit,118776,True,,requote ask 142.0->142.8
+2026-11-28T14:50:54.697+00:00,insert,CRWV,ask,142.8,5,limit,118802,True,,quote
+2026-11-28T14:50:55.101+00:00,delete,CRWV,ask,142.8,5,limit,118802,True,,requote ask 142.8->142.3
+2026-11-28T14:50:55.102+00:00,insert,CRWV,ask,142.3,5,limit,118833,True,,quote
+2026-11-28T14:50:55.509+00:00,delete,CRWV,ask,142.3,5,limit,118833,True,,requote ask 142.3->142.0
+2026-11-28T14:50:55.512+00:00,insert,CRWV,ask,142.0,5,limit,118904,True,,quote
+2026-11-28T14:50:55.714+00:00,insert,CRWV,ask,142.2,5,limit,118918,True,,quote
+2026-11-28T14:50:55.917+00:00,delete,CRWV,ask,142.20000000000002,5,limit,118918,True,,requote ask 142.20000000000002->142.1
+2026-11-28T14:50:55.919+00:00,insert,CRWV,ask,142.1,5,limit,118924,True,,quote
+2026-11-28T14:50:56.523+00:00,insert,CRWV,ask,142.3,10,ioc,118999,True,,take edge=2.6
+2026-11-28T14:50:56.525+00:00,insert,CRWV,bid,141.8,5,limit,119000,True,,quote
+2026-11-28T14:50:57.133+00:00,delete,CRWV,bid,141.8,5,limit,119000,True,,requote bid 141.8->140.7
+2026-11-28T14:50:57.134+00:00,insert,CRWV,bid,140.7,5,limit,119068,True,,quote
+2026-11-28T14:50:57.337+00:00,delete,CRWV,bid,140.70000000000002,5,limit,119068,True,,requote bid 140.70000000000002->141.2
+2026-11-28T14:50:57.339+00:00,insert,CRWV,bid,141.2,5,limit,119092,True,,quote
+2026-11-28T14:50:57.542+00:00,delete,CRWV,bid,141.20000000000002,5,limit,119092,True,,requote bid 141.20000000000002->141.0
+2026-11-28T14:50:57.544+00:00,insert,CRWV,bid,141.0,5,limit,119122,True,,quote
+2026-11-28T14:50:57.746+00:00,delete,CRWV,bid,141.0,5,limit,119122,True,,requote bid 141.0->141.6
+2026-11-28T14:50:57.748+00:00,insert,CRWV,bid,141.6,5,limit,119152,True,,quote
+2026-11-28T14:50:58.152+00:00,insert,CRWV,ask,142.5,10,ioc,119208,True,,take edge=5.6
+2026-11-28T14:50:58.154+00:00,delete,CRWV,bid,141.6,5,limit,119152,True,,requote bid 141.6->141.7
+2026-11-28T14:50:58.156+00:00,insert,CRWV,bid,141.7,5,limit,119209,True,,quote
+2026-11-28T14:50:58.559+00:00,delete,CRWV,bid,141.70000000000002,5,limit,119209,True,,requote bid 141.70000000000002->142.0
+2026-11-28T14:50:58.561+00:00,insert,CRWV,bid,142.0,5,limit,119257,True,,quote
+2026-11-28T14:50:59.566+00:00,delete,CRWV,bid,142.0,5,limit,119257,True,,requote bid 142.0->142.5
+2026-11-28T14:50:59.568+00:00,insert,CRWV,bid,142.5,5,limit,119385,True,,quote
+2026-11-28T14:51:00.373+00:00,delete,CRWV,bid,142.5,5,limit,119385,True,,requote bid 142.5->142.6
+2026-11-28T14:51:00.375+00:00,insert,CRWV,bid,142.6,5,limit,119490,True,,quote
+2026-11-28T14:51:00.578+00:00,delete,CRWV,bid,142.6,5,limit,119490,True,,requote bid 142.6->142.5
+2026-11-28T14:51:00.579+00:00,insert,CRWV,bid,142.5,5,limit,119517,True,,quote
+2026-11-28T14:51:01.384+00:00,delete,CRWV,bid,142.5,5,limit,119517,True,,requote bid 142.5->142.6
+2026-11-28T14:51:01.386+00:00,insert,CRWV,bid,142.6,5,limit,119599,True,,quote
+2026-11-28T14:51:02.191+00:00,delete,CRWV,bid,142.6,5,limit,119599,True,,requote bid 142.6->142.5
+2026-11-28T14:51:02.193+00:00,insert,CRWV,bid,142.5,5,limit,119693,True,,quote
+2026-11-28T14:51:02.396+00:00,delete,CRWV,bid,142.5,5,limit,119693,True,,requote bid 142.5->142.6
+2026-11-28T14:51:02.398+00:00,insert,CRWV,bid,142.6,5,limit,119712,True,,quote
+2026-11-28T14:51:02.801+00:00,delete,CRWV,bid,142.6,5,limit,119712,True,,requote bid 142.6->142.7
+2026-11-28T14:51:02.803+00:00,insert,CRWV,bid,142.7,5,limit,119751,True,,quote
+2026-11-28T14:51:03.006+00:00,delete,CRWV,bid,142.70000000000002,5,limit,119751,True,,requote bid 142.70000000000002->142.6
+2026-11-28T14:51:03.008+00:00,insert,CRWV,bid,142.6,5,limit,119781,True,,quote
+2026-11-28T14:51:03.211+00:00,delete,CRWV,bid,142.6,5,limit,119781,True,,requote bid 142.6->142.7
+2026-11-28T14:51:03.213+00:00,insert,CRWV,bid,142.7,5,limit,119822,True,,quote
+2026-11-28T14:51:03.616+00:00,delete,CRWV,bid,142.70000000000002,5,limit,119822,True,,requote bid 142.70000000000002->142.8
+2026-11-28T14:51:03.618+00:00,insert,CRWV,bid,142.8,5,limit,119865,True,,quote
+2026-11-28T14:51:04.624+00:00,insert,CRWV,bid,142.8,5,limit,119977,True,,quote
+2026-11-28T14:51:06.231+00:00,insert,CRWV,bid,142.7,5,limit,120174,True,,quote
+2026-11-28T14:51:06.435+00:00,delete,CRWV,bid,142.70000000000002,5,limit,120174,True,,requote bid 142.70000000000002->142.8
+2026-11-28T14:51:06.437+00:00,insert,CRWV,bid,142.8,5,limit,120196,True,,quote
+2026-11-28T14:51:07.241+00:00,delete,CRWV,bid,142.8,5,limit,120196,True,,requote bid 142.8->142.7
+2026-11-28T14:51:07.244+00:00,insert,CRWV,bid,142.7,5,limit,120297,True,,quote
+2026-11-28T14:51:07.446+00:00,delete,CRWV,bid,142.70000000000002,5,limit,120297,True,,requote bid 142.70000000000002->142.8
+2026-11-28T14:51:07.448+00:00,insert,CRWV,bid,142.8,5,limit,120316,True,,quote
+2026-11-28T14:51:08.052+00:00,delete,CRWV,bid,142.8,5,limit,120316,True,,requote bid 142.8->142.7
+2026-11-28T14:51:08.054+00:00,insert,CRWV,bid,142.7,5,limit,120384,True,,quote
+2026-11-28T14:51:08.257+00:00,delete,CRWV,bid,142.70000000000002,5,limit,120384,True,,requote bid 142.70000000000002->142.8
+2026-11-28T14:51:08.259+00:00,insert,CRWV,bid,142.8,5,limit,120403,True,,quote
+2026-11-28T14:51:10.267+00:00,insert,CRWV,bid,142.7,5,limit,120607,True,,quote
+2026-11-28T14:51:12.075+00:00,delete,CRWV,bid,142.70000000000002,5,limit,120607,True,,requote bid 142.70000000000002->142.8
+2026-11-28T14:51:12.077+00:00,insert,CRWV,bid,142.8,5,limit,120803,True,,quote
+2026-11-28T14:51:12.280+00:00,delete,CRWV,bid,142.8,5,limit,120803,True,,requote bid 142.8->142.7
+2026-11-28T14:51:12.282+00:00,insert,CRWV,bid,142.7,5,limit,120830,True,,quote
+2026-11-28T14:51:13.087+00:00,delete,CRWV,bid,142.70000000000002,5,limit,120830,True,,requote bid 142.70000000000002->142.8
+2026-11-28T14:51:13.089+00:00,insert,CRWV,bid,142.8,5,limit,120943,True,,quote
+2026-11-28T14:51:14.294+00:00,delete,CRWV,bid,142.8,5,limit,120943,True,,requote bid 142.8->142.7
+2026-11-28T14:51:14.296+00:00,insert,CRWV,bid,142.7,5,limit,121080,True,,quote
+2026-11-28T14:51:21.119+00:00,delete,CRWV,bid,142.70000000000002,5,limit,121080,True,,requote bid 142.70000000000002->142.6
+2026-11-28T14:51:21.121+00:00,insert,CRWV,bid,142.6,5,limit,121747,True,,quote
+2026-11-28T14:51:24.534+00:00,delete,CRWV,bid,142.6,5,limit,121747,True,,requote bid 142.6->142.5
+2026-11-28T14:51:24.536+00:00,insert,CRWV,bid,142.5,5,limit,122055,True,,quote
+2026-11-28T14:51:25.140+00:00,delete,CRWV,bid,142.5,5,limit,122055,True,,requote bid 142.5->142.6
+2026-11-28T14:51:25.141+00:00,insert,CRWV,bid,142.6,5,limit,122119,True,,quote
+2026-11-28T14:51:27.351+00:00,delete,CRWV,bid,142.6,5,limit,122119,True,,requote bid 142.6->142.5
+2026-11-28T14:51:27.353+00:00,insert,CRWV,bid,142.5,5,limit,122405,True,,quote
+2026-11-28T14:51:27.555+00:00,delete,CRWV,bid,142.5,5,limit,122405,True,,requote bid 142.5->142.6
+2026-11-28T14:51:27.557+00:00,insert,CRWV,bid,142.6,5,limit,122427,True,,quote
+2026-11-28T14:51:28.161+00:00,delete,CRWV,bid,142.6,5,limit,122427,True,,requote bid 142.6->142.5
+2026-11-28T14:51:28.163+00:00,insert,CRWV,bid,142.5,5,limit,122506,True,,quote
+2026-11-28T14:51:28.366+00:00,delete,CRWV,bid,142.5,5,limit,122506,True,,stop-out
+2026-11-28T14:51:28.368+00:00,insert,CRWV,bid,142.8,5,ioc,122534,True,,stop-out max hold
+2026-11-28T14:51:28.370+00:00,insert,CRWV,bid,142.5,5,limit,122535,True,,quote
+2026-11-28T14:51:28.577+00:00,delete,CRWV,bid,142.5,5,limit,122535,True,,requote bid 142.5->0.0
+2026-11-28T14:53:59.688+00:00,insert,NBIS,ask,92.4,5,ioc,136761,True,,take edge=3.8
+2026-11-28T14:53:59.690+00:00,insert,NBIS,bid,91.9,5,limit,136762,True,,quote
+2026-11-28T14:53:59.893+00:00,delete,NBIS,bid,91.9,5,limit,136762,True,,requote bid 91.9->92.2
+2026-11-28T14:53:59.895+00:00,insert,NBIS,bid,92.2,5,limit,136764,True,,quote
+2026-11-28T14:54:00.700+00:00,delete,NBIS,bid,92.2,5,limit,136764,True,,requote bid 92.2->91.8
+2026-11-28T14:54:00.702+00:00,insert,NBIS,bid,91.8,5,limit,136876,True,,quote
+2026-11-28T14:54:00.905+00:00,delete,NBIS,bid,91.80000000000001,5,limit,136876,True,,requote bid 91.80000000000001->92.3
+2026-11-28T14:54:00.907+00:00,insert,NBIS,bid,92.3,5,limit,136885,True,,quote
+2026-11-28T14:54:01.712+00:00,delete,NBIS,bid,92.30000000000001,5,limit,136885,True,,requote bid 92.30000000000001->92.4
+2026-11-28T14:54:01.714+00:00,insert,NBIS,bid,92.4,5,limit,136990,True,,quote
+2026-11-28T14:54:02.118+00:00,insert,NBIS,bid,92.5,6,ioc,137070,True,,take edge=2.2
+2026-11-28T14:54:02.120+00:00,insert,NBIS,ask,92.9,5,limit,137071,True,,quote
+2026-11-28T14:54:02.529+00:00,delete,NBIS,ask,92.9,5,limit,137071,True,,requote ask 92.9->92.8
+2026-11-28T14:54:02.531+00:00,insert,NBIS,ask,92.8,5,limit,137116,True,,quote
+2026-11-28T14:54:02.733+00:00,delete,NBIS,ask,92.80000000000001,5,limit,137116,True,,requote ask 92.80000000000001->93.0
+2026-11-28T14:54:02.735+00:00,insert,NBIS,ask,93.0,5,limit,137136,True,,quote
+2026-11-28T14:54:02.938+00:00,delete,NBIS,ask,93.0,5,limit,137136,True,,requote ask 93.0->92.8
+2026-11-28T14:54:02.940+00:00,insert,NBIS,ask,92.8,5,limit,137154,True,,quote
+2026-11-28T14:54:03.547+00:00,delete,NBIS,ask,92.80000000000001,5,limit,137154,True,,requote ask 92.80000000000001->92.7
+2026-11-28T14:54:03.549+00:00,insert,NBIS,ask,92.7,5,limit,137246,True,,quote
+2026-11-28T14:54:03.752+00:00,delete,NBIS,ask,92.7,5,limit,137246,True,,requote ask 92.7->92.6
+2026-11-28T14:54:03.753+00:00,insert,NBIS,ask,92.6,5,limit,137262,True,,quote
+2026-11-28T14:54:03.956+00:00,delete,NBIS,ask,92.60000000000001,5,limit,137262,True,,requote ask 92.60000000000001->92.7
+2026-11-28T14:54:03.958+00:00,insert,NBIS,ask,92.7,5,limit,137281,True,,quote
+2026-11-28T14:54:04.562+00:00,insert,NBIS,ask,92.7,1,limit,137372,True,,quote

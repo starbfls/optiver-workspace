@@ -1,0 +1,19 @@
+recv_ts,action,instrument,side,price,volume,order_type,order_id,success,error,reason
+2026-11-28T23:21:31.341+00:00,insert,NBIS,bid,92.2,5,ioc,69274,True,,take alpha=+1.01 edge=0.51 th=0.37 pos=0
+2026-11-28T23:21:31.545+00:00,insert,NBIS,ask,92.3,5,limit,69287,True,,exit_passive pos=5 alpha=-0.02
+2026-11-28T23:21:33.160+00:00,delete,NBIS,ask,92.30000000000001,5,limit,69287,True,,requote
+2026-11-28T23:21:33.162+00:00,insert,NBIS,ask,92.2,5,limit,69490,True,,exit_passive pos=5 alpha=-0.36
+2026-11-28T23:21:38.203+00:00,delete,NBIS,ask,92.2,5,limit,69490,True,,requote
+2026-11-28T23:21:38.205+00:00,insert,NBIS,ask,92.1,5,limit,70060,True,,exit_passive pos=5 alpha=+0.04
+2026-11-28T23:23:06.012+00:00,insert,VRT,ask,69.7,10,ioc,78573,True,,take alpha=-2.16 edge=1.16 th=0.70 pos=0
+2026-11-28T23:23:06.215+00:00,insert,VRT,bid,68.6,10,limit,78652,True,,exit_passive pos=-10 alpha=-0.57
+2026-11-28T23:23:08.032+00:00,insert,NBIS,bid,92.0,5,ioc,78874,True,,take alpha=+0.93 edge=0.43 th=0.34 pos=0
+2026-11-28T23:23:08.034+00:00,delete,VRT,bid,68.60000000000001,5,limit,78652,True,,requote
+2026-11-28T23:23:08.036+00:00,insert,VRT,bid,68.5,5,limit,78875,True,,exit_passive pos=-5 alpha=-0.60
+2026-11-28T23:23:08.240+00:00,insert,NBIS,ask,92.1,5,limit,78914,True,,exit_passive pos=5 alpha=+1.00
+2026-11-28T23:23:09.656+00:00,delete,NBIS,ask,92.10000000000001,5,limit,78914,True,,requote
+2026-11-28T23:23:09.658+00:00,insert,NBIS,ask,92.2,5,limit,79066,True,,exit_passive pos=5 alpha=+0.57
+2026-11-28T23:23:10.065+00:00,delete,NBIS,ask,92.2,5,limit,79066,True,,requote
+2026-11-28T23:23:10.066+00:00,insert,NBIS,ask,92.1,5,limit,79122,True,,exit_passive pos=5 alpha=+0.39
+2026-11-28T23:23:11.280+00:00,insert,VRT,bid,68.6,5,ioc,79270,True,,exit reversal(0.05) pos=-5 alpha=+0.55
+2026-11-28T23:23:11.282+00:00,delete,VRT,bid,68.5,5,limit,78875,True,,not_wanted

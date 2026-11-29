@@ -1,0 +1,615 @@
+recv_ts,action,instrument,side,price,volume,order_type,order_id,success,error,reason
+2026-11-28T22:02:05.067+00:00,insert,CRWV,bid,143.5,6,ioc,126518,True,,take alpha=+0.88 edge=0.38 th=0.30 pos=0
+2026-11-28T22:02:05.279+00:00,insert,CRWV,ask,143.6,6,limit,126530,True,,exit_passive pos=6 alpha=+0.88
+2026-11-28T22:02:30.090+00:00,insert,CRWV,bid,143.9,1,ioc,128649,True,,take alpha=+0.80 edge=0.30 th=0.30 pos=0
+2026-11-28T22:02:30.297+00:00,insert,CRWV,ask,144.0,1,limit,128669,True,,exit_passive pos=1 alpha=+0.80
+2026-11-28T22:02:33.119+00:00,delete,CRWV,ask,144.0,1,limit,128669,True,,requote
+2026-11-28T22:02:33.121+00:00,insert,CRWV,ask,143.9,1,limit,128893,True,,exit_passive pos=1 alpha=-0.33
+2026-11-28T22:02:34.130+00:00,delete,CRWV,ask,143.9,1,limit,128893,True,,requote
+2026-11-28T22:02:34.132+00:00,insert,CRWV,ask,144.0,1,limit,128991,True,,exit_passive pos=1 alpha=+0.58
+2026-11-28T22:02:35.140+00:00,delete,CRWV,ask,144.0,1,limit,128991,True,,requote
+2026-11-28T22:02:35.142+00:00,insert,CRWV,ask,143.9,1,limit,129102,True,,exit_passive pos=1 alpha=+0.08
+2026-11-28T22:02:36.155+00:00,insert,CRWV,bid,143.9,5,ioc,129188,True,,take alpha=+0.93 edge=0.43 th=0.30 pos=0
+2026-11-28T22:02:36.365+00:00,insert,CRWV,ask,144.0,5,limit,129208,True,,exit_passive pos=5 alpha=-0.12
+2026-11-28T22:02:39.591+00:00,insert,CRWV,ask,143.9,5,ioc,129461,True,,exit reversal(0.07) pos=5 alpha=-0.57
+2026-11-28T22:02:39.593+00:00,delete,CRWV,ask,144.0,5,limit,129208,True,,not_wanted
+2026-11-28T22:02:58.165+00:00,insert,CRWV,ask,143.9,10,ioc,131184,True,,take alpha=-0.84 edge=0.34 th=0.30 pos=0
+2026-11-28T22:02:58.372+00:00,insert,CRWV,bid,143.8,10,limit,131202,True,,exit_passive pos=-10 alpha=-0.85
+2026-11-28T22:02:59.583+00:00,delete,CRWV,bid,143.8,10,limit,131202,True,,requote
+2026-11-28T22:02:59.585+00:00,insert,CRWV,bid,143.7,10,limit,131326,True,,exit_passive pos=-10 alpha=-0.82
+2026-11-28T22:03:01.199+00:00,insert,CRWV,bid,143.8,10,ioc,131453,True,,exit reversal(0.21) pos=-10 alpha=+0.71
+2026-11-28T22:03:01.201+00:00,delete,CRWV,bid,143.70000000000002,10,limit,131326,True,,not_wanted
+2026-11-28T22:03:04.026+00:00,insert,SNDK,ask,56.6,10,ioc,131699,True,,take alpha=-0.89 edge=0.39 th=0.30 pos=0
+2026-11-28T22:03:26.028+00:00,insert,SNDK,ask,56.5,10,ioc,133830,True,,take alpha=-0.81 edge=0.31 th=0.30 pos=0
+2026-11-28T22:03:26.238+00:00,insert,SNDK,bid,56.4,10,limit,133910,True,,exit_passive pos=-10 alpha=-0.16
+2026-11-28T22:03:28.256+00:00,insert,CRWV,ask,143.7,5,ioc,134150,True,,take alpha=-0.86 edge=0.36 th=0.30 pos=0
+2026-11-28T22:03:28.467+00:00,insert,CRWV,bid,143.6,5,limit,134158,True,,exit_passive pos=-5 alpha=-0.63
+2026-11-28T22:03:29.074+00:00,delete,CRWV,bid,143.6,5,limit,134158,True,,requote
+2026-11-28T22:03:29.076+00:00,insert,CRWV,bid,143.5,5,limit,134232,True,,exit_passive pos=-5 alpha=-0.33
+2026-11-28T22:03:29.279+00:00,delete,CRWV,bid,143.5,5,limit,134232,True,,requote
+2026-11-28T22:03:29.281+00:00,insert,CRWV,bid,143.6,5,limit,134262,True,,exit_passive pos=-5 alpha=-0.10
+2026-11-28T22:03:29.486+00:00,delete,CRWV,bid,143.6,5,limit,134262,True,,requote
+2026-11-28T22:03:29.487+00:00,insert,CRWV,bid,143.5,5,limit,134267,True,,exit_passive pos=-5 alpha=-0.35
+2026-11-28T22:03:29.691+00:00,delete,CRWV,bid,143.5,5,limit,134267,True,,requote
+2026-11-28T22:03:29.692+00:00,insert,CRWV,bid,143.6,5,limit,134292,True,,exit_passive pos=-5 alpha=-0.13
+2026-11-28T22:03:54.108+00:00,insert,SNDK,ask,56.5,10,ioc,136767,True,,take alpha=-0.84 edge=0.34 th=0.30 pos=0
+2026-11-28T22:03:54.320+00:00,insert,SNDK,bid,56.4,10,limit,136795,True,,exit_passive pos=-10 alpha=-0.01
+2026-11-28T22:03:55.329+00:00,insert,CRWV,bid,143.9,5,ioc,136909,True,,take alpha=+1.10 edge=0.60 th=0.30 pos=0
+2026-11-28T22:03:55.537+00:00,insert,CRWV,ask,144.0,5,limit,136922,True,,exit_passive pos=5 alpha=-0.40
+2026-11-28T22:03:57.554+00:00,insert,CRWV,ask,143.9,5,ioc,137119,True,,exit reversal(0.20) pos=5 alpha=-0.70
+2026-11-28T22:03:57.556+00:00,delete,CRWV,ask,144.0,5,limit,136922,True,,not_wanted
+2026-11-28T22:04:01.590+00:00,delete,SNDK,bid,56.400000000000006,10,limit,136795,True,,requote
+2026-11-28T22:04:01.592+00:00,insert,SNDK,bid,56.5,10,limit,137473,True,,exit_passive pos=-10 alpha=-0.08
+2026-11-28T22:04:09.453+00:00,insert,SNDK,bid,56.6,10,ioc,138129,True,,exit max_hold(15s) pos=-10 alpha=-0.17
+2026-11-28T22:04:09.455+00:00,delete,SNDK,bid,56.5,10,limit,137473,True,,not_wanted
+2026-11-28T22:04:14.092+00:00,insert,NBIS,bid,92.7,8,ioc,138629,True,,take alpha=+0.81 edge=0.31 th=0.30 pos=0
+2026-11-28T22:04:14.299+00:00,insert,NBIS,ask,92.8,8,limit,138649,True,,exit_passive pos=8 alpha=+0.35
+2026-11-28T22:04:29.042+00:00,insert,CRWV,ask,144.0,1,ioc,139997,True,,take alpha=-0.87 edge=0.37 th=0.30 pos=0
+2026-11-28T22:04:29.248+00:00,insert,CRWV,bid,143.9,1,limit,140056,True,,exit_passive pos=-1 alpha=-0.41
+2026-11-28T22:04:44.965+00:00,insert,CRWV,ask,142.2,10,ioc,141741,True,,take alpha=-1.33 edge=0.33 th=0.30 pos=0
+2026-11-28T22:04:45.173+00:00,insert,CRWV,bid,142.0,10,limit,141810,True,,exit_passive pos=-10 alpha=-1.13
+2026-11-28T22:04:45.578+00:00,insert,CRWV,ask,142.1,10,ioc,141844,True,,take alpha=-1.64 edge=1.14 th=0.30 pos=-10
+2026-11-28T22:04:45.580+00:00,delete,CRWV,bid,142.0,10,limit,141810,True,,not_wanted
+2026-11-28T22:04:45.790+00:00,insert,CRWV,bid,142.0,20,limit,141858,True,,exit_passive pos=-20 alpha=-1.30
+2026-11-28T22:04:46.196+00:00,insert,CRWV,ask,142.1,15,ioc,141902,True,,take alpha=-1.40 edge=0.90 th=0.30 pos=-5
+2026-11-28T22:04:46.197+00:00,delete,CRWV,bid,142.0,5,limit,141858,True,,not_wanted
+2026-11-28T22:04:46.403+00:00,insert,CRWV,bid,141.9,20,limit,141922,True,,exit_passive pos=-20 alpha=-1.14
+2026-11-28T22:04:46.607+00:00,delete,CRWV,bid,141.9,20,limit,141922,True,,requote
+2026-11-28T22:04:46.609+00:00,insert,CRWV,bid,142.0,20,limit,141945,True,,exit_passive pos=-20 alpha=-0.43
+2026-11-28T22:04:47.216+00:00,delete,CRWV,bid,142.0,20,limit,141945,False,Could not find order id to delete,not_wanted
+2026-11-28T22:04:47.626+00:00,insert,CRWV,ask,142.0,10,ioc,142078,True,,take alpha=-0.96 edge=0.46 th=0.30 pos=0
+2026-11-28T22:04:47.832+00:00,insert,CRWV,bid,141.9,10,limit,142086,True,,exit_passive pos=-10 alpha=-1.02
+2026-11-28T22:04:49.280+00:00,delete,CRWV,bid,141.9,10,limit,142086,True,,requote
+2026-11-28T22:04:49.282+00:00,insert,CRWV,bid,142.0,10,limit,142284,True,,exit_passive pos=-10 alpha=-0.26
+2026-11-28T22:04:52.109+00:00,insert,NBIS,bid,93.0,5,ioc,142552,True,,take alpha=+0.86 edge=0.36 th=0.30 pos=0
+2026-11-28T22:04:52.317+00:00,insert,NBIS,ask,93.1,5,limit,142572,True,,exit_passive pos=5 alpha=+0.34
+2026-11-28T22:04:59.168+00:00,delete,NBIS,ask,93.10000000000001,5,limit,142572,True,,requote
+2026-11-28T22:04:59.169+00:00,insert,NBIS,ask,93.2,5,limit,143357,True,,exit_passive pos=5 alpha=+0.67
+2026-11-28T22:05:06.027+00:00,insert,CRWV,ask,141.8,10,ioc,144112,True,,take alpha=-0.85 edge=0.35 th=0.30 pos=0
+2026-11-28T22:05:06.236+00:00,insert,CRWV,bid,141.7,10,limit,144169,True,,exit_passive pos=-10 alpha=-0.93
+2026-11-28T22:05:07.046+00:00,insert,NBIS,ask,93.1,5,ioc,144261,True,,exit reversal(0.16) pos=5 alpha=-0.66
+2026-11-28T22:05:07.048+00:00,delete,NBIS,ask,93.2,5,limit,143357,True,,not_wanted
+2026-11-28T22:05:11.082+00:00,delete,CRWV,bid,141.70000000000002,10,limit,144169,True,,requote
+2026-11-28T22:05:11.084+00:00,insert,CRWV,bid,141.6,10,limit,144694,True,,exit_passive pos=-10 alpha=-0.89
+2026-11-28T22:05:21.604+00:00,insert,CRWV,bid,141.6,10,ioc,145838,True,,take alpha=+1.06 edge=0.56 th=0.30 pos=0
+2026-11-28T22:05:21.811+00:00,insert,CRWV,ask,141.7,10,limit,145856,True,,exit_passive pos=10 alpha=+0.98
+2026-11-28T22:05:22.820+00:00,delete,CRWV,ask,141.70000000000002,10,limit,145856,True,,requote
+2026-11-28T22:05:22.822+00:00,insert,CRWV,ask,141.6,10,limit,145936,True,,exit_passive pos=10 alpha=+0.65
+2026-11-28T22:05:23.031+00:00,delete,CRWV,ask,141.6,10,limit,145936,True,,requote
+2026-11-28T22:05:23.033+00:00,insert,CRWV,ask,141.7,10,limit,145984,True,,exit_passive pos=10 alpha=+0.94
+2026-11-28T22:05:25.655+00:00,delete,CRWV,ask,141.70000000000002,10,limit,145984,True,,requote
+2026-11-28T22:05:25.656+00:00,insert,CRWV,ask,141.8,10,limit,146265,True,,exit_passive pos=10 alpha=+0.89
+2026-11-28T22:05:26.264+00:00,insert,CRWV,bid,142.5,3,ioc,146419,True,,take alpha=+1.31 edge=0.81 th=0.30 pos=0
+2026-11-28T22:05:26.471+00:00,insert,CRWV,ask,142.6,3,limit,146432,True,,exit_passive pos=3 alpha=+1.37
+2026-11-28T22:05:26.675+00:00,delete,CRWV,ask,142.6,3,limit,146432,True,,requote
+2026-11-28T22:05:26.677+00:00,insert,CRWV,ask,142.2,3,limit,146466,True,,exit_passive pos=3 alpha=+0.99
+2026-11-28T22:05:27.690+00:00,insert,CRWV,bid,142.3,10,ioc,146619,True,,take alpha=+0.81 edge=0.31 th=0.30 pos=0
+2026-11-28T22:05:27.898+00:00,insert,CRWV,ask,142.4,10,limit,146626,True,,exit_passive pos=10 alpha=+1.12
+2026-11-28T22:05:28.101+00:00,delete,CRWV,ask,142.4,10,limit,146626,True,,requote
+2026-11-28T22:05:28.103+00:00,insert,CRWV,ask,142.1,10,limit,146700,True,,exit_passive pos=10 alpha=+1.07
+2026-11-28T22:05:28.711+00:00,insert,CRWV,bid,142.3,10,ioc,146776,True,,take alpha=+1.23 edge=0.73 th=0.30 pos=0
+2026-11-28T22:05:28.918+00:00,insert,CRWV,ask,142.4,10,limit,146781,True,,exit_passive pos=10 alpha=+1.44
+2026-11-28T22:05:29.122+00:00,delete,CRWV,ask,142.4,10,limit,146781,True,,requote
+2026-11-28T22:05:29.124+00:00,insert,CRWV,ask,142.2,10,limit,146865,True,,exit_passive pos=10 alpha=+0.21
+2026-11-28T22:05:33.158+00:00,insert,CRWV,bid,141.8,10,ioc,147393,True,,take alpha=+0.81 edge=0.31 th=0.30 pos=0
+2026-11-28T22:05:33.161+00:00,insert,SNDK,ask,56.3,1,ioc,147394,True,,take alpha=-0.95 edge=0.45 th=0.30 pos=0
+2026-11-28T22:05:33.370+00:00,insert,SNDK,bid,56.2,1,limit,147412,True,,exit_passive pos=-1 alpha=-0.96
+2026-11-28T22:05:33.372+00:00,insert,CRWV,ask,141.9,10,limit,147413,True,,exit_passive pos=10 alpha=+0.83
+2026-11-28T22:05:33.578+00:00,delete,CRWV,ask,141.9,10,limit,147413,True,,requote
+2026-11-28T22:05:33.580+00:00,insert,CRWV,ask,141.8,10,limit,147432,True,,exit_passive pos=10 alpha=+0.92
+2026-11-28T22:05:34.187+00:00,insert,NBIS,bid,93.1,1,ioc,147532,True,,take alpha=+0.84 edge=0.34 th=0.30 pos=0
+2026-11-28T22:05:34.394+00:00,insert,NBIS,ask,93.2,1,limit,147562,True,,exit_passive pos=1 alpha=+0.25
+2026-11-28T22:05:34.396+00:00,delete,CRWV,ask,141.8,10,limit,147432,True,,requote
+2026-11-28T22:05:34.397+00:00,insert,CRWV,ask,141.7,10,limit,147563,True,,exit_passive pos=10 alpha=+0.46
+2026-11-28T22:05:36.215+00:00,delete,SNDK,bid,56.2,1,limit,147412,True,,requote
+2026-11-28T22:05:36.217+00:00,insert,SNDK,bid,56.3,1,limit,147805,True,,exit_passive pos=-1 alpha=-0.10
+2026-11-28T22:05:40.059+00:00,insert,NBIS,ask,93.1,1,ioc,148204,True,,exit reversal(0.17) pos=1 alpha=-0.67
+2026-11-28T22:05:40.062+00:00,delete,NBIS,ask,93.2,1,limit,147562,True,,not_wanted
+2026-11-28T22:05:41.073+00:00,insert,SNDK,bid,56.4,1,ioc,148298,True,,exit reversal(0.03) pos=-1 alpha=+0.53
+2026-11-28T22:05:41.075+00:00,delete,SNDK,bid,56.300000000000004,1,limit,147805,True,,not_wanted
+2026-11-28T22:05:56.025+00:00,insert,NBIS,bid,93.1,1,ioc,149734,True,,take alpha=+0.80 edge=0.30 th=0.30 pos=0
+2026-11-28T22:05:56.234+00:00,insert,NBIS,ask,93.2,1,limit,149794,True,,exit_passive pos=1 alpha=-0.28
+2026-11-28T22:06:09.135+00:00,insert,NBIS,ask,93.1,1,ioc,150910,True,,exit reversal(0.09) pos=1 alpha=-0.59
+2026-11-28T22:06:09.137+00:00,delete,NBIS,ask,93.2,1,limit,149794,True,,not_wanted
+2026-11-28T22:06:44.042+00:00,insert,SNDK,bid,56.5,10,ioc,154244,True,,take alpha=+0.96 edge=0.46 th=0.30 pos=0
+2026-11-28T22:06:44.249+00:00,insert,SNDK,ask,56.6,10,limit,154310,True,,exit_passive pos=10 alpha=+1.08
+2026-11-28T22:06:45.059+00:00,delete,SNDK,ask,56.6,10,limit,154310,True,,requote
+2026-11-28T22:06:45.061+00:00,insert,SNDK,ask,56.5,10,limit,154401,True,,exit_passive pos=10 alpha=+0.64
+2026-11-28T22:06:45.668+00:00,delete,SNDK,ask,56.5,10,limit,154401,True,,requote
+2026-11-28T22:06:45.669+00:00,insert,SNDK,ask,56.6,10,limit,154458,True,,exit_passive pos=10 alpha=+0.72
+2026-11-28T22:06:45.873+00:00,delete,SNDK,ask,56.6,10,limit,154458,True,,requote
+2026-11-28T22:06:45.875+00:00,insert,SNDK,ask,56.5,10,limit,154465,True,,exit_passive pos=10 alpha=+0.70
+2026-11-28T22:06:46.079+00:00,delete,SNDK,ask,56.5,10,limit,154465,True,,requote
+2026-11-28T22:06:46.080+00:00,insert,SNDK,ask,56.6,10,limit,154519,True,,exit_passive pos=10 alpha=+0.76
+2026-11-28T22:06:46.284+00:00,delete,SNDK,ask,56.6,10,limit,154519,True,,requote
+2026-11-28T22:06:46.286+00:00,insert,SNDK,ask,56.5,10,limit,154559,True,,exit_passive pos=10 alpha=+0.65
+2026-11-28T22:06:54.588+00:00,delete,SNDK,ask,56.5,10,limit,154559,True,,requote
+2026-11-28T22:06:54.590+00:00,insert,SNDK,ask,56.4,10,limit,155349,True,,exit_passive pos=10 alpha=-0.08
+2026-11-28T22:07:34.537+00:00,insert,NBIS,bid,93.3,10,ioc,159594,True,,take alpha=+0.83 edge=0.33 th=0.30 pos=0
+2026-11-28T22:07:34.745+00:00,insert,NBIS,ask,93.4,10,limit,159602,True,,exit_passive pos=10 alpha=+0.83
+2026-11-28T22:07:35.150+00:00,delete,NBIS,ask,93.4,10,limit,159602,True,,requote
+2026-11-28T22:07:35.152+00:00,insert,NBIS,ask,93.3,10,limit,159681,True,,exit_passive pos=10 alpha=+0.42
+2026-11-28T22:08:02.606+00:00,insert,SNDK,ask,55.8,30,ioc,162354,True,,take alpha=-5.57 edge=2.57 th=0.30 pos=0
+2026-11-28T22:08:02.814+00:00,insert,SNDK,bid,55.8,20,limit,162370,True,,exit_passive pos=-30 alpha=-5.57
+2026-11-28T22:08:03.219+00:00,delete,SNDK,bid,55.800000000000004,20,limit,162370,True,,self_cross_before_take
+2026-11-28T22:08:03.221+00:00,insert,SNDK,ask,55.8,10,ioc,162434,True,,take alpha=-5.58 edge=2.58 th=0.30 pos=-30
+2026-11-28T22:08:03.429+00:00,insert,SNDK,bid,55.8,20,limit,162449,True,,exit_passive pos=-40 alpha=-5.49
+2026-11-28T22:08:03.632+00:00,delete,SNDK,bid,55.800000000000004,20,limit,162449,True,,requote
+2026-11-28T22:08:03.634+00:00,insert,SNDK,bid,55.7,20,limit,162465,True,,exit_passive pos=-40 alpha=-5.59
+2026-11-28T22:08:04.442+00:00,delete,SNDK,bid,55.7,20,limit,162465,True,,requote
+2026-11-28T22:08:04.444+00:00,insert,SNDK,bid,55.8,20,limit,162579,True,,exit_passive pos=-40 alpha=-5.22
+2026-11-28T22:08:04.648+00:00,insert,SNDK,bid,55.1,20,limit,162600,True,,exit_passive pos=-20 alpha=-0.12
+2026-11-28T22:08:07.272+00:00,insert,SNDK,bid,55.2,30,ioc,162989,True,,take alpha=+0.97 edge=0.47 th=0.30 pos=-20
+2026-11-28T22:08:07.274+00:00,delete,SNDK,bid,55.1,20,limit,162600,True,,not_wanted
+2026-11-28T22:08:07.480+00:00,insert,SNDK,ask,55.3,10,limit,163003,True,,exit_passive pos=10 alpha=+0.99
+2026-11-28T22:08:07.684+00:00,delete,SNDK,ask,55.300000000000004,10,limit,163003,True,,requote
+2026-11-28T22:08:07.685+00:00,insert,SNDK,ask,55.2,10,limit,163017,True,,exit_passive pos=10 alpha=+0.46
+2026-11-28T22:08:39.370+00:00,insert,SNDK,bid,55.3,10,ioc,166067,True,,take alpha=+0.82 edge=0.32 th=0.30 pos=0
+2026-11-28T22:08:39.574+00:00,insert,SNDK,ask,55.4,10,limit,166080,True,,exit_passive pos=10 alpha=+0.90
+2026-11-28T22:08:40.584+00:00,delete,SNDK,ask,55.400000000000006,10,limit,166080,True,,requote
+2026-11-28T22:08:40.586+00:00,insert,SNDK,ask,55.3,10,limit,166200,True,,exit_passive pos=10 alpha=+0.51
+2026-11-28T22:08:49.095+00:00,insert,SNDK,bid,55.3,10,ioc,167058,True,,take alpha=+0.84 edge=0.34 th=0.30 pos=0
+2026-11-28T22:08:49.304+00:00,insert,SNDK,ask,55.4,10,limit,167082,True,,exit_passive pos=10 alpha=-0.29
+2026-11-28T22:08:51.323+00:00,insert,SNDK,ask,55.3,10,ioc,167274,True,,exit reversal(0.00) pos=10 alpha=-0.50
+2026-11-28T22:08:51.325+00:00,delete,SNDK,ask,55.400000000000006,10,limit,167082,True,,not_wanted
+2026-11-28T22:09:06.047+00:00,insert,SNDK,bid,55.5,30,ioc,168520,True,,take alpha=+3.67 edge=2.67 th=0.30 pos=0
+2026-11-28T22:09:07.662+00:00,insert,SNDK,bid,55.2,10,ioc,168735,True,,take alpha=+3.06 edge=0.56 th=0.30 pos=0
+2026-11-28T22:09:07.869+00:00,insert,SNDK,ask,55.3,10,limit,168739,True,,exit_passive pos=10 alpha=+3.08
+2026-11-28T22:09:10.090+00:00,insert,SNDK,bid,55.9,10,ioc,168973,True,,take alpha=+1.13 edge=0.63 th=0.30 pos=0
+2026-11-28T22:09:10.297+00:00,insert,SNDK,ask,56.0,10,limit,168993,True,,exit_passive pos=10 alpha=+1.09
+2026-11-28T22:09:11.712+00:00,delete,SNDK,ask,56.0,10,limit,168993,True,,requote
+2026-11-28T22:09:11.714+00:00,insert,SNDK,ask,55.9,10,limit,169101,True,,exit_passive pos=10 alpha=+0.62
+2026-11-28T22:09:12.728+00:00,delete,SNDK,ask,55.900000000000006,10,limit,169101,True,,requote
+2026-11-28T22:09:12.729+00:00,insert,SNDK,ask,56.0,10,limit,169216,True,,exit_passive pos=10 alpha=+1.13
+2026-11-28T22:09:16.367+00:00,delete,SNDK,ask,56.0,10,limit,169216,True,,requote
+2026-11-28T22:09:16.369+00:00,insert,SNDK,ask,55.9,10,limit,169689,True,,exit_passive pos=10 alpha=+0.66
+2026-11-28T22:09:16.573+00:00,delete,SNDK,ask,55.900000000000006,10,limit,169689,True,,requote
+2026-11-28T22:09:16.575+00:00,insert,SNDK,ask,56.0,10,limit,169709,True,,exit_passive pos=10 alpha=+1.14
+2026-11-28T22:09:18.190+00:00,delete,SNDK,ask,56.0,10,limit,169709,True,,requote
+2026-11-28T22:09:18.192+00:00,insert,SNDK,ask,55.9,10,limit,169859,True,,exit_passive pos=10 alpha=+0.61
+2026-11-28T22:09:35.162+00:00,insert,SNDK,bid,55.9,10,ioc,171641,True,,take alpha=+0.81 edge=0.31 th=0.30 pos=0
+2026-11-28T22:09:35.370+00:00,insert,SNDK,ask,56.0,10,limit,171650,True,,exit_passive pos=10 alpha=+0.89
+2026-11-28T22:09:36.179+00:00,delete,SNDK,ask,56.0,10,limit,171650,True,,requote
+2026-11-28T22:09:36.182+00:00,insert,SNDK,ask,55.9,10,limit,171718,True,,exit_passive pos=10 alpha=+0.52
+2026-11-28T22:09:46.064+00:00,delete,SNDK,ask,55.900000000000006,4,limit,171718,True,,requote
+2026-11-28T22:09:46.066+00:00,insert,SNDK,ask,56.0,4,limit,172620,True,,exit_passive pos=4 alpha=+0.62
+2026-11-28T22:09:47.887+00:00,insert,SNDK,bid,55.9,6,ioc,172760,True,,take alpha=+0.83 edge=0.33 th=0.30 pos=4
+2026-11-28T22:09:47.889+00:00,delete,SNDK,ask,56.0,4,limit,172620,True,,not_wanted
+2026-11-28T22:09:48.094+00:00,insert,SNDK,ask,56.0,10,limit,172857,True,,exit_passive pos=10 alpha=+0.88
+2026-11-28T22:09:49.138+00:00,delete,SNDK,ask,56.0,10,limit,172857,True,,requote
+2026-11-28T22:09:49.140+00:00,insert,SNDK,ask,55.9,10,limit,172969,True,,exit_passive pos=10 alpha=+0.17
+2026-11-28T22:10:33.131+00:00,insert,NBIS,bid,94.6,10,ioc,177309,True,,take alpha=+0.82 edge=0.32 th=0.30 pos=0
+2026-11-28T22:10:33.339+00:00,insert,NBIS,ask,94.7,10,limit,177331,True,,exit_passive pos=10 alpha=+0.02
+2026-11-28T22:10:34.349+00:00,delete,NBIS,ask,94.7,10,limit,177331,True,,requote
+2026-11-28T22:10:34.351+00:00,insert,NBIS,ask,94.6,10,limit,177465,True,,exit_passive pos=10 alpha=+0.31
+2026-11-28T22:12:19.880+00:00,insert,SNDK,ask,56.0,10,ioc,185918,True,,take alpha=-0.80 edge=0.30 th=0.30 pos=0
+2026-11-28T22:12:20.089+00:00,insert,SNDK,bid,55.9,10,limit,185983,True,,exit_passive pos=-10 alpha=-0.86
+2026-11-28T22:12:20.293+00:00,delete,SNDK,bid,55.900000000000006,10,limit,185983,True,,requote
+2026-11-28T22:12:20.295+00:00,insert,SNDK,bid,56.0,10,limit,186007,True,,exit_passive pos=-10 alpha=-0.57
+2026-11-28T22:12:31.586+00:00,insert,NBIS,ask,94.6,10,ioc,186890,True,,take alpha=-1.00 edge=0.50 th=0.30 pos=0
+2026-11-28T22:12:31.795+00:00,insert,NBIS,bid,94.5,10,limit,186894,True,,exit_passive pos=-10 alpha=-1.06
+2026-11-28T22:13:41.222+00:00,insert,SNDK,ask,56.1,10,ioc,193036,True,,take alpha=-0.87 edge=0.37 th=0.30 pos=0
+2026-11-28T22:13:41.431+00:00,insert,SNDK,bid,56.0,10,limit,193048,True,,exit_passive pos=-10 alpha=+0.08
+2026-11-28T22:13:46.071+00:00,delete,SNDK,bid,56.0,10,limit,193048,True,,requote
+2026-11-28T22:13:46.073+00:00,insert,SNDK,bid,56.1,10,limit,193396,True,,exit_passive pos=-10 alpha=-0.50
+2026-11-28T22:13:47.285+00:00,insert,NBIS,bid,94.8,10,ioc,193514,True,,take alpha=+0.81 edge=0.31 th=0.30 pos=0
+2026-11-28T22:13:47.497+00:00,insert,NBIS,ask,94.9,10,limit,193522,True,,exit_passive pos=10 alpha=+0.83
+2026-11-28T22:13:47.701+00:00,delete,NBIS,ask,94.9,10,limit,193522,True,,requote
+2026-11-28T22:13:47.703+00:00,insert,NBIS,ask,94.8,10,limit,193531,True,,exit_passive pos=10 alpha=+0.70
+2026-11-28T22:13:47.907+00:00,delete,NBIS,ask,94.80000000000001,10,limit,193531,True,,requote
+2026-11-28T22:13:47.908+00:00,insert,NBIS,ask,94.9,10,limit,193535,True,,exit_passive pos=10 alpha=+0.86
+2026-11-28T22:13:48.112+00:00,delete,NBIS,ask,94.9,10,limit,193535,True,,requote
+2026-11-28T22:13:48.114+00:00,insert,NBIS,ask,94.8,10,limit,193617,True,,exit_passive pos=10 alpha=+0.57
+2026-11-28T22:13:48.116+00:00,insert,CRWV,bid,141.9,10,ioc,193618,True,,take alpha=+1.42 edge=0.92 th=0.80 pos=0
+2026-11-28T22:13:48.344+00:00,insert,CRWV,ask,142.0,10,limit,193642,True,,exit_passive pos=10 alpha=+1.42
+2026-11-28T22:13:48.951+00:00,delete,CRWV,ask,142.0,3,limit,193642,True,,requote
+2026-11-28T22:13:48.953+00:00,insert,CRWV,ask,142.1,3,limit,193681,True,,exit_passive pos=3 alpha=+0.65
+2026-11-28T22:13:50.207+00:00,insert,CRWV,ask,142.0,3,ioc,193852,True,,exit reversal(0.07) pos=3 alpha=-0.57
+2026-11-28T22:13:50.209+00:00,delete,CRWV,ask,142.1,3,limit,193681,True,,not_wanted
+2026-11-28T22:15:01.086+00:00,insert,SNDK,ask,56.1,10,ioc,199952,True,,take alpha=-0.90 edge=0.40 th=0.30 pos=0
+2026-11-28T22:15:01.298+00:00,insert,SNDK,bid,56.0,10,limit,199970,True,,exit_passive pos=-10 alpha=+0.10
+2026-11-28T22:15:05.131+00:00,insert,SNDK,bid,56.5,10,ioc,200300,True,,take alpha=+0.86 edge=0.36 th=0.30 pos=0
+2026-11-28T22:15:05.350+00:00,insert,SNDK,ask,56.6,10,limit,200309,True,,exit_passive pos=10 alpha=+0.81
+2026-11-28T22:16:24.904+00:00,insert,NBIS,bid,95.7,5,ioc,206876,True,,take alpha=+1.02 edge=0.52 th=0.30 pos=0
+2026-11-28T22:16:25.108+00:00,insert,NBIS,ask,95.8,5,limit,206939,True,,exit_passive pos=5 alpha=+0.63
+2026-11-28T22:16:25.514+00:00,delete,NBIS,ask,95.80000000000001,5,limit,206939,True,,self_cross_before_take
+2026-11-28T22:16:25.515+00:00,insert,NBIS,bid,95.8,5,ioc,206971,True,,take alpha=+0.91 edge=0.41 th=0.30 pos=5
+2026-11-28T22:16:25.727+00:00,insert,NBIS,ask,95.9,10,limit,206992,True,,exit_passive pos=10 alpha=+0.28
+2026-11-28T22:16:26.133+00:00,delete,NBIS,ask,95.9,10,limit,206992,True,,requote
+2026-11-28T22:16:26.135+00:00,insert,NBIS,ask,95.8,10,limit,207063,True,,exit_passive pos=10 alpha=+0.45
+2026-11-28T22:17:02.074+00:00,insert,SNDK,ask,56.7,10,ioc,210403,True,,take alpha=-1.39 edge=0.89 th=0.55 pos=0
+2026-11-28T22:17:02.300+00:00,insert,SNDK,bid,56.6,10,limit,210426,True,,exit_passive pos=-10 alpha=-1.42
+2026-11-28T22:17:03.109+00:00,delete,SNDK,bid,56.6,10,limit,210426,True,,requote
+2026-11-28T22:17:03.110+00:00,insert,SNDK,bid,56.7,10,limit,210526,True,,exit_passive pos=-10 alpha=-0.06
+2026-11-28T22:17:17.453+00:00,insert,SNDK,bid,56.8,10,ioc,211744,True,,exit max_hold(15s) pos=-10 alpha=+0.08
+2026-11-28T22:17:17.455+00:00,delete,SNDK,bid,56.7,10,limit,210526,True,,not_wanted
+2026-11-28T22:17:40.087+00:00,insert,SNDK,ask,56.4,30,ioc,213426,True,,take alpha=-4.12 edge=3.62 th=0.80 pos=0
+2026-11-28T22:17:40.298+00:00,insert,SNDK,bid,56.4,20,limit,213450,True,,exit_passive pos=-30 alpha=-2.68
+2026-11-28T22:17:40.503+00:00,delete,SNDK,bid,56.400000000000006,20,limit,213450,True,,requote
+2026-11-28T22:17:40.505+00:00,insert,SNDK,bid,56.3,20,limit,213465,True,,exit_passive pos=-30 alpha=-3.44
+2026-11-28T22:17:40.709+00:00,insert,SNDK,ask,56.4,10,ioc,213479,True,,take alpha=-4.07 edge=3.57 th=0.80 pos=-30
+2026-11-28T22:17:40.712+00:00,delete,SNDK,bid,56.300000000000004,20,limit,213465,True,,not_wanted
+2026-11-28T22:17:40.921+00:00,insert,SNDK,bid,56.4,20,limit,213480,True,,exit_passive pos=-40 alpha=-4.07
+2026-11-28T22:17:43.142+00:00,delete,SNDK,bid,56.400000000000006,20,limit,213480,True,,requote
+2026-11-28T22:17:43.144+00:00,insert,SNDK,bid,56.5,20,limit,213765,True,,exit_passive pos=-40 alpha=-2.84
+2026-11-28T22:17:43.348+00:00,delete,SNDK,bid,56.5,20,limit,213765,True,,requote
+2026-11-28T22:17:43.349+00:00,insert,SNDK,bid,56.4,20,limit,213783,True,,exit_passive pos=-40 alpha=-3.49
+2026-11-28T22:17:43.755+00:00,delete,SNDK,bid,56.400000000000006,20,limit,213783,True,,requote
+2026-11-28T22:17:43.757+00:00,insert,SNDK,bid,56.5,20,limit,213807,True,,exit_passive pos=-40 alpha=-2.80
+2026-11-28T22:17:44.969+00:00,delete,SNDK,bid,56.5,20,limit,213807,True,,requote
+2026-11-28T22:17:44.971+00:00,insert,SNDK,bid,56.6,20,limit,213888,True,,exit_passive pos=-40 alpha=-2.29
+2026-11-28T22:17:48.000+00:00,delete,SNDK,bid,56.6,20,limit,213888,True,,requote
+2026-11-28T22:17:48.002+00:00,insert,SNDK,bid,56.7,20,limit,214188,True,,exit_passive pos=-40 alpha=-1.91
+2026-11-28T22:17:51.069+00:00,delete,SNDK,bid,56.7,20,limit,214188,True,,requote
+2026-11-28T22:17:51.072+00:00,insert,SNDK,bid,56.8,20,limit,214463,True,,exit_passive pos=-40 alpha=-1.29
+2026-11-28T22:17:55.713+00:00,delete,SNDK,bid,56.800000000000004,20,limit,214463,True,,requote
+2026-11-28T22:17:55.715+00:00,insert,SNDK,bid,56.9,20,limit,214941,True,,exit_passive pos=-40 alpha=-1.17
+2026-11-28T22:17:57.130+00:00,insert,SNDK,bid,56.7,20,limit,215069,True,,exit_passive pos=-20 alpha=-2.00
+2026-11-28T22:17:58.140+00:00,delete,SNDK,bid,56.7,20,limit,215069,True,,requote
+2026-11-28T22:17:58.142+00:00,insert,SNDK,bid,56.8,20,limit,215164,True,,exit_passive pos=-20 alpha=-1.25
+2026-11-28T22:17:59.152+00:00,delete,SNDK,bid,56.800000000000004,20,limit,215164,True,,requote
+2026-11-28T22:17:59.154+00:00,insert,SNDK,bid,56.9,20,limit,215255,True,,exit_passive pos=-20 alpha=-0.90
+2026-11-28T22:18:01.174+00:00,insert,SNDK,bid,57.0,20,ioc,215469,True,,exit max_hold(20s) pos=-20 alpha=-0.38
+2026-11-28T22:18:01.175+00:00,delete,SNDK,bid,56.900000000000006,20,limit,215255,True,,not_wanted
+2026-11-28T22:21:21.572+00:00,insert,NBIS,bid,96.6,10,ioc,232099,True,,take alpha=+0.89 edge=0.39 th=0.30 pos=0
+2026-11-28T22:21:21.783+00:00,insert,NBIS,ask,96.7,10,limit,232107,True,,exit_passive pos=10 alpha=+0.88
+2026-11-28T22:21:22.188+00:00,delete,NBIS,ask,96.7,10,limit,232107,True,,requote
+2026-11-28T22:21:22.190+00:00,insert,NBIS,ask,96.6,10,limit,232147,True,,exit_passive pos=10 alpha=+0.61
+2026-11-28T22:21:22.596+00:00,delete,NBIS,ask,96.60000000000001,9,limit,232147,True,,requote
+2026-11-28T22:21:22.597+00:00,insert,NBIS,ask,96.7,9,limit,232179,True,,exit_passive pos=9 alpha=+0.37
+2026-11-28T22:21:23.010+00:00,delete,NBIS,ask,96.7,9,limit,232179,True,,requote
+2026-11-28T22:21:23.016+00:00,insert,NBIS,ask,96.6,9,limit,232227,True,,exit_passive pos=9 alpha=+0.65
+2026-11-28T22:21:24.430+00:00,delete,NBIS,ask,96.60000000000001,9,limit,232227,True,,requote
+2026-11-28T22:21:24.431+00:00,insert,NBIS,ask,96.5,9,limit,232408,True,,exit_passive pos=9 alpha=+0.57
+2026-11-28T22:21:24.837+00:00,delete,NBIS,ask,96.5,4,limit,232408,True,,requote
+2026-11-28T22:21:24.838+00:00,insert,NBIS,ask,96.6,4,limit,232440,True,,exit_passive pos=4 alpha=+0.22
+2026-11-28T22:21:25.250+00:00,delete,NBIS,ask,96.60000000000001,4,limit,232440,True,,requote
+2026-11-28T22:21:25.252+00:00,insert,NBIS,ask,96.5,4,limit,232513,True,,exit_passive pos=4 alpha=+0.69
+2026-11-28T22:21:25.658+00:00,delete,NBIS,ask,96.5,4,limit,232513,True,,requote
+2026-11-28T22:21:25.659+00:00,insert,NBIS,ask,96.4,4,limit,232537,True,,exit_passive pos=4 alpha=+0.57
+2026-11-28T22:21:26.530+00:00,delete,NBIS,ask,96.4,4,limit,232537,True,,requote
+2026-11-28T22:21:26.532+00:00,insert,NBIS,ask,96.5,4,limit,232656,True,,exit_passive pos=4 alpha=+0.64
+2026-11-28T22:21:26.938+00:00,delete,NBIS,ask,96.5,4,limit,232656,True,,requote
+2026-11-28T22:21:26.939+00:00,insert,NBIS,ask,96.4,4,limit,232674,True,,exit_passive pos=4 alpha=+0.43
+2026-11-28T22:21:27.143+00:00,delete,NBIS,ask,96.4,4,limit,232674,True,,requote
+2026-11-28T22:21:27.145+00:00,insert,NBIS,ask,96.5,4,limit,232739,True,,exit_passive pos=4 alpha=+0.82
+2026-11-28T22:21:28.358+00:00,delete,NBIS,ask,96.5,4,limit,232739,True,,requote
+2026-11-28T22:21:28.360+00:00,insert,NBIS,ask,96.4,4,limit,232866,True,,exit_passive pos=4 alpha=+0.48
+2026-11-28T22:21:56.039+00:00,insert,SNDK,ask,56.4,30,ioc,235764,True,,take alpha=-3.35 edge=2.85 th=0.80 pos=0
+2026-11-28T22:21:56.647+00:00,insert,SNDK,ask,56.1,30,ioc,235850,True,,take alpha=-3.06 edge=2.56 th=0.80 pos=0
+2026-11-28T22:21:56.857+00:00,insert,SNDK,bid,56.1,20,limit,235856,True,,exit_passive pos=-30 alpha=-3.09
+2026-11-28T22:21:57.061+00:00,delete,SNDK,bid,56.1,20,limit,235856,True,,requote
+2026-11-28T22:21:57.063+00:00,insert,SNDK,bid,56.0,20,limit,235911,True,,exit_passive pos=-30 alpha=-3.13
+2026-11-28T22:21:57.267+00:00,insert,SNDK,ask,56.1,10,ioc,235939,True,,take alpha=-3.16 edge=2.66 th=0.80 pos=-30
+2026-11-28T22:21:57.269+00:00,delete,SNDK,bid,56.0,20,limit,235911,True,,not_wanted
+2026-11-28T22:21:57.478+00:00,insert,SNDK,bid,56.1,20,limit,235945,True,,exit_passive pos=-40 alpha=-3.12
+2026-11-28T22:21:58.085+00:00,delete,SNDK,bid,56.1,20,limit,235945,True,,requote
+2026-11-28T22:21:58.086+00:00,insert,SNDK,bid,56.2,20,limit,236027,True,,exit_passive pos=-40 alpha=-2.29
+2026-11-28T22:21:58.694+00:00,insert,SNDK,bid,56.1,20,limit,236068,True,,exit_passive pos=-20 alpha=-0.60
+2026-11-28T22:23:36.351+00:00,insert,NBIS,ask,96.3,10,ioc,245039,True,,take alpha=-1.10 edge=0.60 th=0.55 pos=0
+2026-11-28T22:23:36.563+00:00,insert,NBIS,bid,96.2,10,limit,245063,True,,exit_passive pos=-10 alpha=-1.39
+2026-11-28T22:23:37.170+00:00,delete,NBIS,bid,96.2,10,limit,245063,True,,requote
+2026-11-28T22:23:37.172+00:00,insert,NBIS,bid,96.1,10,limit,245136,True,,exit_passive pos=-10 alpha=-0.77
+2026-11-28T22:23:38.183+00:00,delete,NBIS,bid,96.10000000000001,10,limit,245136,True,,requote
+2026-11-28T22:23:38.185+00:00,insert,NBIS,bid,96.2,10,limit,245233,True,,exit_passive pos=-10 alpha=-0.60
+2026-11-28T22:23:38.389+00:00,delete,NBIS,bid,96.2,10,limit,245233,True,,requote
+2026-11-28T22:23:38.390+00:00,insert,NBIS,bid,96.1,10,limit,245236,True,,exit_passive pos=-10 alpha=-0.71
+2026-11-28T22:23:39.200+00:00,delete,NBIS,bid,96.10000000000001,10,limit,245236,True,,requote
+2026-11-28T22:23:39.201+00:00,insert,NBIS,bid,96.2,10,limit,245353,True,,exit_passive pos=-10 alpha=-0.20
+2026-11-28T22:23:41.221+00:00,delete,NBIS,bid,96.2,10,limit,245353,True,,requote
+2026-11-28T22:23:41.223+00:00,insert,NBIS,bid,96.3,10,limit,245564,True,,exit_passive pos=-10 alpha=-0.21
+2026-11-28T22:23:41.427+00:00,delete,NBIS,bid,96.30000000000001,10,limit,245564,True,,requote
+2026-11-28T22:23:41.429+00:00,insert,NBIS,bid,96.4,10,limit,245571,True,,exit_passive pos=-10 alpha=-0.60
+2026-11-28T22:24:21.109+00:00,insert,NBIS,ask,96.8,10,ioc,249527,True,,take alpha=-1.36 edge=0.86 th=0.55 pos=0
+2026-11-28T22:24:21.313+00:00,insert,NBIS,bid,96.7,10,limit,249540,True,,exit_passive pos=-10 alpha=-1.33
+2026-11-28T22:24:21.516+00:00,delete,NBIS,bid,96.7,10,limit,249540,True,,requote
+2026-11-28T22:24:21.521+00:00,insert,NBIS,bid,96.6,10,limit,249555,True,,exit_passive pos=-10 alpha=-1.14
+2026-11-28T22:24:26.644+00:00,delete,NBIS,bid,96.60000000000001,10,limit,249555,True,,requote
+2026-11-28T22:24:26.646+00:00,insert,NBIS,bid,96.7,10,limit,250114,True,,exit_passive pos=-10 alpha=-0.68
+2026-11-28T22:24:29.068+00:00,delete,NBIS,bid,96.7,10,limit,250114,True,,requote
+2026-11-28T22:24:29.070+00:00,insert,NBIS,bid,96.6,10,limit,250273,True,,exit_passive pos=-10 alpha=-0.87
+2026-11-28T22:24:30.685+00:00,delete,NBIS,bid,96.60000000000001,10,limit,250273,True,,requote
+2026-11-28T22:24:30.687+00:00,insert,NBIS,bid,96.7,10,limit,250376,True,,exit_passive pos=-10 alpha=-0.70
+2026-11-28T22:24:30.891+00:00,delete,NBIS,bid,96.7,10,limit,250376,True,,requote
+2026-11-28T22:24:30.892+00:00,insert,NBIS,bid,96.6,10,limit,250377,True,,exit_passive pos=-10 alpha=-0.72
+2026-11-28T22:24:31.097+00:00,delete,NBIS,bid,96.60000000000001,10,limit,250377,True,,requote
+2026-11-28T22:24:31.099+00:00,insert,NBIS,bid,96.7,10,limit,250428,True,,exit_passive pos=-10 alpha=-0.69
+2026-11-28T22:28:42.353+00:00,insert,NBIS,ask,95.6,7,ioc,271931,True,,take alpha=-1.06 edge=0.56 th=0.55 pos=0
+2026-11-28T22:28:42.565+00:00,insert,NBIS,bid,95.5,7,limit,271956,True,,exit_passive pos=-7 alpha=-0.14
+2026-11-28T22:30:22.316+00:00,insert,CRWV,ask,142.1,10,ioc,281335,True,,take alpha=-2.34 edge=0.84 th=0.80 pos=0
+2026-11-28T22:30:22.528+00:00,insert,CRWV,bid,141.9,10,limit,281354,True,,exit_passive pos=-10 alpha=-2.05
+2026-11-28T22:30:24.585+00:00,delete,CRWV,bid,141.9,10,limit,281354,True,,requote
+2026-11-28T22:30:24.586+00:00,insert,CRWV,bid,142.0,10,limit,281624,True,,exit_passive pos=-10 alpha=-0.63
+2026-11-28T22:30:27.212+00:00,insert,SNDK,ask,56.4,10,ioc,281941,True,,take alpha=-1.41 edge=0.91 th=0.80 pos=0
+2026-11-28T22:30:27.416+00:00,insert,SNDK,bid,56.3,10,limit,281957,True,,exit_passive pos=-10 alpha=-1.42
+2026-11-28T22:30:27.829+00:00,delete,CRWV,bid,142.0,10,limit,281624,True,,requote
+2026-11-28T22:30:27.831+00:00,insert,CRWV,bid,142.1,10,limit,281997,True,,exit_passive pos=-10 alpha=-0.41
+2026-11-28T22:30:29.245+00:00,delete,SNDK,bid,56.300000000000004,10,limit,281957,True,,requote
+2026-11-28T22:30:29.247+00:00,insert,SNDK,bid,56.4,10,limit,282229,True,,exit_passive pos=-10 alpha=-0.65
+2026-11-28T22:36:10.134+00:00,insert,SNDK,ask,56.1,10,ioc,315352,True,,take alpha=-1.33 edge=0.83 th=0.80 pos=0
+2026-11-28T22:36:10.345+00:00,insert,SNDK,bid,56.0,10,limit,315385,True,,exit_passive pos=-10 alpha=-1.07
+2026-11-28T22:36:12.364+00:00,delete,SNDK,bid,56.0,10,limit,315385,True,,self_cross_before_take
+2026-11-28T22:36:12.366+00:00,insert,SNDK,ask,56.0,10,ioc,315624,True,,take alpha=-3.12 edge=1.62 th=0.80 pos=-10
+2026-11-28T22:36:12.577+00:00,insert,SNDK,bid,55.9,20,limit,315643,True,,exit_passive pos=-20 alpha=-3.07
+2026-11-28T22:36:12.780+00:00,delete,SNDK,bid,55.900000000000006,20,limit,315643,True,,requote
+2026-11-28T22:36:12.782+00:00,insert,SNDK,bid,56.0,20,limit,315655,True,,exit_passive pos=-20 alpha=-1.42
+2026-11-28T22:37:26.507+00:00,insert,CRWV,ask,146.2,20,ioc,323175,True,,take alpha=-2.21 edge=1.71 th=0.80 pos=0
+2026-11-28T22:37:26.711+00:00,insert,CRWV,bid,146.1,20,limit,323187,True,,exit_passive pos=-20 alpha=-2.52
+2026-11-28T22:37:27.117+00:00,insert,CRWV,ask,146.2,10,ioc,323246,True,,take alpha=-2.49 edge=1.99 th=0.80 pos=-20
+2026-11-28T22:37:27.118+00:00,delete,CRWV,bid,146.1,20,limit,323187,True,,not_wanted
+2026-11-28T22:37:27.322+00:00,insert,CRWV,bid,146.1,20,limit,323257,True,,exit_passive pos=-30 alpha=-2.22
+2026-11-28T22:37:28.131+00:00,delete,CRWV,bid,146.1,20,limit,323257,True,,requote
+2026-11-28T22:37:28.133+00:00,insert,CRWV,bid,146.2,20,limit,323373,True,,exit_passive pos=-30 alpha=-0.72
+2026-11-28T22:37:28.337+00:00,delete,CRWV,bid,146.20000000000002,20,limit,323373,True,,requote
+2026-11-28T22:37:28.338+00:00,insert,CRWV,bid,146.3,20,limit,323397,True,,exit_passive pos=-30 alpha=-0.70
+2026-11-28T22:37:30.157+00:00,delete,CRWV,bid,146.3,20,limit,323397,True,,requote
+2026-11-28T22:37:30.160+00:00,insert,CRWV,bid,146.6,20,limit,323609,True,,exit_passive pos=-30 alpha=-1.10
+2026-11-28T22:37:30.364+00:00,insert,CRWV,bid,146.6,10,limit,323632,True,,exit_passive pos=-10 alpha=-1.03
+2026-11-28T22:38:00.051+00:00,insert,SNDK,bid,56.0,20,ioc,326636,True,,take alpha=+3.12 edge=1.62 th=0.80 pos=0
+2026-11-28T22:38:00.254+00:00,insert,SNDK,ask,56.1,20,limit,326669,True,,exit_passive pos=20 alpha=+3.32
+2026-11-28T22:38:00.660+00:00,insert,SNDK,bid,55.8,30,ioc,326737,True,,take alpha=+3.49 edge=1.99 th=0.80 pos=0
+2026-11-28T22:38:00.864+00:00,insert,SNDK,ask,55.8,20,limit,326754,True,,exit_passive pos=30 alpha=+2.94
+2026-11-28T22:38:01.068+00:00,delete,SNDK,ask,55.800000000000004,20,limit,326754,True,,requote
+2026-11-28T22:38:01.070+00:00,insert,SNDK,ask,55.7,20,limit,326815,True,,exit_passive pos=30 alpha=+3.10
+2026-11-28T22:38:01.477+00:00,delete,SNDK,ask,55.7,20,limit,326815,True,,requote
+2026-11-28T22:38:01.479+00:00,insert,SNDK,ask,55.8,20,limit,326851,True,,exit_passive pos=30 alpha=+3.13
+2026-11-28T22:38:02.091+00:00,delete,SNDK,ask,55.800000000000004,20,limit,326851,True,,requote
+2026-11-28T22:38:02.093+00:00,insert,SNDK,ask,55.6,20,limit,326947,True,,exit_passive pos=30 alpha=+2.58
+2026-11-28T22:38:02.297+00:00,insert,SNDK,bid,55.7,10,ioc,326970,True,,take alpha=+2.71 edge=1.71 th=0.80 pos=10
+2026-11-28T22:38:02.501+00:00,insert,SNDK,ask,55.9,20,limit,326978,True,,exit_passive pos=20 alpha=+3.01
+2026-11-28T22:38:02.705+00:00,delete,SNDK,ask,55.900000000000006,10,limit,326978,True,,requote
+2026-11-28T22:38:02.707+00:00,insert,SNDK,ask,56.2,10,limit,326995,True,,exit_passive pos=10 alpha=+2.27
+2026-11-28T22:38:03.113+00:00,delete,SNDK,ask,56.2,10,limit,326995,True,,requote
+2026-11-28T22:38:03.115+00:00,insert,SNDK,ask,56.0,10,limit,327081,True,,exit_passive pos=10 alpha=+1.57
+2026-11-28T22:38:03.521+00:00,delete,SNDK,ask,56.0,10,limit,327081,True,,requote
+2026-11-28T22:38:03.523+00:00,insert,SNDK,ask,56.1,10,limit,327102,True,,exit_passive pos=10 alpha=+1.71
+2026-11-28T22:38:03.726+00:00,delete,SNDK,ask,56.1,10,limit,327102,True,,requote
+2026-11-28T22:38:03.728+00:00,insert,SNDK,ask,56.0,10,limit,327114,True,,exit_passive pos=10 alpha=+0.99
+2026-11-28T22:38:03.932+00:00,delete,SNDK,ask,56.0,10,limit,327114,True,,requote
+2026-11-28T22:38:03.933+00:00,insert,SNDK,ask,56.1,10,limit,327121,True,,exit_passive pos=10 alpha=+0.76
+2026-11-28T22:38:05.146+00:00,delete,SNDK,ask,56.1,10,limit,327121,True,,requote
+2026-11-28T22:38:05.148+00:00,insert,SNDK,ask,56.0,10,limit,327293,True,,exit_passive pos=10 alpha=+0.95
+2026-11-28T22:38:09.185+00:00,delete,SNDK,ask,56.0,10,limit,327293,True,,requote
+2026-11-28T22:38:09.186+00:00,insert,SNDK,ask,55.9,10,limit,327731,True,,exit_passive pos=10 alpha=+0.69
+2026-11-28T22:38:09.390+00:00,delete,SNDK,ask,55.900000000000006,10,limit,327731,True,,requote
+2026-11-28T22:38:09.392+00:00,insert,SNDK,ask,56.0,10,limit,327749,True,,exit_passive pos=10 alpha=+0.74
+2026-11-28T22:38:10.202+00:00,delete,SNDK,ask,56.0,10,limit,327749,True,,requote
+2026-11-28T22:38:10.204+00:00,insert,SNDK,ask,55.9,10,limit,327853,True,,exit_passive pos=10 alpha=+0.65
+2026-11-28T22:38:10.811+00:00,delete,SNDK,ask,55.900000000000006,10,limit,327853,True,,requote
+2026-11-28T22:38:10.813+00:00,insert,SNDK,ask,56.0,10,limit,327880,True,,exit_passive pos=10 alpha=+0.76
+2026-11-28T22:38:12.037+00:00,delete,SNDK,ask,56.0,10,limit,327880,True,,requote
+2026-11-28T22:38:12.039+00:00,insert,SNDK,ask,55.9,10,limit,328008,True,,exit_passive pos=10 alpha=+0.26
+2026-11-28T22:38:15.066+00:00,delete,SNDK,ask,55.900000000000006,10,limit,328008,True,,requote
+2026-11-28T22:38:15.068+00:00,insert,SNDK,ask,56.0,10,limit,328344,True,,exit_passive pos=10 alpha=+0.75
+2026-11-28T22:38:15.272+00:00,delete,SNDK,ask,56.0,10,limit,328344,True,,requote
+2026-11-28T22:38:15.274+00:00,insert,SNDK,ask,55.9,10,limit,328359,True,,exit_passive pos=10 alpha=+0.62
+2026-11-28T22:38:17.696+00:00,delete,SNDK,ask,55.900000000000006,10,limit,328359,True,,requote
+2026-11-28T22:38:17.698+00:00,insert,SNDK,ask,56.0,10,limit,328608,True,,exit_passive pos=10 alpha=+0.79
+2026-11-28T22:38:18.305+00:00,delete,SNDK,ask,56.0,10,limit,328608,True,,requote
+2026-11-28T22:38:18.307+00:00,insert,SNDK,ask,55.9,10,limit,328716,True,,exit_passive pos=10 alpha=+0.67
+2026-11-28T22:38:18.713+00:00,insert,SNDK,ask,55.8,10,ioc,328728,True,,exit max_hold(16s) pos=10 alpha=+0.50
+2026-11-28T22:38:18.714+00:00,delete,SNDK,ask,55.900000000000006,10,limit,328716,True,,not_wanted
+2026-11-28T22:41:00.072+00:00,insert,SNDK,ask,55.7,10,ioc,344423,True,,take alpha=-1.32 edge=0.82 th=0.80 pos=0
+2026-11-28T22:41:00.277+00:00,insert,SNDK,bid,55.6,10,limit,344446,True,,exit_passive pos=-10 alpha=-1.39
+2026-11-28T22:41:02.095+00:00,delete,SNDK,bid,55.6,10,limit,344446,True,,requote
+2026-11-28T22:41:02.097+00:00,insert,SNDK,bid,55.7,10,limit,344662,True,,exit_passive pos=-10 alpha=-0.70
+2026-11-28T22:41:02.704+00:00,delete,SNDK,bid,55.7,10,limit,344662,True,,requote
+2026-11-28T22:41:02.706+00:00,insert,SNDK,bid,55.6,10,limit,344744,True,,exit_passive pos=-10 alpha=-0.73
+2026-11-28T22:41:03.112+00:00,delete,SNDK,bid,55.6,10,limit,344744,True,,requote
+2026-11-28T22:41:03.113+00:00,insert,SNDK,bid,55.7,10,limit,344813,True,,exit_passive pos=-10 alpha=-0.64
+2026-11-28T22:43:45.732+00:00,insert,NBIS,bid,97.3,15,ioc,361466,True,,take alpha=+2.43 edge=1.93 th=0.80 pos=0
+2026-11-28T22:43:45.936+00:00,insert,NBIS,ask,97.8,15,limit,361474,True,,exit_passive pos=15 alpha=+2.60
+2026-11-28T22:43:46.140+00:00,delete,NBIS,ask,97.80000000000001,15,limit,361474,True,,requote
+2026-11-28T22:43:46.142+00:00,insert,NBIS,ask,97.7,15,limit,361555,True,,exit_passive pos=15 alpha=+2.53
+2026-11-28T22:43:46.346+00:00,delete,NBIS,ask,97.7,15,limit,361555,True,,requote
+2026-11-28T22:43:46.347+00:00,insert,NBIS,ask,97.6,15,limit,361566,True,,exit_passive pos=15 alpha=+2.44
+2026-11-28T22:43:46.551+00:00,delete,NBIS,ask,97.60000000000001,15,limit,361566,True,,requote
+2026-11-28T22:43:46.553+00:00,insert,NBIS,ask,98.2,15,limit,361588,True,,exit_passive pos=15 alpha=+2.27
+2026-11-28T22:44:01.113+00:00,insert,NBIS,bid,99.4,10,ioc,363389,True,,take alpha=+2.49 edge=0.99 th=0.80 pos=0
+2026-11-28T22:44:01.317+00:00,insert,NBIS,ask,98.3,10,ioc,363403,True,,stop stop(-5.5t) pos=10 alpha=+3.20
+2026-11-28T22:44:01.723+00:00,insert,NBIS,bid,99.4,15,ioc,363440,True,,take alpha=+3.31 edge=1.31 th=0.80 pos=0
+2026-11-28T22:44:01.927+00:00,insert,NBIS,ask,99.7,15,limit,363461,True,,exit_passive pos=15 alpha=+2.88
+2026-11-28T22:44:02.535+00:00,insert,NBIS,bid,99.7,30,ioc,363549,True,,take alpha=+3.03 edge=2.03 th=0.80 pos=0
+2026-11-28T22:44:02.739+00:00,insert,NBIS,ask,99.8,20,limit,363561,True,,exit_passive pos=30 alpha=+2.95
+2026-11-28T22:44:03.347+00:00,delete,NBIS,ask,99.80000000000001,20,limit,363561,True,,requote
+2026-11-28T22:44:03.349+00:00,insert,NBIS,ask,99.9,20,limit,363614,True,,exit_passive pos=30 alpha=+3.18
+2026-11-28T22:44:03.553+00:00,insert,NBIS,bid,100.0,20,ioc,363636,True,,take alpha=+3.26 edge=2.26 th=0.80 pos=10
+2026-11-28T22:44:03.757+00:00,insert,NBIS,ask,100.1,20,limit,363646,True,,exit_passive pos=30 alpha=+3.28
+2026-11-28T22:44:03.961+00:00,delete,NBIS,ask,100.10000000000001,5,limit,363646,True,,requote
+2026-11-28T22:44:03.963+00:00,insert,NBIS,ask,100.2,15,limit,363651,True,,exit_passive pos=15 alpha=+3.23
+2026-11-28T22:44:04.369+00:00,insert,NBIS,bid,100.0,20,ioc,363787,True,,take alpha=+2.32 edge=1.32 th=0.80 pos=0
+2026-11-28T22:44:04.573+00:00,insert,NBIS,ask,100.1,20,limit,363838,True,,exit_passive pos=20 alpha=+1.83
+2026-11-28T22:44:05.584+00:00,delete,NBIS,ask,100.10000000000001,20,limit,363838,True,,requote
+2026-11-28T22:44:05.586+00:00,insert,NBIS,ask,100.3,20,limit,364000,True,,exit_passive pos=20 alpha=+1.51
+2026-11-28T22:44:06.799+00:00,delete,NBIS,ask,100.30000000000001,20,limit,364000,True,,requote
+2026-11-28T22:44:06.800+00:00,insert,NBIS,ask,100.2,20,limit,364139,True,,exit_passive pos=20 alpha=+0.90
+2026-11-28T22:44:07.005+00:00,delete,NBIS,ask,100.2,20,limit,364139,True,,requote
+2026-11-28T22:44:07.013+00:00,insert,NBIS,ask,100.3,20,limit,364171,True,,exit_passive pos=20 alpha=+0.99
+2026-11-28T22:44:07.217+00:00,delete,NBIS,ask,100.30000000000001,20,limit,364171,True,,requote
+2026-11-28T22:44:07.219+00:00,insert,NBIS,ask,100.2,20,limit,364237,True,,exit_passive pos=20 alpha=+0.46
+2026-11-28T22:44:14.082+00:00,delete,NBIS,ask,100.2,20,limit,364237,True,,requote
+2026-11-28T22:44:14.083+00:00,insert,NBIS,ask,100.3,20,limit,365083,True,,exit_passive pos=20 alpha=+1.14
+2026-11-28T22:44:14.287+00:00,delete,NBIS,ask,100.30000000000001,20,limit,365083,True,,requote
+2026-11-28T22:44:14.289+00:00,insert,NBIS,ask,100.2,20,limit,365101,True,,exit_passive pos=20 alpha=+0.89
+2026-11-28T22:44:15.098+00:00,delete,NBIS,ask,100.2,20,limit,365101,True,,requote
+2026-11-28T22:44:15.100+00:00,insert,NBIS,ask,100.3,20,limit,365192,True,,exit_passive pos=20 alpha=+0.91
+2026-11-28T22:44:16.312+00:00,delete,NBIS,ask,100.30000000000001,20,limit,365192,True,,requote
+2026-11-28T22:44:16.314+00:00,insert,NBIS,ask,100.2,20,limit,365353,True,,exit_passive pos=20 alpha=+0.82
+2026-11-28T22:44:16.921+00:00,delete,NBIS,ask,100.2,20,limit,365353,True,,requote
+2026-11-28T22:44:16.923+00:00,insert,NBIS,ask,100.3,20,limit,365395,True,,exit_passive pos=20 alpha=+0.94
+2026-11-28T22:44:20.153+00:00,delete,NBIS,ask,100.30000000000001,20,limit,365395,True,,requote
+2026-11-28T22:44:20.155+00:00,insert,NBIS,ask,100.2,20,limit,365874,True,,exit_passive pos=20 alpha=+0.69
+2026-11-28T22:44:22.376+00:00,insert,NBIS,ask,100.1,20,ioc,366131,True,,exit max_hold(18s) pos=20 alpha=+0.39
+2026-11-28T22:44:22.378+00:00,delete,NBIS,ask,100.2,20,limit,365874,True,,not_wanted
+2026-11-28T22:47:11.150+00:00,insert,NBIS,ask,98.8,30,ioc,385059,True,,take alpha=-2.20 edge=1.70 th=0.70 pos=0
+2026-11-28T22:47:11.354+00:00,insert,NBIS,bid,98.7,20,limit,385069,True,,exit_passive pos=-30 alpha=-2.07
+2026-11-28T22:47:11.558+00:00,insert,NBIS,bid,98.9,10,limit,385100,True,,exit_passive pos=-10 alpha=-2.28
+2026-11-28T22:47:11.763+00:00,insert,NBIS,bid,100.0,10,ioc,385109,True,,stop stop(-8.5t) pos=-10 alpha=-2.44
+2026-11-28T22:47:11.765+00:00,delete,NBIS,bid,98.9,10,limit,385100,True,,not_wanted
+2026-11-28T22:47:13.180+00:00,insert,NBIS,ask,99.0,14,ioc,385351,True,,take alpha=-2.50 edge=1.50 th=0.70 pos=0
+2026-11-28T22:47:13.384+00:00,insert,NBIS,bid,98.9,14,limit,385375,True,,exit_passive pos=-14 alpha=-1.52
+2026-11-28T22:47:13.587+00:00,delete,NBIS,bid,98.9,14,limit,385375,True,,requote
+2026-11-28T22:47:13.589+00:00,insert,NBIS,bid,98.7,14,limit,385400,True,,exit_passive pos=-14 alpha=-1.86
+2026-11-28T22:47:13.793+00:00,insert,NBIS,ask,98.8,6,ioc,385409,True,,take alpha=-1.86 edge=1.36 th=0.70 pos=-14
+2026-11-28T22:47:13.795+00:00,delete,NBIS,bid,98.7,14,limit,385400,True,,not_wanted
+2026-11-28T22:47:13.999+00:00,insert,NBIS,bid,98.8,20,limit,385420,True,,exit_passive pos=-20 alpha=-1.86
+2026-11-28T22:47:14.405+00:00,delete,NBIS,bid,98.80000000000001,20,limit,385420,True,,requote
+2026-11-28T22:47:14.406+00:00,insert,NBIS,bid,98.7,20,limit,385544,True,,exit_passive pos=-20 alpha=-2.12
+2026-11-28T22:47:14.610+00:00,delete,NBIS,bid,98.7,20,limit,385544,True,,requote
+2026-11-28T22:47:14.612+00:00,insert,NBIS,bid,98.8,20,limit,385561,True,,exit_passive pos=-20 alpha=-0.98
+2026-11-28T22:47:15.226+00:00,delete,NBIS,bid,98.80000000000001,20,limit,385561,True,,requote
+2026-11-28T22:47:15.228+00:00,insert,NBIS,bid,98.9,20,limit,385701,True,,exit_passive pos=-20 alpha=-1.72
+2026-11-28T22:47:15.433+00:00,delete,NBIS,bid,98.9,20,limit,385701,True,,requote
+2026-11-28T22:47:15.435+00:00,insert,NBIS,bid,99.0,20,limit,385722,True,,exit_passive pos=-20 alpha=-1.27
+2026-11-28T22:47:15.437+00:00,insert,AVGO,ask,229.2,10,ioc,385723,True,,take alpha=-1.53 edge=1.03 th=1.00 pos=0
+2026-11-28T22:47:15.641+00:00,insert,AVGO,bid,229.1,10,limit,385736,True,,exit_passive pos=-10 alpha=-1.58
+2026-11-28T22:47:16.249+00:00,delete,AVGO,bid,229.10000000000002,10,limit,385736,True,,requote
+2026-11-28T22:47:16.251+00:00,insert,AVGO,bid,229.2,10,limit,385853,True,,exit_passive pos=-10 alpha=-0.30
+2026-11-28T22:47:16.253+00:00,delete,NBIS,bid,99.0,20,limit,385722,True,,requote
+2026-11-28T22:47:16.254+00:00,insert,NBIS,bid,99.2,20,limit,385854,True,,exit_passive pos=-20 alpha=-0.83
+2026-11-28T22:47:18.476+00:00,delete,NBIS,bid,99.2,20,limit,385854,True,,requote
+2026-11-28T22:47:18.478+00:00,insert,NBIS,bid,99.1,20,limit,386104,True,,exit_passive pos=-20 alpha=-1.98
+2026-11-28T22:47:18.682+00:00,delete,NBIS,bid,99.10000000000001,20,limit,386104,True,,requote
+2026-11-28T22:47:18.683+00:00,insert,NBIS,bid,99.2,20,limit,386115,True,,exit_passive pos=-20 alpha=-1.89
+2026-11-28T22:47:19.091+00:00,delete,NBIS,bid,99.2,20,limit,386115,True,,requote
+2026-11-28T22:47:19.092+00:00,insert,NBIS,bid,99.1,20,limit,386204,True,,exit_passive pos=-20 alpha=-1.99
+2026-11-28T22:47:19.296+00:00,delete,NBIS,bid,99.10000000000001,20,limit,386204,True,,requote
+2026-11-28T22:47:19.327+00:00,insert,NBIS,bid,99.2,20,limit,386250,True,,exit_passive pos=-20 alpha=-1.86
+2026-11-28T22:47:20.540+00:00,delete,NBIS,bid,99.2,20,limit,386250,True,,requote
+2026-11-28T22:47:20.541+00:00,insert,NBIS,bid,99.1,20,limit,386356,True,,exit_passive pos=-20 alpha=-1.54
+2026-11-28T22:47:21.350+00:00,delete,NBIS,bid,99.10000000000001,20,limit,386356,True,,requote
+2026-11-28T22:47:21.352+00:00,insert,NBIS,bid,99.2,20,limit,386503,True,,exit_passive pos=-20 alpha=-0.88
+2026-11-28T22:47:22.565+00:00,delete,NBIS,bid,99.2,20,limit,386503,True,,requote
+2026-11-28T22:47:22.566+00:00,insert,NBIS,bid,99.3,20,limit,386682,True,,exit_passive pos=-20 alpha=-0.90
+2026-11-28T22:47:23.577+00:00,delete,NBIS,bid,99.30000000000001,20,limit,386682,True,,requote
+2026-11-28T22:47:23.579+00:00,insert,NBIS,bid,99.2,20,limit,386797,True,,exit_passive pos=-20 alpha=-0.97
+2026-11-28T22:47:31.285+00:00,delete,NBIS,bid,99.2,20,limit,386797,True,,requote
+2026-11-28T22:47:31.287+00:00,insert,NBIS,bid,99.3,20,limit,387718,True,,exit_passive pos=-20 alpha=-0.89
+2026-11-28T22:47:31.491+00:00,delete,NBIS,bid,99.30000000000001,20,limit,387718,True,,requote
+2026-11-28T22:47:31.492+00:00,insert,NBIS,bid,99.2,20,limit,387724,True,,exit_passive pos=-20 alpha=-0.91
+2026-11-28T22:47:31.696+00:00,delete,NBIS,bid,99.2,20,limit,387724,True,,requote
+2026-11-28T22:47:31.698+00:00,insert,NBIS,bid,99.3,20,limit,387738,True,,exit_passive pos=-20 alpha=-0.89
+2026-11-28T22:47:31.902+00:00,delete,NBIS,bid,99.30000000000001,20,limit,387738,True,,requote
+2026-11-28T22:47:31.904+00:00,insert,NBIS,bid,99.2,20,limit,387741,True,,exit_passive pos=-20 alpha=-0.91
+2026-11-28T22:47:35.132+00:00,delete,NBIS,bid,99.2,20,limit,387741,True,,requote
+2026-11-28T22:47:35.134+00:00,insert,NBIS,bid,99.3,20,limit,388176,True,,exit_passive pos=-20 alpha=-0.71
+2026-11-28T22:47:37.356+00:00,delete,NBIS,bid,99.30000000000001,20,limit,388176,True,,requote
+2026-11-28T22:47:37.358+00:00,insert,NBIS,bid,99.2,20,limit,388357,True,,exit_passive pos=-20 alpha=-0.92
+2026-11-28T22:47:37.763+00:00,delete,NBIS,bid,99.2,20,limit,388357,True,,requote
+2026-11-28T22:47:37.765+00:00,insert,NBIS,bid,99.3,20,limit,388372,True,,exit_passive pos=-20 alpha=-0.87
+2026-11-28T22:47:39.180+00:00,insert,NBIS,bid,99.4,20,ioc,388532,True,,exit max_hold(25s) pos=-20 alpha=-0.24
+2026-11-28T22:47:39.182+00:00,delete,NBIS,bid,99.30000000000001,20,limit,388372,True,,not_wanted
+2026-11-28T22:49:56.110+00:00,insert,NBIS,ask,96.8,30,ioc,403376,True,,take alpha=-2.66 edge=2.16 th=0.70 pos=0
+2026-11-28T22:49:56.314+00:00,insert,NBIS,bid,96.7,20,limit,403397,True,,exit_passive pos=-30 alpha=-2.71
+2026-11-28T22:49:56.518+00:00,delete,NBIS,bid,96.7,20,limit,403397,True,,requote
+2026-11-28T22:49:56.520+00:00,insert,NBIS,bid,96.3,20,limit,403417,True,,exit_passive pos=-30 alpha=-3.94
+2026-11-28T22:49:56.724+00:00,insert,NBIS,bid,96.0,10,limit,403433,True,,exit_passive pos=-10 alpha=-2.50
+2026-11-28T22:49:56.928+00:00,insert,NBIS,ask,96.2,10,ioc,403439,True,,take alpha=-2.76 edge=1.26 th=0.70 pos=-10
+2026-11-28T22:49:56.930+00:00,delete,NBIS,bid,96.0,10,limit,403433,True,,not_wanted
+2026-11-28T22:49:57.134+00:00,insert,NBIS,bid,96.0,20,limit,403483,True,,exit_passive pos=-20 alpha=-2.91
+2026-11-28T22:49:57.373+00:00,delete,NBIS,bid,96.0,20,limit,403483,True,,requote
+2026-11-28T22:49:57.374+00:00,insert,NBIS,bid,96.1,20,limit,403501,True,,exit_passive pos=-20 alpha=-2.79
+2026-11-28T22:49:57.578+00:00,insert,NBIS,ask,95.9,30,ioc,403530,True,,take alpha=-3.70 edge=3.20 th=0.70 pos=0
+2026-11-28T22:49:57.782+00:00,insert,NBIS,bid,95.8,20,limit,403542,True,,exit_passive pos=-30 alpha=-3.65
+2026-11-28T22:49:57.986+00:00,insert,NBIS,bid,95.7,10,limit,403561,True,,exit_passive pos=-10 alpha=-3.82
+2026-11-28T22:49:58.190+00:00,insert,NBIS,ask,95.9,30,ioc,403634,True,,take alpha=-2.83 edge=2.33 th=0.70 pos=-10
+2026-11-28T22:49:58.192+00:00,delete,NBIS,bid,95.7,10,limit,403561,True,,not_wanted
+2026-11-28T22:49:58.396+00:00,insert,NBIS,bid,95.8,20,limit,403643,True,,exit_passive pos=-40 alpha=-1.76
+2026-11-28T22:49:58.599+00:00,insert,NBIS,bid,95.6,20,limit,403669,True,,exit_passive pos=-20 alpha=-2.54
+2026-11-28T22:49:58.803+00:00,delete,NBIS,bid,95.60000000000001,20,limit,403669,True,,requote
+2026-11-28T22:49:58.805+00:00,insert,NBIS,bid,95.4,20,limit,403681,True,,exit_passive pos=-20 alpha=-1.43
+2026-11-28T22:49:59.011+00:00,insert,NBIS,ask,95.7,10,ioc,403709,True,,take alpha=-2.48 edge=1.98 th=0.70 pos=-20
+2026-11-28T22:49:59.018+00:00,delete,NBIS,bid,95.4,20,limit,403681,True,,not_wanted
+2026-11-28T22:49:59.222+00:00,insert,NBIS,bid,95.3,20,limit,403772,True,,exit_passive pos=-30 alpha=-1.06
+2026-11-28T22:49:59.627+00:00,delete,NBIS,bid,95.30000000000001,20,limit,403772,True,,requote
+2026-11-28T22:49:59.629+00:00,insert,NBIS,bid,95.2,20,limit,403800,True,,exit_passive pos=-30 alpha=-1.48
+2026-11-28T22:50:00.236+00:00,insert,NBIS,bid,95.2,10,limit,403926,True,,exit_passive pos=-10 alpha=-1.03
+2026-11-28T22:50:00.440+00:00,delete,NBIS,bid,95.2,10,limit,403926,True,,requote
+2026-11-28T22:50:00.442+00:00,insert,NBIS,bid,95.3,10,limit,403938,True,,exit_passive pos=-10 alpha=-1.94
+2026-11-28T22:50:00.646+00:00,delete,NBIS,bid,95.30000000000001,10,limit,403938,True,,requote
+2026-11-28T22:50:00.647+00:00,insert,NBIS,bid,95.2,10,limit,403956,True,,exit_passive pos=-10 alpha=-1.91
+2026-11-28T22:50:00.851+00:00,delete,NBIS,bid,95.2,10,limit,403956,True,,requote
+2026-11-28T22:50:00.853+00:00,insert,NBIS,bid,95.3,10,limit,403967,True,,exit_passive pos=-10 alpha=-1.52
+2026-11-28T22:50:01.057+00:00,delete,NBIS,bid,95.30000000000001,10,limit,403967,True,,self_cross_before_take
+2026-11-28T22:50:01.058+00:00,insert,NBIS,ask,95.3,10,ioc,403992,True,,take alpha=-1.85 edge=1.35 th=0.70 pos=-10
+2026-11-28T22:50:01.262+00:00,insert,NBIS,bid,95.3,20,limit,404032,True,,exit_passive pos=-20 alpha=-1.14
+2026-11-28T22:50:02.071+00:00,delete,NBIS,bid,95.30000000000001,20,limit,404032,True,,requote
+2026-11-28T22:50:02.073+00:00,insert,NBIS,bid,95.2,20,limit,404143,True,,exit_passive pos=-20 alpha=-1.37
+2026-11-28T22:50:02.681+00:00,delete,NBIS,bid,95.2,20,limit,404143,True,,requote
+2026-11-28T22:50:02.683+00:00,insert,NBIS,bid,95.1,20,limit,404196,True,,exit_passive pos=-20 alpha=-1.31
+2026-11-28T22:50:03.291+00:00,delete,NBIS,bid,95.10000000000001,10,limit,404196,True,,requote
+2026-11-28T22:50:03.292+00:00,insert,NBIS,bid,95.0,10,limit,404323,True,,exit_passive pos=-10 alpha=-0.48
+2026-11-28T22:50:04.303+00:00,delete,NBIS,bid,95.0,10,limit,404323,True,,requote
+2026-11-28T22:50:04.305+00:00,insert,NBIS,bid,95.1,10,limit,404488,True,,exit_passive pos=-10 alpha=-1.15
+2026-11-28T22:50:04.530+00:00,delete,NBIS,bid,95.10000000000001,10,limit,404488,True,,requote
+2026-11-28T22:50:04.532+00:00,insert,NBIS,bid,95.0,10,limit,404504,True,,exit_passive pos=-10 alpha=-1.10
+2026-11-28T22:50:05.430+00:00,delete,NBIS,bid,95.0,10,limit,404504,True,,requote
+2026-11-28T22:50:05.432+00:00,insert,NBIS,bid,95.1,10,limit,404579,True,,exit_passive pos=-10 alpha=-0.61
+2026-11-28T22:50:05.649+00:00,delete,NBIS,bid,95.10000000000001,10,limit,404579,True,,requote
+2026-11-28T22:50:05.728+00:00,insert,NBIS,bid,95.0,10,limit,404597,True,,exit_passive pos=-10 alpha=-0.76
+2026-11-28T22:50:06.338+00:00,insert,NBIS,ask,95.1,10,ioc,404701,True,,take alpha=-1.66 edge=1.16 th=0.60 pos=-10
+2026-11-28T22:50:06.340+00:00,delete,NBIS,bid,95.0,10,limit,404597,True,,not_wanted
+2026-11-28T22:50:06.545+00:00,insert,NBIS,bid,95.0,20,limit,404708,True,,exit_passive pos=-20 alpha=-1.32
+2026-11-28T22:50:08.639+00:00,delete,NBIS,bid,95.0,20,limit,404708,True,,requote
+2026-11-28T22:50:08.641+00:00,insert,NBIS,bid,94.9,20,limit,404881,True,,exit_passive pos=-20 alpha=-1.33
+2026-11-28T22:50:11.066+00:00,delete,NBIS,bid,94.9,20,limit,404881,True,,requote
+2026-11-28T22:50:11.067+00:00,insert,NBIS,bid,95.0,20,limit,405254,True,,exit_passive pos=-20 alpha=-0.73
+2026-11-28T22:50:11.675+00:00,delete,NBIS,bid,95.0,10,limit,405254,True,,requote
+2026-11-28T22:50:11.677+00:00,insert,NBIS,bid,94.9,10,limit,405324,True,,exit_passive pos=-10 alpha=-0.88
+2026-11-28T22:50:18.127+00:00,insert,NBIS,ask,94.9,3,ioc,406168,True,,take alpha=-1.19 edge=0.69 th=0.60 pos=0
+2026-11-28T22:50:18.332+00:00,insert,NBIS,bid,94.9,3,limit,406225,True,,exit_passive pos=-3 alpha=-0.54
+2026-11-28T22:50:25.438+00:00,insert,NBIS,ask,95.0,10,ioc,407103,True,,take alpha=-1.05 edge=0.55 th=0.50 pos=0
+2026-11-28T22:50:25.728+00:00,insert,NBIS,bid,94.9,10,limit,407132,True,,exit_passive pos=-10 alpha=-1.22
+2026-11-28T22:50:25.934+00:00,delete,NBIS,bid,94.9,10,limit,407132,True,,requote
+2026-11-28T22:50:26.031+00:00,insert,NBIS,bid,95.0,10,limit,407140,True,,exit_passive pos=-10 alpha=-1.32
+2026-11-28T22:50:28.328+00:00,delete,NBIS,bid,95.0,10,limit,407140,True,,requote
+2026-11-28T22:50:28.329+00:00,insert,NBIS,bid,95.1,10,limit,407525,True,,exit_passive pos=-10 alpha=-0.63
+2026-11-28T22:50:32.625+00:00,insert,NBIS,bid,95.2,10,ioc,408001,True,,exit reversal(0.40) pos=-10 alpha=+0.90
+2026-11-28T22:50:32.628+00:00,delete,NBIS,bid,95.10000000000001,10,limit,407525,True,,not_wanted
+2026-11-28T22:50:58.331+00:00,insert,NBIS,bid,96.1,20,ioc,411045,True,,take alpha=+1.74 edge=1.24 th=0.50 pos=0
+2026-11-28T22:50:58.535+00:00,insert,NBIS,ask,96.5,20,limit,411067,True,,exit_passive pos=20 alpha=+1.76
+2026-11-28T22:50:58.828+00:00,delete,NBIS,ask,96.5,20,limit,411067,True,,requote
+2026-11-28T22:50:58.830+00:00,insert,NBIS,ask,96.4,20,limit,411080,True,,exit_passive pos=20 alpha=+1.84
+2026-11-28T22:50:59.039+00:00,insert,NBIS,bid,95.7,10,ioc,411150,True,,take alpha=+2.09 edge=1.59 th=0.50 pos=20
+2026-11-28T22:50:59.125+00:00,delete,NBIS,ask,96.4,20,limit,411080,True,,not_wanted
+2026-11-28T22:50:59.329+00:00,insert,NBIS,ask,95.9,20,limit,411237,True,,exit_passive pos=20 alpha=+1.81
+2026-11-28T22:50:59.825+00:00,insert,NBIS,bid,96.1,10,ioc,411282,True,,take alpha=+2.29 edge=0.79 th=0.50 pos=0
+2026-11-28T22:51:00.033+00:00,insert,NBIS,ask,96.4,10,limit,411332,True,,exit_passive pos=10 alpha=+1.66
+2026-11-28T22:51:00.328+00:00,delete,NBIS,ask,96.4,10,limit,411332,True,,requote
+2026-11-28T22:51:00.330+00:00,insert,NBIS,ask,96.2,10,limit,411381,True,,exit_passive pos=10 alpha=+1.82
+2026-11-28T22:51:00.626+00:00,delete,NBIS,ask,96.2,10,limit,411381,True,,requote
+2026-11-28T22:51:00.627+00:00,insert,NBIS,ask,96.1,10,limit,411409,True,,exit_passive pos=10 alpha=+1.09
+2026-11-28T22:51:00.833+00:00,delete,NBIS,ask,96.10000000000001,10,limit,411409,True,,requote
+2026-11-28T22:51:00.925+00:00,insert,NBIS,ask,96.0,10,limit,411422,True,,exit_passive pos=10 alpha=+0.51
+2026-11-28T22:51:01.326+00:00,delete,NBIS,ask,96.0,10,limit,411422,True,,requote
+2026-11-28T22:51:01.328+00:00,insert,NBIS,ask,96.1,10,limit,411551,True,,exit_passive pos=10 alpha=+1.04
+2026-11-28T22:51:01.534+00:00,delete,NBIS,ask,96.10000000000001,10,limit,411551,True,,requote
+2026-11-28T22:51:01.627+00:00,insert,NBIS,ask,96.2,10,limit,411587,True,,exit_passive pos=10 alpha=+1.43
+2026-11-28T22:51:01.832+00:00,delete,NBIS,ask,96.2,10,limit,411587,True,,requote
+2026-11-28T22:51:01.833+00:00,insert,NBIS,ask,96.3,10,limit,411609,True,,exit_passive pos=10 alpha=+1.96
+2026-11-28T22:51:02.133+00:00,delete,NBIS,ask,96.30000000000001,10,limit,411609,True,,requote
+2026-11-28T22:51:02.135+00:00,insert,NBIS,ask,96.1,10,limit,411703,True,,exit_passive pos=10 alpha=-0.41
+2026-11-28T22:51:03.041+00:00,insert,NBIS,bid,96.2,10,ioc,411841,True,,take alpha=+1.25 edge=0.75 th=0.50 pos=0
+2026-11-28T22:51:03.426+00:00,insert,NBIS,ask,96.2,10,limit,411923,True,,exit_passive pos=10 alpha=+0.66
+2026-11-28T22:51:05.926+00:00,delete,NBIS,ask,96.2,10,limit,411923,True,,requote
+2026-11-28T22:51:05.928+00:00,insert,NBIS,ask,96.3,10,limit,412178,True,,exit_passive pos=10 alpha=+0.73
+2026-11-28T22:51:07.528+00:00,delete,NBIS,ask,96.30000000000001,10,limit,412178,True,,requote
+2026-11-28T22:51:07.530+00:00,insert,NBIS,ask,96.2,10,limit,412427,True,,exit_passive pos=10 alpha=+0.70
+2026-11-28T22:51:49.632+00:00,insert,SNDK,bid,55.9,10,ioc,418247,True,,take alpha=+3.79 edge=1.29 th=0.80 pos=0
+2026-11-28T22:51:49.926+00:00,insert,SNDK,ask,56.1,10,limit,418254,True,,exit_passive pos=10 alpha=+3.94
+2026-11-28T22:51:50.626+00:00,delete,SNDK,ask,56.1,10,limit,418254,True,,requote
+2026-11-28T22:51:50.628+00:00,insert,SNDK,ask,56.0,10,limit,418354,True,,exit_passive pos=10 alpha=+3.83
+2026-11-28T22:54:01.906+00:00,insert,CRWV,ask,149.5,10,ioc,434407,True,,take alpha=-1.68 edge=1.18 th=1.05 pos=0
+2026-11-28T22:54:02.110+00:00,insert,CRWV,bid,149.5,10,limit,434478,True,,exit_passive pos=-10 alpha=-0.62
+2026-11-28T22:54:07.128+00:00,insert,CRWV,ask,149.3,10,ioc,435098,True,,take alpha=-1.70 edge=1.20 th=1.05 pos=0
+2026-11-28T22:54:07.334+00:00,insert,CRWV,bid,149.2,10,limit,435160,True,,exit_passive pos=-10 alpha=-0.39
+2026-11-28T22:54:09.629+00:00,delete,CRWV,bid,149.20000000000002,10,limit,435160,True,,requote
+2026-11-28T22:54:09.630+00:00,insert,CRWV,bid,149.1,10,limit,435395,True,,exit_passive pos=-10 alpha=-0.93
+2026-11-28T22:54:10.038+00:00,delete,CRWV,bid,149.1,10,limit,435395,True,,requote
+2026-11-28T22:54:10.040+00:00,insert,CRWV,bid,149.2,10,limit,435451,True,,exit_passive pos=-10 alpha=-0.53
+2026-11-28T22:54:10.533+00:00,delete,CRWV,bid,149.20000000000002,10,limit,435451,True,,requote
+2026-11-28T22:54:10.534+00:00,insert,CRWV,bid,149.1,10,limit,435516,True,,exit_passive pos=-10 alpha=-0.90
+2026-11-28T22:54:11.232+00:00,delete,CRWV,bid,149.1,10,limit,435516,True,,requote
+2026-11-28T22:54:11.234+00:00,insert,CRWV,bid,149.2,10,limit,435561,True,,exit_passive pos=-10 alpha=-0.69
+2026-11-28T22:54:12.629+00:00,delete,CRWV,bid,149.20000000000002,10,limit,435561,True,,requote
+2026-11-28T22:54:12.631+00:00,insert,CRWV,bid,149.3,10,limit,435721,True,,exit_passive pos=-10 alpha=-0.52

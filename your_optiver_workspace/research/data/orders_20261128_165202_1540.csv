@@ -1,0 +1,190 @@
+recv_ts,action,instrument,side,price,volume,order_type,order_id,success,error,reason
+2026-11-28T16:52:02.592+00:00,insert,SNDK,bid,53.7,5,limit,165473,True,,quote
+2026-11-28T16:52:02.593+00:00,insert,NBIS,bid,98.1,5,limit,165474,True,,quote
+2026-11-28T16:52:02.595+00:00,insert,CRWV,bid,140.7,5,limit,165475,True,,quote
+2026-11-28T16:52:02.597+00:00,insert,AMD,bid,157.4,4,limit,165476,True,,quote
+2026-11-28T16:52:02.598+00:00,insert,AVGO,bid,227.7,5,limit,165477,True,,quote
+2026-11-28T16:52:02.600+00:00,insert,MU,bid,76.1,5,limit,165478,True,,quote
+2026-11-28T16:52:02.602+00:00,insert,NVDA,ask,126.7,3,limit,165479,True,,quote
+2026-11-28T16:52:02.603+00:00,insert,VRT,bid,65.4,5,limit,165480,True,,quote
+2026-11-28T16:52:03.021+00:00,delete,SNDK,bid,53.7,5,limit,165473,True,,requote bid 53.7->53.8
+2026-11-28T16:52:03.023+00:00,delete,AMD,bid,157.4,4,limit,165476,True,,requote bid 157.4->157.5
+2026-11-28T16:52:03.025+00:00,delete,NVDA,ask,126.7,3,limit,165479,True,,requote ask 126.7->126.6
+2026-11-28T16:52:03.027+00:00,insert,SNDK,bid,53.8,5,limit,165519,True,,quote
+2026-11-28T16:52:03.029+00:00,insert,AMD,bid,157.5,4,limit,165520,True,,quote
+2026-11-28T16:52:03.030+00:00,insert,NVDA,ask,126.6,3,limit,165521,True,,quote
+2026-11-28T16:52:03.233+00:00,delete,SNDK,bid,53.800000000000004,5,limit,165519,True,,requote bid 53.800000000000004->53.7
+2026-11-28T16:52:03.636+00:00,delete,CRWV,bid,140.70000000000002,5,limit,165475,True,,requote bid 140.70000000000002->140.6
+2026-11-28T16:52:03.638+00:00,insert,SNDK,bid,53.7,5,limit,165575,True,,quote
+2026-11-28T16:52:03.640+00:00,insert,CRWV,bid,140.6,5,limit,165576,True,,quote
+2026-11-28T16:52:04.043+00:00,delete,AMD,bid,157.5,4,limit,165520,True,,requote bid 157.5->157.6
+2026-11-28T16:52:04.046+00:00,delete,AVGO,bid,227.70000000000002,5,limit,165477,True,,requote bid 227.70000000000002->227.8
+2026-11-28T16:52:04.048+00:00,insert,AMD,bid,157.6,4,limit,165629,True,,quote
+2026-11-28T16:52:04.049+00:00,insert,AVGO,bid,227.8,5,limit,165631,True,,quote
+2026-11-28T16:52:04.653+00:00,delete,AVGO,bid,227.8,5,limit,165631,True,,requote bid 227.8->227.7
+2026-11-28T16:52:04.655+00:00,insert,AVGO,bid,227.7,5,limit,165676,True,,quote
+2026-11-28T16:52:04.857+00:00,delete,AVGO,bid,227.70000000000002,5,limit,165676,True,,requote bid 227.70000000000002->227.8
+2026-11-28T16:52:04.859+00:00,insert,AVGO,bid,227.8,5,limit,165685,True,,quote
+2026-11-28T16:52:05.062+00:00,delete,MU,bid,76.10000000000001,5,limit,165478,True,,requote bid 76.10000000000001->76.0
+2026-11-28T16:52:05.063+00:00,delete,VRT,bid,65.4,5,limit,165480,True,,requote bid 65.4->65.5
+2026-11-28T16:52:05.065+00:00,insert,MU,bid,76.0,5,limit,165730,True,,quote
+2026-11-28T16:52:05.067+00:00,insert,VRT,bid,65.5,5,limit,165732,True,,quote
+2026-11-28T16:52:05.269+00:00,delete,NBIS,bid,98.10000000000001,5,limit,165474,True,,requote bid 98.10000000000001->98.2
+2026-11-28T16:52:05.271+00:00,delete,AVGO,bid,227.8,5,limit,165685,True,,requote bid 227.8->227.9
+2026-11-28T16:52:05.273+00:00,insert,NBIS,bid,98.2,5,limit,165756,True,,quote
+2026-11-28T16:52:05.274+00:00,insert,AVGO,bid,227.9,5,limit,165757,True,,quote
+2026-11-28T16:52:05.477+00:00,delete,VRT,bid,65.5,5,limit,165732,True,,requote bid 65.5->65.4
+2026-11-28T16:52:05.479+00:00,insert,VRT,bid,65.4,5,limit,165773,True,,quote
+2026-11-28T16:52:06.083+00:00,delete,AVGO,bid,227.9,5,limit,165757,True,,requote bid 227.9->227.8
+2026-11-28T16:52:06.084+00:00,delete,MU,bid,76.0,5,limit,165730,True,,requote bid 76.0->76.1
+2026-11-28T16:52:06.086+00:00,insert,AVGO,bid,227.8,5,limit,165817,True,,quote
+2026-11-28T16:52:06.089+00:00,insert,MU,bid,76.1,5,limit,165819,True,,quote
+2026-11-28T16:52:06.494+00:00,delete,AVGO,bid,227.8,5,limit,165817,True,,requote bid 227.8->227.9
+2026-11-28T16:52:06.495+00:00,insert,AVGO,bid,227.9,5,limit,165849,True,,quote
+2026-11-28T16:52:07.099+00:00,delete,AMD,bid,157.60000000000002,4,limit,165629,True,,requote bid 157.60000000000002->157.7
+2026-11-28T16:52:07.101+00:00,delete,AVGO,bid,227.9,5,limit,165849,True,,requote bid 227.9->228.0
+2026-11-28T16:52:07.102+00:00,delete,NVDA,ask,126.60000000000001,3,limit,165521,True,,requote ask 126.60000000000001->126.5
+2026-11-28T16:52:07.104+00:00,insert,AMD,bid,157.7,4,limit,165952,True,,quote
+2026-11-28T16:52:07.106+00:00,insert,AVGO,bid,228.0,5,limit,165954,True,,quote
+2026-11-28T16:52:07.108+00:00,insert,NVDA,ask,126.5,3,limit,165955,True,,quote
+2026-11-28T16:52:07.310+00:00,delete,NVDA,ask,126.5,3,limit,165955,True,,requote ask 126.5->126.6
+2026-11-28T16:52:07.312+00:00,insert,NVDA,ask,126.6,3,limit,165997,True,,quote
+2026-11-28T16:52:08.116+00:00,delete,NVDA,ask,126.60000000000001,3,limit,165997,True,,requote ask 126.60000000000001->126.7
+2026-11-28T16:52:08.118+00:00,delete,VRT,bid,65.4,5,limit,165773,True,,requote bid 65.4->65.5
+2026-11-28T16:52:08.120+00:00,insert,NVDA,ask,126.7,3,limit,166066,True,,quote
+2026-11-28T16:52:08.121+00:00,insert,VRT,bid,65.5,5,limit,166068,True,,quote
+2026-11-28T16:52:08.926+00:00,delete,VRT,bid,65.5,5,limit,166068,True,,requote bid 65.5->65.4
+2026-11-28T16:52:08.928+00:00,insert,VRT,bid,65.4,5,limit,166109,True,,quote
+2026-11-28T16:52:09.130+00:00,delete,AVGO,bid,228.0,5,limit,165954,True,,requote bid 228.0->227.9
+2026-11-28T16:52:09.132+00:00,insert,AVGO,bid,227.9,5,limit,166140,True,,quote
+2026-11-28T16:52:09.335+00:00,delete,AVGO,bid,227.9,5,limit,166140,True,,requote bid 227.9->228.0
+2026-11-28T16:52:09.336+00:00,insert,AVGO,bid,228.0,5,limit,166154,True,,quote
+2026-11-28T16:52:09.740+00:00,delete,AVGO,bid,228.0,5,limit,166154,True,,requote bid 228.0->227.9
+2026-11-28T16:52:09.742+00:00,insert,AVGO,bid,227.9,5,limit,166160,True,,quote
+2026-11-28T16:52:10.145+00:00,delete,NVDA,ask,126.7,3,limit,166066,True,,requote ask 126.7->126.6
+2026-11-28T16:52:10.147+00:00,insert,NVDA,ask,126.6,3,limit,166201,True,,quote
+2026-11-28T16:52:10.349+00:00,delete,AVGO,bid,227.9,5,limit,166160,True,,requote bid 227.9->228.0
+2026-11-28T16:52:10.351+00:00,insert,AVGO,bid,228.0,5,limit,166221,True,,quote
+2026-11-28T16:52:10.754+00:00,delete,AVGO,bid,228.0,5,limit,166221,True,,requote bid 228.0->227.9
+2026-11-28T16:52:10.756+00:00,insert,AVGO,bid,227.9,5,limit,166231,True,,quote
+2026-11-28T16:52:11.159+00:00,delete,NVDA,ask,126.60000000000001,3,limit,166201,True,,requote ask 126.60000000000001->126.7
+2026-11-28T16:52:11.161+00:00,insert,NVDA,ask,126.7,3,limit,166312,True,,quote
+2026-11-28T16:52:12.366+00:00,delete,VRT,bid,65.4,5,limit,166109,True,,requote bid 65.4->65.5
+2026-11-28T16:52:12.368+00:00,insert,VRT,bid,65.5,5,limit,166424,True,,quote
+2026-11-28T16:52:12.972+00:00,delete,VRT,bid,65.5,5,limit,166424,True,,requote bid 65.5->65.4
+2026-11-28T16:52:12.974+00:00,insert,VRT,bid,65.4,5,limit,166447,True,,quote
+2026-11-28T16:52:13.176+00:00,delete,NBIS,bid,98.2,5,limit,165756,True,,requote bid 98.2->98.3
+2026-11-28T16:52:13.178+00:00,delete,AVGO,bid,227.9,5,limit,166231,True,,requote bid 227.9->228.0
+2026-11-28T16:52:13.180+00:00,insert,NBIS,bid,98.3,5,limit,166486,True,,quote
+2026-11-28T16:52:13.182+00:00,insert,AVGO,bid,228.0,5,limit,166487,True,,quote
+2026-11-28T16:52:13.384+00:00,delete,NBIS,bid,98.30000000000001,5,limit,166486,True,,requote bid 98.30000000000001->98.2
+2026-11-28T16:52:13.386+00:00,insert,NBIS,bid,98.2,5,limit,166505,True,,quote
+2026-11-28T16:52:13.789+00:00,delete,NBIS,bid,98.2,5,limit,166505,True,,requote bid 98.2->98.3
+2026-11-28T16:52:13.791+00:00,insert,NBIS,bid,98.3,5,limit,166517,True,,quote
+2026-11-28T16:52:14.194+00:00,delete,VRT,bid,65.4,5,limit,166447,True,,requote bid 65.4->65.3
+2026-11-28T16:52:14.196+00:00,insert,VRT,bid,65.3,5,limit,166564,True,,quote
+2026-11-28T16:52:15.201+00:00,delete,AVGO,bid,228.0,5,limit,166487,True,,requote bid 228.0->228.1
+2026-11-28T16:52:15.203+00:00,insert,AVGO,bid,228.1,5,limit,166642,True,,quote
+2026-11-28T16:52:16.011+00:00,delete,AVGO,bid,228.10000000000002,5,limit,166642,True,,requote bid 228.10000000000002->228.2
+2026-11-28T16:52:16.014+00:00,delete,VRT,bid,65.3,5,limit,166564,True,,requote bid 65.3->65.4
+2026-11-28T16:52:16.017+00:00,insert,AVGO,bid,228.2,5,limit,166689,True,,quote
+2026-11-28T16:52:16.019+00:00,insert,VRT,bid,65.4,5,limit,166690,True,,quote
+2026-11-28T16:52:17.024+00:00,delete,AVGO,bid,228.20000000000002,5,limit,166689,True,,requote bid 228.20000000000002->228.1
+2026-11-28T16:52:17.025+00:00,delete,VRT,bid,65.4,5,limit,166690,True,,requote bid 65.4->65.3
+2026-11-28T16:52:17.027+00:00,insert,AVGO,bid,228.1,5,limit,166777,True,,quote
+2026-11-28T16:52:17.029+00:00,insert,VRT,bid,65.3,5,limit,166779,True,,quote
+2026-11-28T16:52:17.231+00:00,delete,NBIS,bid,98.30000000000001,5,limit,166517,True,,requote bid 98.30000000000001->98.2
+2026-11-28T16:52:17.233+00:00,insert,NBIS,bid,98.2,5,limit,166818,True,,quote
+2026-11-28T16:52:18.038+00:00,delete,AVGO,bid,228.10000000000002,5,limit,166777,True,,requote bid 228.10000000000002->228.0
+2026-11-28T16:52:18.039+00:00,insert,AVGO,bid,228.0,5,limit,166897,True,,quote
+2026-11-28T16:52:18.844+00:00,delete,AVGO,bid,228.0,5,limit,166897,True,,requote bid 228.0->227.9
+2026-11-28T16:52:18.845+00:00,insert,AVGO,bid,227.9,5,limit,166940,True,,quote
+2026-11-28T16:52:19.048+00:00,delete,MU,bid,76.10000000000001,5,limit,165819,True,,requote bid 76.10000000000001->76.0
+2026-11-28T16:52:19.050+00:00,insert,MU,bid,76.0,5,limit,166968,True,,quote
+2026-11-28T16:52:19.252+00:00,delete,NBIS,bid,98.2,5,limit,166818,True,,requote bid 98.2->98.1
+2026-11-28T16:52:19.254+00:00,insert,NBIS,bid,98.1,5,limit,166995,True,,quote
+2026-11-28T16:52:20.059+00:00,delete,MU,bid,76.0,5,limit,166968,True,,requote bid 76.0->76.1
+2026-11-28T16:52:20.061+00:00,delete,VRT,bid,65.3,5,limit,166779,True,,requote bid 65.3->65.4
+2026-11-28T16:52:20.062+00:00,insert,MU,bid,76.1,5,limit,167048,True,,quote
+2026-11-28T16:52:20.064+00:00,insert,VRT,bid,65.4,5,limit,167049,True,,quote
+2026-11-28T16:52:20.267+00:00,delete,NBIS,bid,98.10000000000001,5,limit,166995,True,,requote bid 98.10000000000001->98.2
+2026-11-28T16:52:20.269+00:00,insert,NBIS,bid,98.2,5,limit,167068,True,,quote
+2026-11-28T16:52:21.273+00:00,delete,NBIS,bid,98.2,5,limit,167068,True,,requote bid 98.2->98.3
+2026-11-28T16:52:21.275+00:00,delete,AVGO,bid,227.9,5,limit,166940,True,,requote bid 227.9->227.8
+2026-11-28T16:52:21.277+00:00,insert,NBIS,bid,98.3,5,limit,167130,True,,quote
+2026-11-28T16:52:21.278+00:00,insert,AVGO,bid,227.8,5,limit,167132,True,,quote
+2026-11-28T16:52:21.481+00:00,delete,NBIS,bid,98.30000000000001,5,limit,167130,True,,requote bid 98.30000000000001->98.2
+2026-11-28T16:52:21.483+00:00,insert,NBIS,bid,98.2,5,limit,167138,True,,quote
+2026-11-28T16:52:22.086+00:00,delete,NBIS,bid,98.2,5,limit,167138,True,,requote bid 98.2->98.3
+2026-11-28T16:52:22.089+00:00,delete,AVGO,bid,227.8,5,limit,167132,True,,requote bid 227.8->227.9
+2026-11-28T16:52:22.091+00:00,delete,NVDA,ask,126.7,3,limit,166312,True,,requote ask 126.7->126.6
+2026-11-28T16:52:22.092+00:00,insert,NBIS,bid,98.3,5,limit,167175,True,,quote
+2026-11-28T16:52:22.094+00:00,insert,AVGO,bid,227.9,5,limit,167176,True,,quote
+2026-11-28T16:52:22.096+00:00,insert,NVDA,ask,126.6,3,limit,167177,True,,quote
+2026-11-28T16:52:22.700+00:00,delete,SNDK,bid,53.7,5,limit,165575,True,,stop-out
+2026-11-28T16:52:22.703+00:00,insert,SNDK,bid,53.900000000000006,7,ioc,167237,True,,stop-out max hold
+2026-11-28T16:52:22.705+00:00,delete,NBIS,bid,98.30000000000001,5,limit,167175,True,,stop-out
+2026-11-28T16:52:22.707+00:00,insert,NBIS,bid,98.5,5,ioc,167238,True,,stop-out max hold
+2026-11-28T16:52:22.709+00:00,delete,AVGO,bid,227.9,5,limit,167176,True,,stop-out
+2026-11-28T16:52:22.711+00:00,insert,AVGO,bid,228.10000000000002,10,ioc,167240,True,,stop-out max hold
+2026-11-28T16:52:22.713+00:00,delete,MU,bid,76.10000000000001,5,limit,167048,True,,stop-out
+2026-11-28T16:52:22.715+00:00,insert,MU,bid,76.2,10,ioc,167241,True,,stop-out max hold
+2026-11-28T16:52:22.716+00:00,delete,NVDA,ask,126.60000000000001,3,limit,167177,True,,stop-out
+2026-11-28T16:52:23.139+00:00,delete,VRT,bid,65.4,5,limit,167049,True,,requote bid 65.4->65.3
+2026-11-28T16:52:23.141+00:00,insert,AVGO,bid,227.8,5,limit,167307,True,,quote
+2026-11-28T16:52:23.143+00:00,insert,NVDA,ask,126.6,3,limit,167309,True,,quote
+2026-11-28T16:52:23.144+00:00,insert,VRT,bid,65.3,5,limit,167311,True,,quote
+2026-11-28T16:52:24.149+00:00,delete,AVGO,bid,227.8,5,limit,167307,True,,requote bid 227.8->227.7
+2026-11-28T16:52:24.151+00:00,insert,AVGO,bid,227.7,5,limit,167435,True,,quote
+2026-11-28T16:52:26.158+00:00,delete,AVGO,bid,227.70000000000002,5,limit,167435,True,,requote bid 227.70000000000002->227.8
+2026-11-28T16:52:26.160+00:00,delete,NVDA,ask,126.60000000000001,3,limit,167309,True,,requote ask 126.60000000000001->126.7
+2026-11-28T16:52:26.162+00:00,insert,AVGO,bid,227.8,5,limit,167632,True,,quote
+2026-11-28T16:52:26.163+00:00,insert,NVDA,ask,126.7,3,limit,167634,True,,quote
+2026-11-28T16:52:27.168+00:00,delete,AVGO,bid,227.8,5,limit,167632,True,,requote bid 227.8->228.1
+2026-11-28T16:52:27.170+00:00,insert,AVGO,bid,228.1,5,limit,167734,True,,quote
+2026-11-28T16:52:27.774+00:00,delete,AVGO,bid,228.10000000000002,5,limit,167734,True,,stop-out
+2026-11-28T16:52:27.776+00:00,insert,AVGO,bid,228.3,5,ioc,167772,True,,stop-out max hold
+2026-11-28T16:52:27.778+00:00,delete,NVDA,ask,126.7,3,limit,167634,True,,stop-out
+2026-11-28T16:52:27.780+00:00,insert,NVDA,ask,126.5,3,ioc,167773,True,,stop-out max hold
+2026-11-28T16:52:27.781+00:00,delete,VRT,bid,65.3,5,limit,167311,True,,stop-out
+2026-11-28T16:52:27.784+00:00,insert,VRT,bid,65.5,7,ioc,167774,True,,stop-out max hold
+2026-11-28T16:52:27.786+00:00,insert,AVGO,bid,228.1,5,limit,167775,True,,quote
+2026-11-28T16:52:27.787+00:00,insert,NVDA,ask,126.7,3,limit,167777,True,,quote
+2026-11-28T16:52:27.789+00:00,insert,VRT,bid,65.3,5,limit,167778,True,,quote
+2026-11-28T16:52:28.000+00:00,delete,AVGO,bid,228.10000000000002,5,limit,167775,True,,requote bid 228.10000000000002->0.0
+2026-11-28T16:52:28.003+00:00,delete,NVDA,ask,126.7,3,limit,167777,True,,requote ask 126.7->0.0
+2026-11-28T16:52:28.010+00:00,delete,VRT,bid,65.3,5,limit,167778,True,,requote bid 65.3->0.0
+2026-11-28T16:52:58.305+00:00,insert,SNDK,ask,54.300000000000004,10,ioc,170510,True,,take edge=2.1
+2026-11-28T16:52:58.307+00:00,insert,SNDK,bid,54.0,5,limit,170512,True,,quote
+2026-11-28T16:52:59.513+00:00,delete,SNDK,bid,54.0,5,limit,170512,True,,requote bid 54.0->54.1
+2026-11-28T16:52:59.515+00:00,insert,SNDK,bid,54.1,5,limit,170618,True,,quote
+2026-11-28T16:53:01.121+00:00,delete,SNDK,bid,54.1,5,limit,170618,True,,requote bid 54.1->54.2
+2026-11-28T16:53:01.123+00:00,insert,SNDK,bid,54.2,5,limit,170739,True,,quote
+2026-11-28T16:53:01.325+00:00,delete,SNDK,bid,54.2,5,limit,170739,True,,requote bid 54.2->54.3
+2026-11-28T16:53:01.327+00:00,insert,SNDK,bid,54.3,5,limit,170749,True,,quote
+2026-11-28T16:53:02.131+00:00,delete,SNDK,bid,54.300000000000004,5,limit,170749,True,,requote bid 54.300000000000004->54.2
+2026-11-28T16:53:02.133+00:00,insert,SNDK,bid,54.2,5,limit,170808,True,,quote
+2026-11-28T16:53:03.756+00:00,delete,SNDK,bid,54.2,5,limit,170808,True,,requote bid 54.2->54.3
+2026-11-28T16:53:03.757+00:00,insert,SNDK,bid,54.3,5,limit,170926,True,,quote
+2026-11-28T16:53:04.361+00:00,delete,SNDK,bid,54.300000000000004,5,limit,170926,True,,requote bid 54.300000000000004->54.2
+2026-11-28T16:53:04.363+00:00,insert,SNDK,bid,54.2,5,limit,171016,True,,quote
+2026-11-28T16:53:04.565+00:00,delete,SNDK,bid,54.2,5,limit,171016,True,,requote bid 54.2->54.3
+2026-11-28T16:53:04.567+00:00,insert,SNDK,bid,54.3,5,limit,171027,True,,quote
+2026-11-28T16:53:06.575+00:00,delete,SNDK,bid,54.300000000000004,5,limit,171027,True,,requote bid 54.300000000000004->54.2
+2026-11-28T16:53:06.577+00:00,insert,SNDK,bid,54.2,5,limit,171196,True,,quote
+2026-11-28T16:53:06.780+00:00,delete,SNDK,bid,54.2,5,limit,171196,True,,requote bid 54.2->54.3
+2026-11-28T16:53:06.782+00:00,insert,SNDK,bid,54.3,5,limit,171204,True,,quote
+2026-11-28T16:53:07.185+00:00,delete,SNDK,bid,54.300000000000004,5,limit,171204,True,,requote bid 54.300000000000004->54.2
+2026-11-28T16:53:07.187+00:00,insert,SNDK,bid,54.2,5,limit,171283,True,,quote
+2026-11-28T16:53:07.389+00:00,delete,SNDK,bid,54.2,5,limit,171283,True,,requote bid 54.2->54.3
+2026-11-28T16:53:07.391+00:00,insert,SNDK,bid,54.3,5,limit,171304,True,,quote
+2026-11-28T16:53:07.594+00:00,delete,SNDK,bid,54.300000000000004,5,limit,171304,True,,requote bid 54.300000000000004->54.2
+2026-11-28T16:53:07.595+00:00,insert,SNDK,bid,54.2,5,limit,171319,True,,quote
+2026-11-28T16:53:08.199+00:00,delete,SNDK,bid,54.2,5,limit,171319,True,,requote bid 54.2->54.3
+2026-11-28T16:53:08.201+00:00,insert,SNDK,bid,54.3,5,limit,171376,True,,quote
+2026-11-28T16:53:09.205+00:00,delete,SNDK,bid,54.300000000000004,5,limit,171376,True,,requote bid 54.300000000000004->54.2
+2026-11-28T16:53:09.211+00:00,insert,SNDK,bid,54.2,5,limit,171460,True,,quote
+2026-11-28T16:53:18.640+00:00,delete,SNDK,bid,54.2,5,limit,171460,True,,stop-out
+2026-11-28T16:53:18.642+00:00,insert,SNDK,bid,54.400000000000006,10,ioc,172366,True,,stop-out max hold
+2026-11-28T16:53:18.644+00:00,insert,SNDK,bid,54.3,5,limit,172367,True,,quote
+2026-11-28T16:53:18.847+00:00,delete,SNDK,bid,54.300000000000004,5,limit,172367,True,,requote bid 54.300000000000004->0.0

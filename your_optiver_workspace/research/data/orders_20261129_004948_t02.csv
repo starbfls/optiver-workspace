@@ -1,0 +1,91 @@
+recv_ts,action,instrument,side,price,volume,order_type,order_id,success,error,reason
+2026-11-29T00:50:56.155+00:00,insert,SNDK,ask,52.2,60,ioc,634209,True,,take alpha=-3.10 edge=2.10 th=0.60 pos=0
+2026-11-29T00:50:56.359+00:00,insert,SNDK,bid,51.9,20,limit,634235,True,,exit_passive pos=-60 alpha=-3.22
+2026-11-29T00:50:56.764+00:00,insert,SNDK,ask,52.2,40,ioc,634278,True,,take alpha=-3.56 edge=3.06 th=0.60 pos=-60
+2026-11-29T00:50:56.766+00:00,delete,SNDK,bid,51.900000000000006,20,limit,634235,True,,not_wanted
+2026-11-29T00:50:56.969+00:00,insert,SNDK,bid,52.0,20,limit,634283,True,,exit_passive pos=-100 alpha=-3.54
+2026-11-29T00:50:57.778+00:00,delete,SNDK,bid,52.0,20,limit,634283,True,,requote
+2026-11-29T00:50:57.779+00:00,insert,SNDK,bid,52.1,20,limit,634397,True,,exit_passive pos=-100 alpha=-3.58
+2026-11-29T00:50:59.193+00:00,delete,SNDK,bid,52.1,20,limit,634397,True,,requote
+2026-11-29T00:50:59.194+00:00,insert,SNDK,bid,52.2,20,limit,634625,True,,exit_passive pos=-100 alpha=-2.28
+2026-11-29T00:51:00.205+00:00,delete,SNDK,bid,52.2,20,limit,634625,True,,requote
+2026-11-29T00:51:00.207+00:00,insert,SNDK,bid,52.3,20,limit,634768,True,,exit_passive pos=-100 alpha=-1.80
+2026-11-29T00:51:01.217+00:00,delete,SNDK,bid,52.300000000000004,20,limit,634768,True,,requote
+2026-11-29T00:51:01.219+00:00,insert,SNDK,bid,52.4,20,limit,634876,True,,exit_passive pos=-100 alpha=-0.76
+2026-11-29T00:51:04.647+00:00,delete,SNDK,bid,52.400000000000006,20,limit,634876,True,,requote
+2026-11-29T00:51:04.649+00:00,insert,SNDK,bid,52.5,20,limit,635268,True,,exit_passive pos=-100 alpha=-0.93
+2026-11-29T00:51:16.139+00:00,insert,SNDK,bid,52.5,20,limit,636452,True,,exit_passive pos=-80 alpha=-0.81
+2026-11-29T00:51:17.149+00:00,delete,SNDK,bid,52.5,8,limit,636452,True,,requote
+2026-11-29T00:51:17.151+00:00,insert,SNDK,bid,52.4,20,limit,636586,True,,exit_passive pos=-68 alpha=-1.61
+2026-11-29T00:51:17.354+00:00,delete,SNDK,bid,52.400000000000006,20,limit,636586,True,,requote
+2026-11-29T00:51:17.356+00:00,insert,SNDK,bid,52.3,20,limit,636609,True,,exit_passive pos=-68 alpha=-1.66
+2026-11-29T00:51:17.761+00:00,delete,SNDK,bid,52.300000000000004,20,limit,636609,True,,requote
+2026-11-29T00:51:17.765+00:00,insert,SNDK,bid,52.4,20,limit,636626,True,,exit_passive pos=-68 alpha=-1.51
+2026-11-29T00:51:18.372+00:00,delete,SNDK,bid,52.400000000000006,20,limit,636626,True,,requote
+2026-11-29T00:51:18.374+00:00,insert,SNDK,bid,52.3,20,limit,636728,True,,exit_passive pos=-68 alpha=-1.65
+2026-11-29T00:51:19.218+00:00,delete,SNDK,bid,52.300000000000004,20,limit,636728,True,,requote
+2026-11-29T00:51:19.220+00:00,insert,SNDK,bid,52.4,20,limit,636793,True,,exit_passive pos=-68 alpha=-1.41
+2026-11-29T00:51:20.030+00:00,insert,SNDK,bid,52.5,20,ioc,636895,True,,exit max_hold(23s) pos=-68 alpha=-0.45
+2026-11-29T00:51:20.032+00:00,delete,SNDK,bid,52.400000000000006,20,limit,636793,True,,not_wanted
+2026-11-29T00:51:20.236+00:00,insert,SNDK,bid,52.4,20,limit,636936,True,,exit_passive pos=-48 alpha=-0.21
+2026-11-29T00:51:21.045+00:00,insert,SNDK,bid,52.5,20,ioc,637008,True,,exit max_hold(24s) pos=-48 alpha=-0.31
+2026-11-29T00:51:21.047+00:00,delete,SNDK,bid,52.400000000000006,20,limit,636936,True,,not_wanted
+2026-11-29T00:51:21.251+00:00,insert,SNDK,bid,52.4,20,limit,637045,True,,exit_passive pos=-28 alpha=-0.35
+2026-11-29T00:51:22.059+00:00,delete,SNDK,bid,52.400000000000006,20,limit,637045,True,,requote
+2026-11-29T00:51:22.061+00:00,insert,SNDK,bid,52.3,20,limit,637134,True,,exit_passive pos=-28 alpha=-0.96
+2026-11-29T00:51:23.071+00:00,delete,SNDK,bid,52.300000000000004,20,limit,637134,True,,requote
+2026-11-29T00:51:23.073+00:00,insert,SNDK,bid,52.2,20,limit,637264,True,,exit_passive pos=-28 alpha=-1.20
+2026-11-29T00:51:24.083+00:00,delete,SNDK,bid,52.2,20,limit,637264,True,,requote
+2026-11-29T00:51:24.084+00:00,insert,SNDK,bid,52.3,20,limit,637387,True,,exit_passive pos=-28 alpha=-0.94
+2026-11-29T00:51:25.700+00:00,insert,SNDK,bid,52.4,20,ioc,637558,True,,exit max_hold(29s) pos=-28 alpha=-0.23
+2026-11-29T00:51:25.702+00:00,delete,SNDK,bid,52.300000000000004,20,limit,637387,True,,not_wanted
+2026-11-29T00:51:25.906+00:00,insert,SNDK,bid,52.3,8,limit,637569,True,,exit_passive pos=-8 alpha=-0.21
+2026-11-29T00:51:26.714+00:00,insert,SNDK,bid,52.4,8,ioc,637679,True,,exit max_hold(30s) pos=-8 alpha=+0.35
+2026-11-29T00:51:26.718+00:00,delete,SNDK,bid,52.300000000000004,8,limit,637569,True,,not_wanted
+2026-11-29T00:52:01.218+00:00,insert,SNDK,ask,52.6,1,ioc,641313,True,,take alpha=-1.30 edge=0.80 th=0.60 pos=0
+2026-11-29T00:52:01.423+00:00,insert,SNDK,bid,52.5,1,limit,641331,True,,exit_passive pos=-1 alpha=-0.15
+2026-11-29T00:52:02.433+00:00,insert,SNDK,ask,52.6,1,ioc,641441,True,,take alpha=-1.17 edge=0.67 th=0.60 pos=-1
+2026-11-29T00:52:02.435+00:00,delete,SNDK,bid,52.5,1,limit,641331,True,,not_wanted
+2026-11-29T00:52:02.638+00:00,insert,SNDK,bid,52.5,2,limit,641452,True,,exit_passive pos=-2 alpha=-0.54
+2026-11-29T00:52:03.849+00:00,delete,SNDK,bid,52.5,2,limit,641452,True,,requote
+2026-11-29T00:52:03.851+00:00,insert,SNDK,bid,52.6,2,limit,641550,True,,exit_passive pos=-2 alpha=-0.29
+2026-11-29T00:52:04.055+00:00,delete,SNDK,bid,52.6,2,limit,641550,True,,requote
+2026-11-29T00:52:04.057+00:00,insert,SNDK,bid,52.5,2,limit,641600,True,,exit_passive pos=-2 alpha=-0.57
+2026-11-29T00:53:15.091+00:00,insert,SNDK,ask,52.1,60,ioc,648871,True,,take alpha=-3.68 edge=2.18 th=1.10 pos=0
+2026-11-29T00:53:15.295+00:00,insert,SNDK,bid,52.0,20,limit,648902,True,,exit_passive pos=-60 alpha=-1.91
+2026-11-29T00:53:15.498+00:00,delete,SNDK,bid,52.0,20,limit,648902,True,,requote
+2026-11-29T00:53:15.500+00:00,insert,SNDK,bid,52.1,20,limit,648921,True,,exit_passive pos=-60 alpha=-0.81
+2026-11-29T00:53:15.703+00:00,delete,SNDK,bid,52.1,20,limit,648921,True,,requote
+2026-11-29T00:53:15.707+00:00,insert,SNDK,bid,52.0,20,limit,648938,True,,exit_passive pos=-60 alpha=-1.88
+2026-11-29T00:53:16.112+00:00,delete,SNDK,bid,52.0,20,limit,648938,True,,requote
+2026-11-29T00:53:16.114+00:00,insert,SNDK,bid,51.9,20,limit,649011,True,,exit_passive pos=-60 alpha=-2.30
+2026-11-29T00:53:17.326+00:00,delete,SNDK,bid,51.900000000000006,20,limit,649011,True,,requote
+2026-11-29T00:53:17.328+00:00,insert,SNDK,bid,52.0,20,limit,649146,True,,exit_passive pos=-60 alpha=-2.07
+2026-11-29T00:53:29.661+00:00,insert,SNDK,bid,51.9,20,limit,650466,True,,exit_passive pos=-40 alpha=-0.08
+2026-11-29T00:53:30.470+00:00,insert,SNDK,bid,52.0,20,ioc,650564,True,,exit max_hold(15s) pos=-40 alpha=-0.09
+2026-11-29T00:53:30.472+00:00,delete,SNDK,bid,51.900000000000006,20,limit,650466,True,,not_wanted
+2026-11-29T00:53:30.675+00:00,insert,SNDK,bid,51.9,20,limit,650577,True,,exit_passive pos=-20 alpha=+0.03
+2026-11-29T00:53:31.485+00:00,insert,SNDK,bid,52.0,20,ioc,650660,True,,exit max_hold(16s) pos=-20 alpha=+0.04
+2026-11-29T00:53:31.487+00:00,delete,SNDK,bid,51.900000000000006,20,limit,650577,True,,not_wanted
+2026-11-29T00:54:37.680+00:00,insert,CRWV,bid,137.9,1,ioc,657367,True,,take alpha=+1.09 edge=0.59 th=0.57 pos=0
+2026-11-29T00:54:37.884+00:00,insert,CRWV,ask,138.1,1,limit,657372,True,,exit_passive pos=1 alpha=+1.12
+2026-11-29T00:54:41.919+00:00,delete,CRWV,ask,138.1,1,limit,657372,True,,requote
+2026-11-29T00:54:41.921+00:00,insert,CRWV,ask,138.0,1,limit,657858,True,,exit_passive pos=1 alpha=+0.00
+2026-11-29T00:56:32.121+00:00,insert,CRWV,bid,138.4,1,ioc,670279,True,,take alpha=+1.09 edge=0.59 th=0.52 pos=0
+2026-11-29T00:56:32.325+00:00,insert,CRWV,ask,138.6,1,limit,670298,True,,exit_passive pos=1 alpha=+1.04
+2026-11-29T00:56:32.732+00:00,insert,CRWV,bid,138.4,1,ioc,670313,True,,take alpha=+1.04 edge=0.54 th=0.51 pos=1
+2026-11-29T00:56:32.734+00:00,delete,CRWV,ask,138.6,1,limit,670298,True,,not_wanted
+2026-11-29T00:56:32.937+00:00,insert,CRWV,ask,138.5,2,limit,670322,True,,exit_passive pos=2 alpha=+0.15
+2026-11-29T00:56:33.343+00:00,insert,CRWV,bid,138.4,1,ioc,670413,True,,take alpha=+1.07 edge=0.57 th=0.52 pos=2
+2026-11-29T00:56:33.345+00:00,delete,CRWV,ask,138.5,2,limit,670322,True,,not_wanted
+2026-11-29T00:56:33.548+00:00,insert,CRWV,ask,138.6,3,limit,670424,True,,exit_passive pos=3 alpha=+0.93
+2026-11-29T00:56:34.155+00:00,delete,CRWV,ask,138.6,3,limit,670424,True,,requote
+2026-11-29T00:56:34.157+00:00,insert,CRWV,ask,138.5,3,limit,670480,True,,exit_passive pos=3 alpha=+0.79
+2026-11-29T00:56:35.369+00:00,delete,CRWV,ask,138.5,3,limit,670480,True,,requote
+2026-11-29T00:56:35.371+00:00,insert,CRWV,ask,138.4,3,limit,670645,True,,exit_passive pos=3 alpha=+0.32
+2026-11-29T01:02:27.941+00:00,insert,CRWV,bid,138.3,2,ioc,706213,True,,take alpha=+1.08 edge=0.58 th=0.47 pos=0
+2026-11-29T01:02:28.145+00:00,insert,CRWV,ask,138.4,2,limit,706329,True,,exit_passive pos=2 alpha=+0.16
+2026-11-29T01:02:28.349+00:00,delete,CRWV,ask,138.4,2,limit,706329,True,,requote
+2026-11-29T01:02:28.351+00:00,insert,CRWV,ask,138.5,2,limit,706345,True,,exit_passive pos=2 alpha=+0.38
+2026-11-29T01:02:32.185+00:00,delete,CRWV,ask,138.5,2,limit,706345,True,,requote
+2026-11-29T01:02:32.187+00:00,insert,CRWV,ask,138.6,2,limit,706787,True,,exit_passive pos=2 alpha=+0.17
