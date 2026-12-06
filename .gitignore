@@ -2,6 +2,7 @@
 # Ignore everything outside the project
 /*
 !/.gitignore
+!/README.md
 !/your_optiver_workspace/
 
 # Python

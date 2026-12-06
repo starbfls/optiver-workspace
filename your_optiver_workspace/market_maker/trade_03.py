@@ -173,7 +173,12 @@ CONFIG = dict(
     use_trees=True,
     # 60 lots on the two followers with the strongest edge (user choice 23:13): 18-22h
     # +302 -> +393 at DD 10 -> 11.5; tonight's live data +17 -> +12 (DD 14 -> 20).
-    max_pos={"SNDK": 100, "NBIS": 100, "CRWV": 60}, max_pos_default=20,     # trade_01: exchange max on the two best followers
+    max_pos={"SNDK": 100, "NBIS": 100, "CRWV": 100}, max_pos_default=20,    # 11-29 09:25: CRWV 60 -> 100 (user: press SNDK/CRWV)
+    # per-stock overrides of take_unit / max_take (others use the global values)
+    take_unit_by={"SNDK": 30, "CRWV": 30}, max_take_by={"SNDK": 100, "CRWV": 100},
+    # core (directional) position held permanently; the HFT logic, stops and max_hold act on
+    # position - core only. 11-29 09:30 user: go long NBIS. Remove with --set 'core_pos={}'.
+    core_pos={"NBIS": 50},
     # exits
     exit_edge=0.0, max_hold_s=15.0, hold_alpha=0.5, stop_loss_ticks=5.0,
     exit_size=20, exit_skew=0.02, exit_retry_s=1.0, exit_max_spread=3,
@@ -656,9 +661,17 @@ class Trade03:
     # ---------------------------------------------------------- order plumbing
     def _max_pos(self, s):
         full = self.c["max_pos"].get(s, self.c["max_pos_default"])
-        return min(self.c["hard_limit"], max(self.c["take_unit"], int(full * getattr(self, "size_mult", 1.0))))
+        return min(self.c["hard_limit"], max(self._take_unit(s), int(full * getattr(self, "size_mult", 1.0))))
 
-    def _room(self, side, pos, orders):
+    def _take_unit(self, s):
+        return self.c.get("take_unit_by", {}).get(s, self.c["take_unit"])
+
+    def _core(self, s):
+        return int(self.c.get("core_pos", {}).get(s, 0))
+
+    def _room(self, side, pos, orders, s=None):
+        """pos is relative to the core position; the exchange limit applies to the real one."""
+        pos = pos + (self._core(s) if s is not None else 0)
         resting = sum(o.volume for o in orders.values() if o.side == side)
         return self.c["hard_limit"] - resting - (pos if side == "bid" else -pos)
 
@@ -712,7 +725,7 @@ class Trade03:
             if o.side != side and ((side == "bid" and o.price <= px + 1e-9) or (side == "ask" and o.price >= px - 1e-9)):
                 if self._delete(s, o, f"self_cross_before_{kind}"):
                     orders.pop(o.order_id, None)
-        vol = min(int(vol), self._room(side, pos, orders))
+        vol = min(int(vol), self._room(side, pos, orders, s))
         if vol <= 0:
             return 0
         reserve = 0 if kind in ("exit", "stop", "flatten") else 2
@@ -766,7 +779,7 @@ class Trade03:
         # (risk the market's money, not ours)
         self.size_mult = 1.0 if self.session_pnl >= c["ramp_pnl"] else c["ramp_mult"]
         for s in self.stocks:
-            p, q = positions.get(s, 0), self.prev_pos.get(s, 0)
+            p, q = positions.get(s, 0) - self._core(s), self.prev_pos.get(s, 0)
             if p == 0:
                 self.pos_since.pop(s, None)
             elif q == 0 or abs(p) > abs(q) or (p > 0) != (q > 0):
@@ -876,8 +889,10 @@ class Trade03:
                 # conviction sizing: take_unit lots at the threshold, + take_unit per size_step
                 # ticks of extra edge -> many small trades on weak signals, big ones on strong
                 steps = 1 + int(max(0.0, edge - th) / c["size_step"])
-                target = want * min(self._max_pos(s), c["take_unit"] * steps)
-                max_take = max(c["take_unit"], int((c["event_max_take"] if ev else c["max_take"]) * getattr(self, "size_mult", 1.0)))
+                unit = self._take_unit(s)
+                target = want * min(self._max_pos(s), unit * steps)
+                base_take = c["event_max_take"] if ev else c.get("max_take_by", {}).get(s, c["max_take"])
+                max_take = max(unit, int(base_take * getattr(self, "size_mult", 1.0)))
                 vol = min(abs(target - pos), max_take) if want * (target - pos) > 0 else 0
                 if vol and not self.can_add:              # risk-reducing part only
                     vol = min(vol, abs(pos)) if want * pos < 0 else 0
@@ -986,7 +1001,7 @@ class Trade03:
                     orders.pop(o.order_id, None)
             if w is not None and keep is None and not acted and not any(o.side == side for o in orders.values()):
                 px, vol, kind = w
-                vol = min(vol, self._room(side, pos, orders))
+                vol = min(vol, self._room(side, pos, orders, s))
                 if kind == "exit_passive":
                     vol = min(vol, abs(pos))
                 r = self._insert(s, side, px, vol, "limit", kind, f"pos={pos} alpha={self.alpha.get(s, 0):+.2f}",
@@ -1069,7 +1084,7 @@ class Trade03:
         # stocks with the strongest signal act first (message budget is shared)
         order = sorted(self.stocks, key=lambda s: -abs(self.alpha.get(s, 0.0)))
         for s in order:
-            self._trade_stock(s, now, books.get(s), positions.get(s, 0), orders[s])
+            self._trade_stock(s, now, books.get(s), positions.get(s, 0) - self._core(s), orders[s])
         self._fills(now)
 
         if self.rec:
