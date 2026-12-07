@@ -1,6 +1,6 @@
 # Marvel · Optiver Trading Challenge
 
-[简明中文](README.zh-CN.md) · [Marvel on Devpost](https://devpost.com/software/marvel-bpsalm) · [hackaTUM 2026 event page](https://hackatum26.devpost.com/)
+[简体中文](README.zh-CN.md) · [Marvel on Devpost](https://devpost.com/software/marvel-bpsalm) · [hackaTUM 2026 event page](https://hackatum26.devpost.com/)
 
 Marvel is a team project from the **Optiver Research to trade challenge at hackaTUM 2026**. We built a Python trading system for eight stocks on Optibook, a simulated limit-order-book exchange. This workspace contains the strategy versions, trained models, recorded market data, and tools used for research, execution, and replay-based evaluation.
 
